@@ -25,7 +25,7 @@ These roles are grouped by their posted work location. Check each listing for wo
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **[MAS Holdings](https://www.dreamworkhq.com/c/masholdings.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Intern - Data Science & Analytics](https://www.dreamworkhq.com/job/6388ae68-9062-4f62-9c9c-57526064a2db?utm_source=github&utm_campaign=gh-tech-internships) | Sri Lanka |  | 9d |
+| **[MAS Holdings](https://www.dreamworkhq.com/c/masholdings.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Intern - Data Science & Analytics](https://www.dreamworkhq.com/job/6388ae68-9062-4f62-9c9c-57526064a2db?utm_source=github&utm_campaign=gh-tech-internships) | Sri Lanka |  | 10d |
 | **[Sysco](https://www.dreamworkhq.com/c/sysco.jobs?utm_source=github&utm_campaign=gh-tech-internships)** | [Intern - UX/UI Engineering](https://www.dreamworkhq.com/job/dda14517-fed5-4e5d-bb8c-85ce10e3b5d7?utm_source=github&utm_campaign=gh-tech-internships) | Sysco LABS - Sri Lanka |  | 1mo |
 
 <!-- TABLE_END -->

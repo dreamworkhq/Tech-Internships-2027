@@ -14,8 +14,8 @@ These roles are grouped by their posted work location. Check each listing for wo
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **[Toku](https://www.dreamworkhq.com/c/toku.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Software Engineer Intern](https://www.dreamworkhq.com/job/7772a37f-8723-4aea-a801-64e7c59e39ef?utm_source=github&utm_campaign=gh-tech-internships) | Chile (Hybrid) |  | 12d |
-| **[NielsenIQ](https://www.dreamworkhq.com/c/nielseniq.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Intern](https://www.dreamworkhq.com/job/1866afe7-1f0b-4bad-956f-9881e87f8335?utm_source=github&utm_campaign=gh-tech-internships) | Santiago, RM, Chile (Hybrid) |  | 18d |
+| **[Toku](https://www.dreamworkhq.com/c/toku.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Software Engineer Intern](https://www.dreamworkhq.com/job/7772a37f-8723-4aea-a801-64e7c59e39ef?utm_source=github&utm_campaign=gh-tech-internships) | Chile (Hybrid) |  | 13d |
+| **[NielsenIQ](https://www.dreamworkhq.com/c/nielseniq.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Intern](https://www.dreamworkhq.com/job/1866afe7-1f0b-4bad-956f-9881e87f8335?utm_source=github&utm_campaign=gh-tech-internships) | Santiago, RM, Chile (Hybrid) |  | 19d |
 | **[Accenture](https://www.dreamworkhq.com/c/accenture.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Practica Diseño Gráfico/ UX - ChangeMakers Internship Program](https://www.dreamworkhq.com/job/82098834-ab63-45b8-9e53-84c46df4c372?utm_source=github&utm_campaign=gh-tech-internships) | Santiago (Hybrid) |  | 1mo |
 
 <!-- TABLE_END -->

@@ -15,7 +15,7 @@ These roles are grouped by their posted work location. Check each listing for wo
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **[QIMA](https://www.dreamworkhq.com/c/qima.com?utm_source=github&utm_campaign=gh-tech-internships)** | [AI Engineer - Internship (F/M)](https://www.dreamworkhq.com/job/6be5098b-ceb0-47c9-87eb-c557c4c97a28?utm_source=github&utm_campaign=gh-tech-internships) | Hong Kong, , Hong Kong |  | 1d |
+| **[QIMA](https://www.dreamworkhq.com/c/qima.com?utm_source=github&utm_campaign=gh-tech-internships)** | [AI Engineer - Internship (F/M)](https://www.dreamworkhq.com/job/6be5098b-ceb0-47c9-87eb-c557c4c97a28?utm_source=github&utm_campaign=gh-tech-internships) | Hong Kong, , Hong Kong |  | 2d |
 | **[Schonfeld](https://www.dreamworkhq.com/c/schonfeld.com?utm_source=github&utm_campaign=gh-tech-internships)** | [2027 Software Engineering Intern](https://www.dreamworkhq.com/job/5ce79779-04ec-4d7a-a76d-e614b1f4e9a3?utm_source=github&utm_campaign=gh-tech-internships) | Hong Kong, Hong Kong |  | 14d |
 | **[Schonfeld](https://www.dreamworkhq.com/c/schonfeld.com?utm_source=github&utm_campaign=gh-tech-internships)** | [2027 AI Forward Deployed Engineer Intern](https://www.dreamworkhq.com/job/43616a7e-dd2d-4c37-8325-aa37000da25f?utm_source=github&utm_campaign=gh-tech-internships) | Hong Kong, Hong Kong |  | 1mo |
 | **[Foresea Technologies](https://www.dreamworkhq.com/c/ovrsea.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Internship - AI Ops Builder & Automation](https://www.dreamworkhq.com/job/be3e02f0-1fbd-4fb3-b32c-a867c00a37eb?utm_source=github&utm_campaign=gh-tech-internships) | Hong Kong SAR |  | 1mo |

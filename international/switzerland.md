@@ -2,16 +2,16 @@
 
 [← International index](../INTERNATIONAL.md) · [US internships](../README.md) · [Business internships](../BUSINESS.md) · [Crypto internships](../CRYPTO.md)
 
-**33 currently open roles** · Updated **2026-11-29**
+**34 currently open roles** · Updated **2026-11-29**
 
 These roles are grouped by their posted work location. Check each listing for work authorization, visa, and relocation requirements.
 
-- [Engineering](#engineering-28) · 28 roles
+- [Engineering](#engineering-29) · 29 roles
 - [Other](#other-5) · 5 roles
 
 <!-- TABLE_START (auto-generated: do not edit by hand; edits are overwritten daily) -->
 
-### Engineering (28)
+### Engineering (29)
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
@@ -20,9 +20,9 @@ These roles are grouped by their posted work location. Check each listing for wo
 | **[Harmattan Ai](https://www.dreamworkhq.com/c/harmattan.ai?utm_source=github&utm_campaign=gh-tech-internships)** | [Machine Learning Engineer Intern - Computer Vision](https://www.dreamworkhq.com/job/95fc83fd-28eb-4814-bc91-01e8512432c8?utm_source=github&utm_campaign=gh-tech-internships) | Lausanne |  | 11d |
 | **[Gravisrobotics](https://www.dreamworkhq.com/c/gravisrobotics.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Software Engineer Intern - Robotics Platform](https://www.dreamworkhq.com/job/8e50d389-06d0-415f-abf2-cae8c73ce2bf?utm_source=github&utm_campaign=gh-tech-internships) | Zurich |  | 14d |
 | **[Marvell Technology](https://www.dreamworkhq.com/c/marvell.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Silicon Photonics Test & Characterisation Intern](https://www.dreamworkhq.com/job/67ea9a48-db0f-4a9a-ad0d-098ce69c2f2a?utm_source=github&utm_campaign=gh-tech-internships) | CH - Adliswil |  | 14d |
-| **[Nvidia](https://www.dreamworkhq.com/c/nvidia.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Software Engineering Intern, Physics Simulation - 2027](https://www.dreamworkhq.com/job/19302fa8-8d03-4695-aac5-02072e41fecc?utm_source=github&utm_campaign=gh-tech-internships) | Switzerland, Zurich |  | 23d |
-| **[Nvidia](https://www.dreamworkhq.com/c/nvidia.com?utm_source=github&utm_campaign=gh-tech-internships)** | [AI Compiler Intern, CUDA Tile IR - Summer 2027](https://www.dreamworkhq.com/job/922df397-45e5-407f-a729-875fe2d9b8be?utm_source=github&utm_campaign=gh-tech-internships) | Switzerland, Zurich |  | 25d |
-| **[KanadeviaInova](https://www.dreamworkhq.com/c/kanadevia-inova.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Internship (6 months) - Data Analysis and Correlations for Tender Engin…](https://www.dreamworkhq.com/job/06384752-827b-46bd-82c0-117d5d654b30?utm_source=github&utm_campaign=gh-tech-internships) | Zürich, ZH, Switzerland (Hybrid) |  | 29d |
+| **[Nvidia](https://www.dreamworkhq.com/c/nvidia.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Software Engineering Intern, Physics Simulation - 2027](https://www.dreamworkhq.com/job/19302fa8-8d03-4695-aac5-02072e41fecc?utm_source=github&utm_campaign=gh-tech-internships) | Switzerland, Zurich |  | 24d |
+| **[Nvidia](https://www.dreamworkhq.com/c/nvidia.com?utm_source=github&utm_campaign=gh-tech-internships)** | [AI Compiler Intern, CUDA Tile IR - Summer 2027](https://www.dreamworkhq.com/job/922df397-45e5-407f-a729-875fe2d9b8be?utm_source=github&utm_campaign=gh-tech-internships) | Switzerland, Zurich |  | 26d |
+| **[KanadeviaInova](https://www.dreamworkhq.com/c/kanadevia-inova.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Internship (6 months) - Data Analysis and Correlations for Tender Engin…](https://www.dreamworkhq.com/job/06384752-827b-46bd-82c0-117d5d654b30?utm_source=github&utm_campaign=gh-tech-internships) | Zürich, ZH, Switzerland (Hybrid) |  | 1mo |
 | **[Nestlé](https://www.dreamworkhq.com/c/nestlehealthscience.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Software Engineering Intern](https://www.dreamworkhq.com/job/134147c1-1f8b-43ee-affa-82d9a4a8f9b4?utm_source=github&utm_campaign=gh-tech-internships) | Switzerland |  | 1mo |
 | **[Skydio](https://www.dreamworkhq.com/c/skydio.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Autonomy Engineer Intern, Simulation & Robotics, 2027 (Zurich)](https://www.dreamworkhq.com/job/4ab26d54-292e-426a-ad25-2856b07461b4?utm_source=github&utm_campaign=gh-tech-internships) | Zurich, Switzerland | $98K | 1mo |
 | **[Lombardodier](https://www.dreamworkhq.com/c/lombardodier.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Generative AI Intern](https://www.dreamworkhq.com/job/97b2cda3-f076-41c5-92ca-c383e775b1fe?utm_source=github&utm_campaign=gh-tech-internships) | Geneva |  | 1mo |
@@ -30,6 +30,7 @@ These roles are grouped by their posted work location. Check each listing for wo
 | **[ELCA](https://www.dreamworkhq.com/c/elca.ch?utm_source=github&utm_campaign=gh-tech-internships)** | [Internship: AI-Powered Technology Radar](https://www.dreamworkhq.com/job/4ead02c1-ac8f-42c9-9abf-4b4b898eb20b?utm_source=github&utm_campaign=gh-tech-internships) | Zurich, Switzerland |  | 1mo |
 | **[ELCA](https://www.dreamworkhq.com/c/elca.ch?utm_source=github&utm_campaign=gh-tech-internships)** | [AI Internship: Legacy Code Modernization](https://www.dreamworkhq.com/job/515f7bfd-1a34-4ed9-87b9-8bf15688fafb?utm_source=github&utm_campaign=gh-tech-internships) | Zurich, Switzerland |  | 1mo |
 | **[ELCA](https://www.dreamworkhq.com/c/elca.ch?utm_source=github&utm_campaign=gh-tech-internships)** | [Internship: Exploring Real-Time Data Processing at Scale](https://www.dreamworkhq.com/job/459510e7-f326-48e2-9c3f-e80086c408cd?utm_source=github&utm_campaign=gh-tech-internships) | Pully, Switzerland |  | 1mo |
+| **[Lombardodier](https://www.dreamworkhq.com/c/lombardodier.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Internship – AI Software Engineer - AI-Powered Portfolio Intelligence (…](https://www.dreamworkhq.com/job/a163e25c-350f-4adf-bfd6-90e6a8c662d2?utm_source=github&utm_campaign=gh-tech-internships) | Geneva |  | 2mo |
 | **[Lombardodier](https://www.dreamworkhq.com/c/lombardodier.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Internship – AI Engineer - AI in Enterprise Java Application Frameworks](https://www.dreamworkhq.com/job/1e35b529-6aab-417b-821f-23ea3d63fabf?utm_source=github&utm_campaign=gh-tech-internships) | Geneva |  | 2mo |
 | **[Lombardodier](https://www.dreamworkhq.com/c/lombardodier.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Internship – Software Engineer - Competency Graph Administration Platfo…](https://www.dreamworkhq.com/job/421554da-dc02-4933-9243-e24a3abfa104?utm_source=github&utm_campaign=gh-tech-internships) | Geneva |  | 2mo |
 | **[Lombardodier](https://www.dreamworkhq.com/c/lombardodier.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Internship – Machine Learning Engineer - Action Dashboard Ranking Engine](https://www.dreamworkhq.com/job/4fac1e16-6dd7-4b4e-bfd2-2645430acde6?utm_source=github&utm_campaign=gh-tech-internships) | Geneva |  | 2mo |

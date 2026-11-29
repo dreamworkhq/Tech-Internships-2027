@@ -2,7 +2,7 @@
 
 [← US internships](README.md) · [Business internships](BUSINESS.md) · [Crypto internships](CRYPTO.md)
 
-**1618 country-located roles** across **68 countries** · **2 explicitly global remote** · Updated **2026-11-29**
+**1613 country-located roles** across **68 countries** · **2 explicitly global remote** · Updated **2026-11-29**
 
 This list is partial: 2 of its searches reached the public listings API's 1,000-row limit, so some open roles are missing.
 
@@ -11,29 +11,29 @@ This is the international view of the same verified-open internship corpus. Coun
 | Country | Open roles |
 | --- | ---: |
 | [Singapore](international/singapore.md) | 217 |
-| [Canada](international/canada.md) | 152 |
+| [Canada](international/canada.md) | 151 |
 | [India](international/india.md) | 111 |
-| [United Kingdom](international/united-kingdom.md) | 98 |
+| [United Kingdom](international/united-kingdom.md) | 97 |
 | [China](international/china.md) | 92 |
-| [France](international/france.md) | 71 |
+| [France](international/france.md) | 70 |
 | [Malaysia](international/malaysia.md) | 67 |
-| [Netherlands](international/netherlands.md) | 63 |
+| [Netherlands](international/netherlands.md) | 62 |
 | [Taiwan](international/taiwan.md) | 60 |
-| [Germany](international/germany.md) | 52 |
+| [Germany](international/germany.md) | 53 |
 | [Vietnam](international/vietnam.md) | 49 |
 | [Italy](international/italy.md) | 46 |
 | [Poland](international/poland.md) | 42 |
-| [Switzerland](international/switzerland.md) | 33 |
+| [Switzerland](international/switzerland.md) | 34 |
 | [Mexico](international/mexico.md) | 31 |
 | [Belgium](international/belgium.md) | 30 |
 | [Spain](international/spain.md) | 29 |
 | [Brazil](international/brazil.md) | 27 |
-| [Czechia](international/czechia.md) | 21 |
 | [Hong Kong SAR China](international/hong-kong-sar-china.md) | 21 |
 | [Australia](international/australia.md) | 20 |
 | [Ireland](international/ireland.md) | 20 |
 | [Thailand](international/thailand.md) | 20 |
 | [Portugal](international/portugal.md) | 19 |
+| [Czechia](international/czechia.md) | 18 |
 | [Philippines](international/philippines.md) | 16 |
 | [Croatia](international/croatia.md) | 12 |
 | [Indonesia](international/indonesia.md) | 12 |

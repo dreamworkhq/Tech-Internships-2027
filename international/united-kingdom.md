@@ -2,15 +2,14 @@
 
 [← International index](../INTERNATIONAL.md) · [US internships](../README.md) · [Business internships](../BUSINESS.md) · [Crypto internships](../CRYPTO.md)
 
-**98 currently open roles** · Updated **2026-11-29**
+**97 currently open roles** · Updated **2026-11-29**
 
 These roles are grouped by their posted work location. Check each listing for work authorization, visa, and relocation requirements.
 
 - [Engineering](#engineering-65) · 65 roles
 - [Data Science](#data-science-19) · 19 roles
-- [Security](#security-5) · 5 roles
 - [Product](#product-5) · 5 roles
-- [Other](#other-4) · 4 roles
+- [Other](#other-8) · 8 roles
 
 <!-- TABLE_START (auto-generated: do not edit by hand; edits are overwritten daily) -->
 
@@ -18,7 +17,7 @@ These roles are grouped by their posted work location. Check each listing for wo
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **[Semtech](https://www.dreamworkhq.com/c/semtech.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Product Engineer Internship (University Placement Year 2027)](https://www.dreamworkhq.com/job/56253666-1fdf-4161-8578-ce011dc69357?utm_source=github&utm_campaign=gh-tech-internships) | GBR - Bristol |  | 1d |
+| **[Semtech](https://www.dreamworkhq.com/c/semtech.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Product Engineer Internship (University Placement Year 2027)](https://www.dreamworkhq.com/job/56253666-1fdf-4161-8578-ce011dc69357?utm_source=github&utm_campaign=gh-tech-internships) | GBR - Bristol |  | 2d |
 | **[Pqshield](https://www.dreamworkhq.com/c/pqshield.io?utm_source=github&utm_campaign=gh-tech-internships)** | [Internship - Hardware Engineer (Placement Year 2027)](https://www.dreamworkhq.com/job/35e351fd-17ae-4655-b103-1502bbea83e6?utm_source=github&utm_campaign=gh-tech-internships) | Oxford preferred (Hybrid) |  | 2d |
 | **[Pqshield](https://www.dreamworkhq.com/c/pqshield.io?utm_source=github&utm_campaign=gh-tech-internships)** | [Internship - Software Engineer (Placement Year 2027)](https://www.dreamworkhq.com/job/3e29f227-4791-43c0-804e-c28f0da3c0d8?utm_source=github&utm_campaign=gh-tech-internships) | Oxford preferred |  | 2d |
 | **[Baker Hughes](https://www.dreamworkhq.com/c/bakerhughes.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Intern - Modelling and Data Analytics - 2027](https://www.dreamworkhq.com/job/550ef4ed-3f1f-4d04-aab6-bad581d38af2?utm_source=github&utm_campaign=gh-tech-internships) | GB-HA-FARNBOROUGH-107 RANGE ROAD |  | 2d |
@@ -42,10 +41,10 @@ These roles are grouped by their posted work location. Check each listing for wo
 | **[Ncratleos](https://www.dreamworkhq.com/c/ncratleos.com?utm_source=github&utm_campaign=gh-tech-internships)** | [AI Engineering Internship](https://www.dreamworkhq.com/job/7a5a4a68-1ddf-4274-9d68-c6d7b4d78159?utm_source=github&utm_campaign=gh-tech-internships) | DUNDEE, GBR |  | 14d |
 | **[Amazon](https://www.dreamworkhq.com/c/amazon.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Data Engineer Internship](https://www.dreamworkhq.com/job/2a70e789-82ce-4eda-9714-ed1491ac61a3?utm_source=github&utm_campaign=gh-tech-internships) | GB, London (Hybrid) |  | 18d |
 | **[Apple](https://www.dreamworkhq.com/c/apple.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Machine Learning Engineering Intern, Personal Agentic Search](https://www.dreamworkhq.com/job/36674e59-1900-4485-bddd-baeff90ec466?utm_source=github&utm_campaign=gh-tech-internships) | Cambridge |  | 18d |
-| **[Roku](https://www.dreamworkhq.com/c/roku.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Software Engineering Internship Program (Summer 2027)](https://www.dreamworkhq.com/job/503e22de-bb1b-49a6-b77b-83fcd3f5eec6?utm_source=github&utm_campaign=gh-tech-internships) | Cambridge, United Kingdom (Hybrid) |  | 24d |
-| **[Roku](https://www.dreamworkhq.com/c/roku.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Software Engineering Internship Program (Summer 2027)](https://www.dreamworkhq.com/job/73f61c37-8948-4d69-928e-2ccac795a278?utm_source=github&utm_campaign=gh-tech-internships) | Manchester, United Kingdom (Hybrid) |  | 24d |
-| **[Roku](https://www.dreamworkhq.com/c/roku.com?utm_source=github&utm_campaign=gh-tech-internships)** | [AI Engineering Internship Program (Summer 2027)](https://www.dreamworkhq.com/job/17b7d6e2-348d-46d0-99aa-b5df4d756c6a?utm_source=github&utm_campaign=gh-tech-internships) | Cambridge, United Kingdom (Hybrid) |  | 24d |
-| **[Roku](https://www.dreamworkhq.com/c/roku.com?utm_source=github&utm_campaign=gh-tech-internships)** | [AI Engineering Internship Program (Summer 2027)](https://www.dreamworkhq.com/job/67cc4876-d42b-496a-83af-d43c65a674aa?utm_source=github&utm_campaign=gh-tech-internships) | Manchester, United Kingdom (Hybrid) |  | 24d |
+| **[Roku](https://www.dreamworkhq.com/c/roku.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Software Engineering Internship Program (Summer 2027)](https://www.dreamworkhq.com/job/503e22de-bb1b-49a6-b77b-83fcd3f5eec6?utm_source=github&utm_campaign=gh-tech-internships) | Cambridge, United Kingdom (Hybrid) |  | 25d |
+| **[Roku](https://www.dreamworkhq.com/c/roku.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Software Engineering Internship Program (Summer 2027)](https://www.dreamworkhq.com/job/73f61c37-8948-4d69-928e-2ccac795a278?utm_source=github&utm_campaign=gh-tech-internships) | Manchester, United Kingdom (Hybrid) |  | 25d |
+| **[Roku](https://www.dreamworkhq.com/c/roku.com?utm_source=github&utm_campaign=gh-tech-internships)** | [AI Engineering Internship Program (Summer 2027)](https://www.dreamworkhq.com/job/17b7d6e2-348d-46d0-99aa-b5df4d756c6a?utm_source=github&utm_campaign=gh-tech-internships) | Cambridge, United Kingdom (Hybrid) |  | 25d |
+| **[Roku](https://www.dreamworkhq.com/c/roku.com?utm_source=github&utm_campaign=gh-tech-internships)** | [AI Engineering Internship Program (Summer 2027)](https://www.dreamworkhq.com/job/67cc4876-d42b-496a-83af-d43c65a674aa?utm_source=github&utm_campaign=gh-tech-internships) | Manchester, United Kingdom (Hybrid) |  | 25d |
 | **[Honeywell](https://www.dreamworkhq.com/c/honeywell.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Embedded Software Intern (m/f/d)](https://www.dreamworkhq.com/job/919b4a21-b720-46ea-9510-cbad4f832eb9?utm_source=github&utm_campaign=gh-tech-internships) | Horsham, West Sussex, United Kingdom |  | 25d |
 | **[GE Vernova](https://www.dreamworkhq.com/c/gevernova.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Software Engineering Intern](https://www.dreamworkhq.com/job/00a90fdd-320f-46f7-aaec-d1f847f971d9?utm_source=github&utm_campaign=gh-tech-internships) | — (Hybrid) |  | 1mo |
 | **[Altera](https://www.dreamworkhq.com/c/altera.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Internship – FPGA Software Design Engineer](https://www.dreamworkhq.com/job/73d5e96c-8f50-4b98-9591-4ef6a75b7dcc?utm_source=github&utm_campaign=gh-tech-internships) | Marlow, Buckinghamshire, United Kingdom |  | 1mo |
@@ -95,8 +94,8 @@ These roles are grouped by their posted work location. Check each listing for wo
 | **[CME Group](https://www.dreamworkhq.com/c/cmegroup.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Data Analytics Summer Internship](https://www.dreamworkhq.com/job/18a3446d-0dd6-4708-b098-2810f76b833f?utm_source=github&utm_campaign=gh-tech-internships) | London - Fruit & Wool Exchange (Hybrid) |  | 12d |
 | **[Fa Evlj Saasfaprod1](https://www.dreamworkhq.com/c/iom.int?utm_source=github&utm_campaign=gh-tech-internships)** | [DTM Reporting Intern](https://www.dreamworkhq.com/job/76515b59-7616-4e8f-b1d9-7ea6b7de9b8f?utm_source=github&utm_campaign=gh-tech-internships) | United Kingdom |  | 13d |
 | **[Ncratleos](https://www.dreamworkhq.com/c/ncratleos.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Data Analytics Intern - Media Handling](https://www.dreamworkhq.com/job/4d424e49-4d01-4324-91c4-788628969fe6?utm_source=github&utm_campaign=gh-tech-internships) | DUNDEE, GBR |  | 14d |
-| **[Addepar1](https://www.dreamworkhq.com/c/addepar.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Portfolio Data Analyst Intern - Summer 2027](https://www.dreamworkhq.com/job/1ed85939-f529-4b3c-80e5-6c3fda598568?utm_source=github&utm_campaign=gh-tech-internships) | Edinburgh, UK |  | 17d |
-| **[EXL](https://www.dreamworkhq.com/c/exlservice.com?utm_source=github&utm_campaign=gh-tech-internships)** | [DATA & AI INTERNSHIP 2027](https://www.dreamworkhq.com/job/4d139683-2068-42ea-8f0e-9268c3a6875d?utm_source=github&utm_campaign=gh-tech-internships) | London, England, United Kingdom (Hybrid) |  | 17d |
+| **[Addepar1](https://www.dreamworkhq.com/c/addepar.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Portfolio Data Analyst Intern - Summer 2027](https://www.dreamworkhq.com/job/1ed85939-f529-4b3c-80e5-6c3fda598568?utm_source=github&utm_campaign=gh-tech-internships) | Edinburgh, UK |  | 18d |
+| **[EXL](https://www.dreamworkhq.com/c/exlservice.com?utm_source=github&utm_campaign=gh-tech-internships)** | [DATA & AI INTERNSHIP 2027](https://www.dreamworkhq.com/job/4d139683-2068-42ea-8f0e-9268c3a6875d?utm_source=github&utm_campaign=gh-tech-internships) | London, England, United Kingdom (Hybrid) |  | 18d |
 | **[Quberesearchandtechnologies](https://www.dreamworkhq.com/c/quberesearchandtechnologies.com?utm_source=github&utm_campaign=gh-tech-internships)** | [2027 - Internship, Business Data Analytics](https://www.dreamworkhq.com/job/307eb7a8-a654-4e7e-8c1b-acbe742beee0?utm_source=github&utm_campaign=gh-tech-internships) | London |  | 26d |
 | **[Expedia Group](https://www.dreamworkhq.com/c/expediagroup.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Applied Science Intern - PhD - 2027 - London](https://www.dreamworkhq.com/job/56163b13-116c-4dba-a808-442815b29b3d?utm_source=github&utm_campaign=gh-tech-internships) | UK - London (Hybrid) | $66K | 1mo |
 | **[Barclays](https://www.dreamworkhq.com/c/barclays.co.uk?utm_source=github&utm_campaign=gh-tech-internships)** | [Client Data and Engineering Group Summer Internship Programme 2027 Lond…](https://www.dreamworkhq.com/job/17689301-e8d6-4524-88c0-f9862f2678df?utm_source=github&utm_campaign=gh-tech-internships) | Canary Wharf, 1 Churchill Place |  | 1mo |
@@ -108,33 +107,27 @@ These roles are grouped by their posted work location. Check each listing for wo
 | **[Google](https://www.dreamworkhq.com/c/google.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Data Science PhD Intern, 2027](https://www.dreamworkhq.com/job/65e67ce9-e0fa-483e-b637-a61323bb3cd5?utm_source=github&utm_campaign=gh-tech-internships) | London, UK |  | 3mo |
 | **[Gresearch](https://www.dreamworkhq.com/c/gresearch.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Data Science Internship](https://www.dreamworkhq.com/job/7b52bde0-f0e2-4531-9f8a-a97639041e56?utm_source=github&utm_campaign=gh-tech-internships) | London, UK |  | 4mo |
 
-### Security (5)
-
-| Company | Role | Location | Pay | Added |
-| --- | --- | --- | --- | --- |
-| **[PA Consulting](https://www.dreamworkhq.com/c/paconsulting.com?utm_source=github&utm_campaign=gh-tech-internships)** | [2027 Summer Internship - Digital (Digital Trust & Cyber Security) - Lon…](https://www.dreamworkhq.com/job/3dcb44f2-2df5-4894-8dfc-92db68ca6f28?utm_source=github&utm_campaign=gh-tech-internships) | London, , United Kingdom (Hybrid) |  | 4d |
-| **[Bosch](https://www.dreamworkhq.com/c/bosch.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Undergraduate Placement Year 2027 – Data Privacy Intern](https://www.dreamworkhq.com/job/924c11e2-3931-4df3-b51d-811c3a1595eb?utm_source=github&utm_campaign=gh-tech-internships) | Worcester, England, United Kingdom |  | 25d |
-| **[Tencent](https://www.dreamworkhq.com/c/tencent.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Cyber Security Intern](https://www.dreamworkhq.com/job/719c8a94-60f5-4692-908e-dd0f1b792480?utm_source=github&utm_campaign=gh-tech-internships) | United Kingdom-London |  | 2mo |
-| **[Quberesearchandtechnologies](https://www.dreamworkhq.com/c/qube.com?utm_source=github&utm_campaign=gh-tech-internships)** | [2027 Internship – Security Engineer](https://www.dreamworkhq.com/job/614775ee-fbaf-46b0-8445-d0a6804f44ef?utm_source=github&utm_campaign=gh-tech-internships) | London, Paris, New York |  | 2mo |
-| **[Cc](https://www.dreamworkhq.com/c/chanel.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Internship - Cyber Transformation Officer GISEC](https://www.dreamworkhq.com/job/59da15e6-6b39-4caf-a497-b778d1170a07?utm_source=github&utm_campaign=gh-tech-internships) | London |  | 4mo |
-
 ### Product (5)
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
 | **[Bosch](https://www.dreamworkhq.com/c/bosch.com?utm_source=github&utm_campaign=gh-tech-internships)** | [ETAS Agile Product Delivery Intern](https://www.dreamworkhq.com/job/08093236-9950-4a4d-8f8c-adf28e856e90?utm_source=github&utm_campaign=gh-tech-internships) | York, England, United Kingdom |  | 11d |
-| **[NBCUniversal](https://www.dreamworkhq.com/c/nbcuniversal.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Product Management UX Intern (Hayu)](https://www.dreamworkhq.com/job/34d78300-3c1e-481d-b20d-448b601143ae?utm_source=github&utm_campaign=gh-tech-internships) | London, , United Kingdom (Hybrid) |  | 24d |
+| **[NBCUniversal](https://www.dreamworkhq.com/c/nbcuniversal.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Product Management UX Intern (Hayu)](https://www.dreamworkhq.com/job/34d78300-3c1e-481d-b20d-448b601143ae?utm_source=github&utm_campaign=gh-tech-internships) | London, , United Kingdom (Hybrid) |  | 25d |
 | **[Cloudflare](https://www.dreamworkhq.com/c/cloudflare.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Product Manager Intern (2027) - London, UK](https://www.dreamworkhq.com/job/1c069cc8-7465-4ff4-8722-e16f5820851f?utm_source=github&utm_campaign=gh-tech-internships) | In-Office |  | 1mo |
 | **[Clearwater Analytics](https://www.dreamworkhq.com/c/clearwateranalytics.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Technical Product Management Intern](https://www.dreamworkhq.com/job/4cef42e1-110d-4299-90da-6ead73a17cee?utm_source=github&utm_campaign=gh-tech-internships) | Office - London |  | 2mo |
 | **[Clearwater Analytics](https://www.dreamworkhq.com/c/clearwateranalytics.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Product Management Intern](https://www.dreamworkhq.com/job/86583d89-76bc-422c-b4b7-524c009cb529?utm_source=github&utm_campaign=gh-tech-internships) | Office - London |  | 2mo |
 
-### Other (4)
+### Other (8)
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
 | **[Cambridge Consultants](https://www.dreamworkhq.com/c/cambridgeconsultants.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Industrial Design Internship (2027 start)](https://www.dreamworkhq.com/job/5723d3c5-32bc-41e5-ba4d-1a94811a2e17?utm_source=github&utm_campaign=gh-tech-internships) | United Kingdom |  | 3d |
 | **[Prophet](https://www.dreamworkhq.com/c/prophet.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Design Intern](https://www.dreamworkhq.com/job/3deaa0e6-9f8e-41ac-99b2-69d9c4ac5a4d?utm_source=github&utm_campaign=gh-tech-internships) | London (Hybrid) |  | 3d |
+| **[PA Consulting](https://www.dreamworkhq.com/c/paconsulting.com?utm_source=github&utm_campaign=gh-tech-internships)** | [2027 Summer Internship - Digital (Digital Trust & Cyber Security) - Lon…](https://www.dreamworkhq.com/job/3dcb44f2-2df5-4894-8dfc-92db68ca6f28?utm_source=github&utm_campaign=gh-tech-internships) | London, , United Kingdom (Hybrid) |  | 4d |
 | **[Graphcore](https://www.dreamworkhq.com/c/graphcore.ai?utm_source=github&utm_campaign=gh-tech-internships)** | [UX Design Summer Intern 2027](https://www.dreamworkhq.com/job/92fc4a1e-313d-45e2-857b-768f845a5720?utm_source=github&utm_campaign=gh-tech-internships) | Bristol, UK | $40K | 1mo |
+| **[Tencent](https://www.dreamworkhq.com/c/tencent.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Cyber Security Intern](https://www.dreamworkhq.com/job/719c8a94-60f5-4692-908e-dd0f1b792480?utm_source=github&utm_campaign=gh-tech-internships) | United Kingdom-London |  | 2mo |
+| **[Quberesearchandtechnologies](https://www.dreamworkhq.com/c/qube.com?utm_source=github&utm_campaign=gh-tech-internships)** | [2027 Internship – Security Engineer](https://www.dreamworkhq.com/job/614775ee-fbaf-46b0-8445-d0a6804f44ef?utm_source=github&utm_campaign=gh-tech-internships) | London, Paris, New York |  | 2mo |
 | **[Palantir](https://www.dreamworkhq.com/c/palantir.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Product Designer, Internship](https://www.dreamworkhq.com/job/52505e39-83a3-4a4a-8271-e7bdfdbf2215?utm_source=github&utm_campaign=gh-tech-internships) | London, United Kingdom (Hybrid) |  | 4mo |
+| **[Cc](https://www.dreamworkhq.com/c/chanel.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Internship - Cyber Transformation Officer GISEC](https://www.dreamworkhq.com/job/59da15e6-6b39-4caf-a497-b778d1170a07?utm_source=github&utm_campaign=gh-tech-internships) | London |  | 4mo |
 
 <!-- TABLE_END -->

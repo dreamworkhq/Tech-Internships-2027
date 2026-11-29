@@ -53,7 +53,7 @@ These roles are grouped by their posted work location. Check each listing for wo
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **[Sezzle](https://www.dreamworkhq.com/c/sezzle.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Graphic Design Intern](https://www.dreamworkhq.com/job/c19eaa4a-5ba4-42e9-8416-a28a02f2399c?utm_source=github&utm_campaign=gh-tech-internships) | Remote (Mexico) |  | 24d |
+| **[Sezzle](https://www.dreamworkhq.com/c/sezzle.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Graphic Design Intern](https://www.dreamworkhq.com/job/c19eaa4a-5ba4-42e9-8416-a28a02f2399c?utm_source=github&utm_campaign=gh-tech-internships) | Remote (Mexico) |  | 25d |
 | **[Sezzle](https://www.dreamworkhq.com/c/sezzle.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Product Manager Intern, ShopX(Rewards)](https://www.dreamworkhq.com/job/a11b7844-ece4-4af4-849b-d78eeae80cf3?utm_source=github&utm_campaign=gh-tech-internships) | Remote (Mexico, Remote) |  | 1mo |
 | **[Sezzle](https://www.dreamworkhq.com/c/sezzle.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Product Management Intern](https://www.dreamworkhq.com/job/bda03bc6-cc6d-47e7-9cf5-eaba390e86ff?utm_source=github&utm_campaign=gh-tech-internships) | Remote (Mexico, Remote) |  | 2mo |
 | **[Amazon](https://www.dreamworkhq.com/c/amazon.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Program Manager Intern](https://www.dreamworkhq.com/job/a6270442-8708-4e36-9962-0691c050a740?utm_source=github&utm_campaign=gh-tech-internships) | MX, DIF, Mexico City |  | 6mo |
