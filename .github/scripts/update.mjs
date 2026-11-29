@@ -999,16 +999,23 @@ function loadPreviousSnapshot(out, config) {
   return snapshot;
 }
 
-function companyIdentity(record) {
+function normalizedCompanyParts(record) {
   const domain = typeof record.companyDomain === "string"
     ? record.companyDomain.trim().toLowerCase()
     : "";
   const nameSource = record.company ?? record.companyName;
   const name = typeof nameSource === "string" ? nameSource.trim() : "";
-  if (!domain && !name) return null;
+  const normalizedName = name.toLowerCase();
+  const label = (name || domain).replace(/[\r\n]+/g, " ").replaceAll("::", ":");
+  return { domain, name, normalizedName, label };
+}
+
+function companyIdentity(record) {
+  const { domain, normalizedName, label } = normalizedCompanyParts(record);
+  if (!domain && !normalizedName) return null;
   return {
-    key: domain ? `domain:${domain}` : `name:${name.toLowerCase()}`,
-    label: (name || domain).replace(/[\r\n]+/g, " ").replaceAll("::", ":"),
+    key: domain ? `domain:${domain}` : `name:${normalizedName}`,
+    label,
   };
 }
 
@@ -1408,6 +1415,136 @@ function loadPreviousInternationalSnapshot(out, config) {
   return snapshot;
 }
 
+const SINGLE_COMPANY_OTHER_MIN_RETENTION = 0.7;
+
+/**
+ * Explain a per-country drop below minRatio when one dominant employer
+ * accounts for it.
+ *
+ * Requires complete company metadata for the country in the previous snapshot
+ * so legacy or minimal fixtures keep failing closed on the raw country ratio.
+ * Only excuses the country when the single largest dropped employer held
+ * strictly more than half of the country's prior roles and all other prior
+ * employers retained at least max(minRatio, 0.7) of their own prior roles
+ * (ignoring new employers and per-employer growth above prior counts).
+ */
+function explainSingleCompanyCountryDrop(
+  code,
+  priorCount,
+  currentCountryRows,
+  previousListings,
+  minRatio,
+) {
+  const priorCountryRows = previousListings.filter(
+    (listing) => listing.locationCountryCode === code,
+  );
+  if (priorCountryRows.length !== priorCount) return null;
+  const priorDomainsByName = new Map();
+  for (const listing of priorCountryRows) {
+    const { domain, normalizedName } = normalizedCompanyParts(listing);
+    if (!domain || !normalizedName) continue;
+    let domains = priorDomainsByName.get(normalizedName);
+    if (!domains) {
+      domains = new Set();
+      priorDomainsByName.set(normalizedName, domains);
+    }
+    domains.add(domain);
+  }
+
+  const groups = new Map();
+  const priorGroupKeyById = new Map();
+  const priorGroupKeysByName = new Map();
+  for (const listing of priorCountryRows) {
+    const { domain, normalizedName, label } = normalizedCompanyParts(listing);
+    if (!domain && !normalizedName) return null;
+    let key;
+    if (domain) {
+      key = `domain:${domain}`;
+    } else {
+      const mappedDomains = priorDomainsByName.get(normalizedName);
+      key = mappedDomains?.size === 1
+        ? `domain:${[...mappedDomains][0]}`
+        : `name:${normalizedName}`;
+    }
+    let group = groups.get(key);
+    if (!group) {
+      group = { key, label, prior: 0, current: 0 };
+      groups.set(key, group);
+    }
+    group.prior += 1;
+    priorGroupKeyById.set(listing.id, key);
+    if (normalizedName) {
+      let keys = priorGroupKeysByName.get(normalizedName);
+      if (!keys) {
+        keys = new Set();
+        priorGroupKeysByName.set(normalizedName, keys);
+      }
+      keys.add(key);
+    }
+  }
+  for (const row of currentCountryRows) {
+    const { domain, normalizedName } = normalizedCompanyParts(row);
+    let matchedKey = null;
+    if (priorGroupKeyById.has(row.id)) {
+      matchedKey = priorGroupKeyById.get(row.id);
+    } else {
+      const domainKey = domain && groups.has(`domain:${domain}`)
+        ? `domain:${domain}`
+        : null;
+      const nameKeys = normalizedName ? priorGroupKeysByName.get(normalizedName) : null;
+      const uniqueNameKey = nameKeys?.size === 1 ? [...nameKeys][0] : null;
+      if (domainKey && uniqueNameKey && domainKey !== uniqueNameKey) {
+        return null;
+      }
+      if (domainKey) {
+        matchedKey = domainKey;
+      } else if (uniqueNameKey) {
+        matchedKey = uniqueNameKey;
+      } else if (nameKeys && nameKeys.size > 1) {
+        return null;
+      }
+    }
+    if (matchedKey) groups.get(matchedKey).current += 1;
+  }
+  let topDrop = null;
+  for (const group of groups.values()) {
+    const dropped = group.prior - group.current;
+    if (dropped <= 0) continue;
+    if (
+      !topDrop ||
+      dropped > topDrop.dropped ||
+      (dropped === topDrop.dropped && group.prior > topDrop.prior)
+    ) {
+      topDrop = {
+        key: group.key,
+        label: group.label,
+        prior: group.prior,
+        current: group.current,
+        dropped,
+      };
+    }
+  }
+  if (!topDrop || topDrop.prior <= priorCount / 2) return null;
+  const remainingPrior = priorCount - topDrop.prior;
+  let retainedOther = 0;
+  for (const group of groups.values()) {
+    if (group.key === topDrop.key) continue;
+    retainedOther += Math.min(group.current, group.prior);
+  }
+  const otherMinRatio = Math.max(minRatio, SINGLE_COMPANY_OTHER_MIN_RETENTION);
+  if (remainingPrior > 0 && retainedOther / remainingPrior < otherMinRatio) {
+    return null;
+  }
+  return {
+    label: topDrop.label,
+    prior: topDrop.prior,
+    current: topDrop.current,
+    dropped: topDrop.dropped,
+    remainingPrior,
+    remainingCurrent: retainedOther,
+  };
+}
+
 async function assertInternationalSnapshotHealth(rows, countryGroups, previous, board) {
   if (!previous || previous.listings.length === 0) return;
   if (process.env.DREAMWORK_JOB_LIST_ALLOW_INTERNATIONAL_SNAPSHOT_RESET === "1") {
@@ -1425,8 +1562,22 @@ async function assertInternationalSnapshotHealth(rows, countryGroups, previous, 
   const minRatio = board.minCountryPreviousCountRatio ?? 0.5;
   for (const [code, priorCount] of Object.entries(priorCounts)) {
     if (!Number.isFinite(priorCount) || priorCount < minGuardRows) continue;
-    const currentCount = countryGroups.get(code)?.length ?? 0;
+    const currentCountryRows = countryGroups.get(code) ?? [];
+    const currentCount = currentCountryRows.length;
     if (currentCount / priorCount < minRatio) {
+      const singleCompany = explainSingleCompanyCountryDrop(
+        code,
+        priorCount,
+        currentCountryRows,
+        previous.listings,
+        minRatio,
+      );
+      if (singleCompany) {
+        console.warn(
+          `::warning title=International country single-company drop::${code} fell from ${priorCount} to ${currentCount} roles because ${singleCompany.label} dropped ${singleCompany.dropped} of ${singleCompany.prior} roles (other companies: ${singleCompany.remainingCurrent} current vs ${singleCompany.remainingPrior} previous).`,
+        );
+        continue;
+      }
       throw new Error(
         `International country health check failed for ${code}: ${currentCount} current vs ${priorCount} previous roles. Minimum retention is ${(minRatio * 100).toFixed(1)}%. Refusing to overwrite the international list.`,
       );
