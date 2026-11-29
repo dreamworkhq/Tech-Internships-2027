@@ -2,18 +2,20 @@
 
 [← International index](../INTERNATIONAL.md) · [US internships](../README.md) · [Business internships](../BUSINESS.md) · [Crypto internships](../CRYPTO.md)
 
-**1 currently open roles** · Updated **2026-11-25**
+**3 currently open roles** · Updated **2026-11-29**
 
 These roles are grouped by their posted work location. Check each listing for work authorization, visa, and relocation requirements.
 
-- [Other](#other-1) · 1 roles
+- [Other](#other-3) · 3 roles
 
 <!-- TABLE_START (auto-generated: do not edit by hand; edits are overwritten daily) -->
 
-### Other (1)
+### Other (3)
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **[Kiongroup](https://www.dreamworkhq.com/c/kiongroup.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Java Software Engineer Intern](https://www.dreamworkhq.com/job/b2ca9018-c670-4484-af81-aace3dbdd1bc?utm_source=github&utm_campaign=gh-tech-internships) | Kaunas, Lithuania (Hybrid) |  | 4d |
+| **[Eneba](https://www.dreamworkhq.com/c/eneba.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Software Engineer (paid internship)](https://www.dreamworkhq.com/job/7bfe13fb-5bd8-46e9-bd20-96741b0f7efa?utm_source=github&utm_campaign=gh-tech-internships) | Kaunas |  | 1d |
+| **[The Citco Group Limited](https://www.dreamworkhq.com/c/citco.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Citco Vilnius Internship Program Winter 2026/2027 – Business & Data Ana…](https://www.dreamworkhq.com/job/5bc55a51-0351-4a24-bc9d-c28e0de3fe51?utm_source=github&utm_campaign=gh-tech-internships) | Vilniaus Apskritis, Lithuania (Hybrid) |  | 3d |
+| **[Kiongroup](https://www.dreamworkhq.com/c/kiongroup.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Java Software Engineer Intern](https://www.dreamworkhq.com/job/b2ca9018-c670-4484-af81-aace3dbdd1bc?utm_source=github&utm_campaign=gh-tech-internships) | Kaunas, Lithuania (Hybrid) |  | 8d |
 
 <!-- TABLE_END -->
