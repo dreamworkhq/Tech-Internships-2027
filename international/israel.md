@@ -2,22 +2,21 @@
 
 [← International index](../INTERNATIONAL.md) · [US internships](../README.md) · [Business internships](../BUSINESS.md) · [Crypto internships](../CRYPTO.md)
 
-**11 currently open roles** · Updated **2026-12-01**
+**10 currently open roles** · Updated **2026-12-02**
 
 These roles are grouped by their posted work location. Check each listing for work authorization, visa, and relocation requirements.
 
-- [Engineering](#engineering-10) · 10 roles
+- [Engineering](#engineering-9) · 9 roles
 - [Other](#other-1) · 1 roles
 
 <!-- TABLE_START (auto-generated: do not edit by hand; edits are overwritten daily) -->
 
-### Engineering (10)
+### Engineering (9)
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **[Marvell Technology](https://www.dreamworkhq.com/c/marvell.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Design Verification - Intern](https://www.dreamworkhq.com/job/afbd09ce-e9d4-4533-94e5-8f08267b8567?utm_source=github&utm_campaign=gh-tech-internships) | Yokneam |  | 5d |
-| **[Marvell Technology](https://www.dreamworkhq.com/c/marvell.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Physical Design Intern](https://www.dreamworkhq.com/job/b51aff1e-e34a-4962-98a0-14e4f8892fc8?utm_source=github&utm_campaign=gh-tech-internships) | Yokneam |  | 15d |
-| **[PayPal](https://www.dreamworkhq.com/c/paypal.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Software Engineer Intern](https://www.dreamworkhq.com/job/d85e93d3-b63c-4bb7-885b-8f5a0e0fa2a3?utm_source=github&utm_campaign=gh-tech-internships) | Tel Aviv, Tel Aviv District, Israel (Hybrid) |  | 15d |
+| **[Marvell Technology](https://www.dreamworkhq.com/c/marvell.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Design Verification - Intern](https://www.dreamworkhq.com/job/afbd09ce-e9d4-4533-94e5-8f08267b8567?utm_source=github&utm_campaign=gh-tech-internships) | Yokneam |  | 7d |
+| **[Marvell Technology](https://www.dreamworkhq.com/c/marvell.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Physical Design Intern](https://www.dreamworkhq.com/job/b51aff1e-e34a-4962-98a0-14e4f8892fc8?utm_source=github&utm_campaign=gh-tech-internships) | Yokneam |  | 16d |
 | **[Amazon](https://www.dreamworkhq.com/c/amazon.com?utm_source=github&utm_campaign=gh-tech-internships)** | [2027 Software Dev Engineer Intern - Tel-Aviv, Israel](https://www.dreamworkhq.com/job/1a02e231-fbd0-4f71-a768-1631582f8c23?utm_source=github&utm_campaign=gh-tech-internships) | IL, Tel Aviv |  | 1mo |
 | **[Amazon](https://www.dreamworkhq.com/c/amazon.com?utm_source=github&utm_campaign=gh-tech-internships)** | [2027 Software Dev Engineer Intern - Haifa, Israel](https://www.dreamworkhq.com/job/514c7d22-423f-4c5b-b257-dda8da9a11c0?utm_source=github&utm_campaign=gh-tech-internships) | IL, Haifa |  | 1mo |
 | **[Marvell Technology](https://www.dreamworkhq.com/c/marvell.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Design Verification- Intern](https://www.dreamworkhq.com/job/f6d6d5f7-ab86-418d-a1cd-d69f8cffaa49?utm_source=github&utm_campaign=gh-tech-internships) | IL - Petah Tikva |  | 1mo |
@@ -30,6 +29,6 @@ These roles are grouped by their posted work location. Check each listing for wo
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **[Microsoft](https://www.dreamworkhq.com/c/microsoft.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Security Research Internship Opportunities](https://www.dreamworkhq.com/job/2a356509-3c40-43a8-a5ae-e901d67061bc?utm_source=github&utm_campaign=gh-tech-internships) | Herzliya, Tel Aviv, Israel (Hybrid) |  | 8d |
+| **[Microsoft](https://www.dreamworkhq.com/c/microsoft.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Security Research Internship Opportunities](https://www.dreamworkhq.com/job/2a356509-3c40-43a8-a5ae-e901d67061bc?utm_source=github&utm_campaign=gh-tech-internships) | Herzliya, Tel Aviv, Israel (Hybrid) |  | 9d |
 
 <!-- TABLE_END -->

@@ -2,7 +2,7 @@
 
 [← US internships](README.md) · [Business internships](BUSINESS.md) · [Crypto internships](CRYPTO.md)
 
-**1616 country-located roles** across **67 countries** · **2 explicitly global remote** · Updated **2026-12-01**
+**1602 country-located roles** across **69 countries** · **1 explicitly global remote** · Updated **2026-12-02**
 
 This list is partial: 2 of its searches reached the public listings API's 1,000-row limit, so some open roles are missing.
 
@@ -10,56 +10,57 @@ This is the international view of the same verified-open internship corpus. Coun
 
 | Country | Open roles |
 | --- | ---: |
-| [Singapore](international/singapore.md) | 221 |
-| [Canada](international/canada.md) | 147 |
-| [India](international/india.md) | 115 |
-| [United Kingdom](international/united-kingdom.md) | 94 |
-| [China](international/china.md) | 92 |
-| [France](international/france.md) | 70 |
+| [Singapore](international/singapore.md) | 228 |
+| [Canada](international/canada.md) | 145 |
+| [India](international/india.md) | 108 |
+| [United Kingdom](international/united-kingdom.md) | 90 |
+| [China](international/china.md) | 84 |
+| [France](international/france.md) | 68 |
 | [Malaysia](international/malaysia.md) | 65 |
 | [Netherlands](international/netherlands.md) | 62 |
-| [Taiwan](international/taiwan.md) | 59 |
-| [Germany](international/germany.md) | 54 |
-| [Vietnam](international/vietnam.md) | 50 |
-| [Italy](international/italy.md) | 46 |
-| [Poland](international/poland.md) | 43 |
-| [Switzerland](international/switzerland.md) | 33 |
-| [Mexico](international/mexico.md) | 32 |
-| [Spain](international/spain.md) | 32 |
+| [Taiwan](international/taiwan.md) | 61 |
+| [Germany](international/germany.md) | 55 |
+| [Vietnam](international/vietnam.md) | 52 |
+| [Italy](international/italy.md) | 47 |
+| [Poland](international/poland.md) | 45 |
 | [Belgium](international/belgium.md) | 30 |
-| [Brazil](international/brazil.md) | 28 |
-| [Hong Kong SAR China](international/hong-kong-sar-china.md) | 21 |
+| [Mexico](international/mexico.md) | 30 |
+| [Spain](international/spain.md) | 30 |
+| [Brazil](international/brazil.md) | 29 |
+| [Switzerland](international/switzerland.md) | 26 |
+| [Hong Kong SAR China](international/hong-kong-sar-china.md) | 23 |
+| [Thailand](international/thailand.md) | 21 |
 | [Australia](international/australia.md) | 20 |
 | [Portugal](international/portugal.md) | 20 |
-| [Thailand](international/thailand.md) | 20 |
 | [Ireland](international/ireland.md) | 19 |
-| [Czechia](international/czechia.md) | 18 |
-| [Philippines](international/philippines.md) | 16 |
-| [Indonesia](international/indonesia.md) | 14 |
+| [Czechia](international/czechia.md) | 17 |
+| [Philippines](international/philippines.md) | 15 |
+| [Indonesia](international/indonesia.md) | 13 |
 | [Croatia](international/croatia.md) | 12 |
-| [Israel](international/israel.md) | 11 |
 | [Ukraine](international/ukraine.md) | 11 |
 | [Colombia](international/colombia.md) | 10 |
+| [Israel](international/israel.md) | 10 |
 | [Luxembourg](international/luxembourg.md) | 9 |
 | [Peru](international/peru.md) | 9 |
-| [Puerto Rico](international/puerto-rico.md) | 9 |
 | [Romania](international/romania.md) | 9 |
 | [Hungary](international/hungary.md) | 8 |
+| [Japan](international/japan.md) | 8 |
+| [Serbia](international/serbia.md) | 8 |
 | [South Korea](international/south-korea.md) | 8 |
 | [Argentina](international/argentina.md) | 7 |
-| [Serbia](international/serbia.md) | 7 |
+| [Puerto Rico](international/puerto-rico.md) | 7 |
 | [South Africa](international/south-africa.md) | 7 |
 | [Austria](international/austria.md) | 6 |
 | [Sri Lanka](international/sri-lanka.md) | 6 |
 | [Türkiye](international/turkiye.md) | 6 |
 | [Costa Rica](international/costa-rica.md) | 5 |
-| [Japan](international/japan.md) | 5 |
 | [New Zealand](international/new-zealand.md) | 5 |
 | [Slovakia](international/slovakia.md) | 5 |
-| [Finland](international/finland.md) | 4 |
 | [Sweden](international/sweden.md) | 4 |
 | [United Arab Emirates](international/united-arab-emirates.md) | 4 |
+| [Belarus](international/belarus.md) | 3 |
 | [Chile](international/chile.md) | 3 |
+| [Finland](international/finland.md) | 3 |
 | [Lithuania](international/lithuania.md) | 3 |
 | [Bulgaria](international/bulgaria.md) | 2 |
 | [Denmark](international/denmark.md) | 2 |
@@ -73,19 +74,19 @@ This is the international view of the same verified-open internship corpus. Coun
 | [Cambodia](international/cambodia.md) | 1 |
 | [Greece](international/greece.md) | 1 |
 | [North Macedonia](international/north-macedonia.md) | 1 |
+| [Pakistan](international/pakistan.md) | 1 |
 | [Qatar](international/qatar.md) | 1 |
 | [Russia](international/russia.md) | 1 |
 | [Saudi Arabia](international/saudi-arabia.md) | 1 |
 | [Suriname](international/suriname.md) | 1 |
 
-## Global remote (2)
+## Global remote (1)
 
 Only roles whose listing explicitly says applicants can work from anywhere appear here. A role merely labeled "Remote" is not treated as globally available.
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
 | **[Yotta](https://www.dreamworkhq.com/c/yottalabs.ai?utm_source=github&utm_campaign=gh-tech-internships)** | [Research Engineer Intern - AI Systems](https://www.dreamworkhq.com/job/8b4a8a28-5248-4a7c-9985-0db6583a0c85?utm_source=github&utm_campaign=gh-tech-internships) | Remote (United States) |  | 3mo |
-| **[DeliveryHero](https://www.dreamworkhq.com/c/deliveryhero.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Data Analyst Intern](https://www.dreamworkhq.com/job/99b4692a-4928-4f20-b509-2bcee4b68ba6?utm_source=github&utm_campaign=gh-tech-internships) | Remote (Barcelona, , Spain) |  | 5mo |
 
 ## Coverage notes
 
