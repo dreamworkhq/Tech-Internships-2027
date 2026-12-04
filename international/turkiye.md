@@ -2,7 +2,7 @@
 
 [← International index](../INTERNATIONAL.md) · [US internships](../README.md) · [Business internships](../BUSINESS.md) · [Crypto internships](../CRYPTO.md)
 
-**5 currently open roles** · Updated **2026-12-03**
+**5 currently open roles** · Updated **2026-12-04**
 
 These roles are grouped by their posted work location. Check each listing for work authorization, visa, and relocation requirements.
 
@@ -14,9 +14,9 @@ These roles are grouped by their posted work location. Check each listing for wo
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **[Novartis](https://www.dreamworkhq.com/c/novartis.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Long Term IT Intern, AI & Power Platform](https://www.dreamworkhq.com/job/151d6fd0-1bb5-4552-93bb-0e232a047065?utm_source=github&utm_campaign=gh-tech-internships) | İstanbul Kurtköy |  | 28d |
-| **[Analog Devices](https://www.dreamworkhq.com/c/analog.com?utm_source=github&utm_campaign=gh-tech-internships)** | [RF Design Engineering Summer Intern](https://www.dreamworkhq.com/job/712f259f-76a9-4af2-93eb-7d1ec8519839?utm_source=github&utm_campaign=gh-tech-internships) | Turkey, Istanbul, Bilisim Vadisi |  | 29d |
-| **[Analog Devices](https://www.dreamworkhq.com/c/analog.com?utm_source=github&utm_campaign=gh-tech-internships)** | [RF Design Engineering Intern](https://www.dreamworkhq.com/job/ad2d6abf-b9c3-4d31-a02b-77f1a0fa4dae?utm_source=github&utm_campaign=gh-tech-internships) | Turkey, Istanbul, Bilisim Vadisi |  | 29d |
+| **[Novartis](https://www.dreamworkhq.com/c/novartis.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Long Term IT Intern, AI & Power Platform](https://www.dreamworkhq.com/job/151d6fd0-1bb5-4552-93bb-0e232a047065?utm_source=github&utm_campaign=gh-tech-internships) | İstanbul Kurtköy |  | 1mo |
+| **[Analog Devices](https://www.dreamworkhq.com/c/analog.com?utm_source=github&utm_campaign=gh-tech-internships)** | [RF Design Engineering Summer Intern](https://www.dreamworkhq.com/job/712f259f-76a9-4af2-93eb-7d1ec8519839?utm_source=github&utm_campaign=gh-tech-internships) | Turkey, Istanbul, Bilisim Vadisi |  | 1mo |
+| **[Analog Devices](https://www.dreamworkhq.com/c/analog.com?utm_source=github&utm_campaign=gh-tech-internships)** | [RF Design Engineering Intern](https://www.dreamworkhq.com/job/ad2d6abf-b9c3-4d31-a02b-77f1a0fa4dae?utm_source=github&utm_campaign=gh-tech-internships) | Turkey, Istanbul, Bilisim Vadisi |  | 1mo |
 | **[1000](https://www.dreamworkhq.com/c/1000company.com.br?utm_source=github&utm_campaign=gh-tech-internships)** | [Summer Internship 2027: Analytics & Insights](https://www.dreamworkhq.com/job/890a2f90-6b26-4b3a-b398-9863b6af1aed?utm_source=github&utm_campaign=gh-tech-internships) | ISTANBUL GENERAL OFFICE |  | 1mo |
 | **[Amazon](https://www.dreamworkhq.com/c/amazon.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Business Intelligence Engineer Internship Turkey](https://www.dreamworkhq.com/job/dfc373d8-9e45-4569-9763-ec486774916c?utm_source=github&utm_campaign=gh-tech-internships) | TR, Istanbul |  | 1mo |
 

@@ -2,7 +2,7 @@
 
 [← International index](../INTERNATIONAL.md) · [US internships](../README.md) · [Business internships](../BUSINESS.md) · [Crypto internships](../CRYPTO.md)
 
-**8 currently open roles** · Updated **2026-12-03**
+**8 currently open roles** · Updated **2026-12-04**
 
 These roles are grouped by their posted work location. Check each listing for work authorization, visa, and relocation requirements.
 
@@ -15,10 +15,10 @@ These roles are grouped by their posted work location. Check each listing for wo
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **[Formlabs](https://www.dreamworkhq.com/c/formlabs.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Software Engineer Intern (Full stack)](https://www.dreamworkhq.com/job/c745344f-7918-49e6-9721-51f370d88bb1?utm_source=github&utm_campaign=gh-tech-internships) | Budapest, Hungary (Hybrid) |  | 8d |
-| **[GEHC External Site](https://www.dreamworkhq.com/c/gehc.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Advanced Visualization software engineering intern](https://www.dreamworkhq.com/job/78547531-3b3c-4a16-a150-6c5769098e76?utm_source=github&utm_campaign=gh-tech-internships) | HUN02-01-Budapest-Vaci Greens C (Hybrid) |  | 8d |
-| **[Aumovio](https://www.dreamworkhq.com/c/aumovio.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Road Infrastructure Annotation Intern (3D) - Fixed-term until February …](https://www.dreamworkhq.com/job/b5793c5c-cd9a-4a3a-8124-31ed14789007?utm_source=github&utm_campaign=gh-tech-internships) | Budapest, , Hungary |  | 8d |
-| **[Cloudera](https://www.dreamworkhq.com/c/cloudera.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Software Engineering Intern – Cloud and Platform Systems (Hungary based…](https://www.dreamworkhq.com/job/390946d5-e73a-4d5c-89e6-5d753b40bf72?utm_source=github&utm_campaign=gh-tech-internships) | Hungary > Budapest (Hybrid) |  | 28d |
+| **[Formlabs](https://www.dreamworkhq.com/c/formlabs.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Software Engineer Intern (Full stack)](https://www.dreamworkhq.com/job/c745344f-7918-49e6-9721-51f370d88bb1?utm_source=github&utm_campaign=gh-tech-internships) | Budapest, Hungary (Hybrid) |  | 9d |
+| **[GEHC External Site](https://www.dreamworkhq.com/c/gehc.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Advanced Visualization software engineering intern](https://www.dreamworkhq.com/job/78547531-3b3c-4a16-a150-6c5769098e76?utm_source=github&utm_campaign=gh-tech-internships) | HUN02-01-Budapest-Vaci Greens C (Hybrid) |  | 9d |
+| **[Aumovio](https://www.dreamworkhq.com/c/aumovio.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Road Infrastructure Annotation Intern (3D) - Fixed-term until February …](https://www.dreamworkhq.com/job/b5793c5c-cd9a-4a3a-8124-31ed14789007?utm_source=github&utm_campaign=gh-tech-internships) | Budapest, , Hungary |  | 10d |
+| **[Cloudera](https://www.dreamworkhq.com/c/cloudera.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Software Engineering Intern – Cloud and Platform Systems (Hungary based…](https://www.dreamworkhq.com/job/390946d5-e73a-4d5c-89e6-5d753b40bf72?utm_source=github&utm_campaign=gh-tech-internships) | Hungary > Budapest (Hybrid) |  | 29d |
 | **[Silabs](https://www.dreamworkhq.com/c/silabs.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Software Development in Test Intern](https://www.dreamworkhq.com/job/15017b04-fe4a-4a02-8039-a001eb3f2912?utm_source=github&utm_campaign=gh-tech-internships) | Budapest |  | 1mo |
 | **[PTC](https://www.dreamworkhq.com/c/ptc.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Software Developer Intern](https://www.dreamworkhq.com/job/d9f1980a-e37d-424c-8195-a561f048aa0c?utm_source=github&utm_campaign=gh-tech-internships) | Budapest, Hungary |  | 1mo |
 | **[Aumovio](https://www.dreamworkhq.com/c/aumovio.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Odometry Algorithm Developer Intern](https://www.dreamworkhq.com/job/626b7e3f-7f2d-4113-9ae6-e33dfe140487?utm_source=github&utm_campaign=gh-tech-internships) | Budapest, , Hungary |  | 1mo |

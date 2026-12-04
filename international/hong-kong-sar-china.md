@@ -2,7 +2,7 @@
 
 [← International index](../INTERNATIONAL.md) · [US internships](../README.md) · [Business internships](../BUSINESS.md) · [Crypto internships](../CRYPTO.md)
 
-**22 currently open roles** · Updated **2026-12-03**
+**22 currently open roles** · Updated **2026-12-04**
 
 These roles are grouped by their posted work location. Check each listing for work authorization, visa, and relocation requirements.
 
@@ -15,8 +15,8 @@ These roles are grouped by their posted work location. Check each listing for wo
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **[QIMA](https://www.dreamworkhq.com/c/qima.com?utm_source=github&utm_campaign=gh-tech-internships)** | [AI Engineer - Internship (F/M)](https://www.dreamworkhq.com/job/6be5098b-ceb0-47c9-87eb-c557c4c97a28?utm_source=github&utm_campaign=gh-tech-internships) | Hong Kong, , Hong Kong |  | 5d |
-| **[Schonfeld](https://www.dreamworkhq.com/c/schonfeld.com?utm_source=github&utm_campaign=gh-tech-internships)** | [2027 Software Engineering Intern](https://www.dreamworkhq.com/job/5ce79779-04ec-4d7a-a76d-e614b1f4e9a3?utm_source=github&utm_campaign=gh-tech-internships) | Hong Kong, Hong Kong |  | 18d |
+| **[QIMA](https://www.dreamworkhq.com/c/qima.com?utm_source=github&utm_campaign=gh-tech-internships)** | [AI Engineer - Internship (F/M)](https://www.dreamworkhq.com/job/6be5098b-ceb0-47c9-87eb-c557c4c97a28?utm_source=github&utm_campaign=gh-tech-internships) | Hong Kong, , Hong Kong |  | 7d |
+| **[Schonfeld](https://www.dreamworkhq.com/c/schonfeld.com?utm_source=github&utm_campaign=gh-tech-internships)** | [2027 Software Engineering Intern](https://www.dreamworkhq.com/job/5ce79779-04ec-4d7a-a76d-e614b1f4e9a3?utm_source=github&utm_campaign=gh-tech-internships) | Hong Kong, Hong Kong |  | 19d |
 | **[Schonfeld](https://www.dreamworkhq.com/c/schonfeld.com?utm_source=github&utm_campaign=gh-tech-internships)** | [2027 AI Forward Deployed Engineer Intern](https://www.dreamworkhq.com/job/43616a7e-dd2d-4c37-8325-aa37000da25f?utm_source=github&utm_campaign=gh-tech-internships) | Hong Kong, Hong Kong |  | 1mo |
 | **[Foresea Technologies](https://www.dreamworkhq.com/c/ovrsea.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Internship - AI Ops Builder & Automation](https://www.dreamworkhq.com/job/be3e02f0-1fbd-4fb3-b32c-a867c00a37eb?utm_source=github&utm_campaign=gh-tech-internships) | Hong Kong SAR |  | 1mo |
 | **[Schonfeld](https://www.dreamworkhq.com/c/schonfeld.com?utm_source=github&utm_campaign=gh-tech-internships)** | [2027 Quantitative C++ Developer Intern](https://www.dreamworkhq.com/job/582fe0ab-55d5-455b-acf2-7928742b25ed?utm_source=github&utm_campaign=gh-tech-internships) | Hong Kong, Hong Kong |  | 2mo |
@@ -27,17 +27,17 @@ These roles are grouped by their posted work location. Check each listing for wo
 | **[Nex](https://www.dreamworkhq.com/c/playthatmovesyou.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Summer 2027 \| Software Engineer Intern - Game Development (Creative & …](https://www.dreamworkhq.com/job/2388b803-f19a-4839-a50c-256f87a1e0fc?utm_source=github&utm_campaign=gh-tech-internships) | Hong Kong |  | 2mo |
 | **[Nex](https://www.dreamworkhq.com/c/playthatmovesyou.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Summer 2027 \| Software Engineer Intern (Engineering, Core Technology)](https://www.dreamworkhq.com/job/31eeb8a5-5106-424b-8281-57b553655b22?utm_source=github&utm_campaign=gh-tech-internships) | Hong Kong |  | 2mo |
 | **[Nex](https://www.dreamworkhq.com/c/playthatmovesyou.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Summer 2027 \| Software Engineer Intern - Game Development (Sports & Ac…](https://www.dreamworkhq.com/job/d5f46a9e-cfa2-4f74-8328-ceee399b7d64?utm_source=github&utm_campaign=gh-tech-internships) | Hong Kong |  | 2mo |
-| **[Jump Trading](https://www.dreamworkhq.com/c/jumptrading.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Campus C++ Software Engineer (Intern)](https://www.dreamworkhq.com/job/7c8ad9f4-1b13-4940-b05c-514551c94a6a?utm_source=github&utm_campaign=gh-tech-internships) | Hong Kong; Shanghai |  | 2mo |
-| **[Jump Trading](https://www.dreamworkhq.com/c/jumptrading.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Campus Python Software Engineer (Intern)](https://www.dreamworkhq.com/job/8afa7a6a-6637-47e6-8df9-e0596d20c227?utm_source=github&utm_campaign=gh-tech-internships) | Hong Kong; Shanghai |  | 2mo |
+| **[Jump Trading](https://www.dreamworkhq.com/c/jumptrading.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Campus C++ Software Engineer (Intern)](https://www.dreamworkhq.com/job/7c8ad9f4-1b13-4940-b05c-514551c94a6a?utm_source=github&utm_campaign=gh-tech-internships) | Hong Kong; Shanghai |  | 3mo |
+| **[Jump Trading](https://www.dreamworkhq.com/c/jumptrading.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Campus Python Software Engineer (Intern)](https://www.dreamworkhq.com/job/8afa7a6a-6637-47e6-8df9-e0596d20c227?utm_source=github&utm_campaign=gh-tech-internships) | Hong Kong; Shanghai |  | 3mo |
 | **[Imc](https://www.dreamworkhq.com/c/imc.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Software Engineer Intern 2027](https://www.dreamworkhq.com/job/5f47b790-384d-4dd9-8e0d-b1c213110113?utm_source=github&utm_campaign=gh-tech-internships) | Hong Kong, Hong Kong |  | 3mo |
 
 ### Other (7)
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **[Intactfc](https://www.dreamworkhq.com/c/intactfc.com?utm_source=github&utm_campaign=gh-tech-internships)** | [AI Developer - Internship/Co-op (Winter)](https://www.dreamworkhq.com/job/878727c6-e5ef-4753-8246-8555473bc195?utm_source=github&utm_campaign=gh-tech-internships) | Hong Kong Science Park, HK (Hybrid) |  | 1d |
-| **[Intactfc](https://www.dreamworkhq.com/c/intactfc.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Data Scientist - Internship/Co-op (Winter)](https://www.dreamworkhq.com/job/90f53b3d-deda-4b84-a822-f9215074cc18?utm_source=github&utm_campaign=gh-tech-internships) | Hong Kong Science Park, HK (Hybrid) |  | 1d |
-| **[AIA](https://www.dreamworkhq.com/c/aia.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Digital Platform, Intern](https://www.dreamworkhq.com/job/ac9377d1-26ec-40a3-abfe-2fcac7ea2aad?utm_source=github&utm_campaign=gh-tech-internships) | Hong Kong, HK-AIA Hong Kong & Macau |  | 2d |
+| **[Intactfc](https://www.dreamworkhq.com/c/intactfc.com?utm_source=github&utm_campaign=gh-tech-internships)** | [AI Developer - Internship/Co-op (Winter)](https://www.dreamworkhq.com/job/878727c6-e5ef-4753-8246-8555473bc195?utm_source=github&utm_campaign=gh-tech-internships) | Hong Kong Science Park, HK (Hybrid) |  | 2d |
+| **[Intactfc](https://www.dreamworkhq.com/c/intactfc.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Data Scientist - Internship/Co-op (Winter)](https://www.dreamworkhq.com/job/90f53b3d-deda-4b84-a822-f9215074cc18?utm_source=github&utm_campaign=gh-tech-internships) | Hong Kong Science Park, HK (Hybrid) |  | 2d |
+| **[AIA](https://www.dreamworkhq.com/c/aia.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Digital Platform, Intern](https://www.dreamworkhq.com/job/ac9377d1-26ec-40a3-abfe-2fcac7ea2aad?utm_source=github&utm_campaign=gh-tech-internships) | Hong Kong, HK-AIA Hong Kong & Macau |  | 3d |
 | **[BASF](https://www.dreamworkhq.com/c/basf.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Intern, Data Analytics, Dispersions & Resins](https://www.dreamworkhq.com/job/653ed623-d350-40bc-9b03-0a34b578165d?utm_source=github&utm_campaign=gh-tech-internships) | Hong Kong |  | 1mo |
 | **[Bybit](https://www.dreamworkhq.com/c/bybit.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Big Data Development Engineer Intern](https://www.dreamworkhq.com/job/edeeee59-ade0-46e2-8911-5c7ea7360bfd?utm_source=github&utm_campaign=gh-tech-internships) | Hong Kong SAR |  | 2mo |
 | **[Quberesearchandtechnologies](https://www.dreamworkhq.com/c/qube.com?utm_source=github&utm_campaign=gh-tech-internships)** | [2027 - Internship, Security Engineer](https://www.dreamworkhq.com/job/bcc18fa8-e1bc-4b8b-80b8-1253e2460e59?utm_source=github&utm_campaign=gh-tech-internships) | Hong Kong |  | 3mo |
