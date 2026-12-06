@@ -2,7 +2,7 @@
 
 [← International index](../INTERNATIONAL.md) · [US internships](../README.md) · [Business internships](../BUSINESS.md) · [Crypto internships](../CRYPTO.md)
 
-**8 currently open roles** · Updated **2026-12-05**
+**8 currently open roles** · Updated **2026-12-06**
 
 These roles are grouped by their posted work location. Check each listing for work authorization, visa, and relocation requirements.
 
@@ -15,7 +15,7 @@ These roles are grouped by their posted work location. Check each listing for wo
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **[Moloco](https://www.dreamworkhq.com/c/moloco.com?utm_source=github&utm_campaign=gh-tech-internships)** | [QA Engineer Intern (3-month Internship)](https://www.dreamworkhq.com/job/fb05301a-3628-4efc-8d25-23021abf8421?utm_source=github&utm_campaign=gh-tech-internships) | Seoul, Korea |  | 9d |
+| **[Moloco](https://www.dreamworkhq.com/c/moloco.com?utm_source=github&utm_campaign=gh-tech-internships)** | [QA Engineer Intern (3-month Internship)](https://www.dreamworkhq.com/job/fb05301a-3628-4efc-8d25-23021abf8421?utm_source=github&utm_campaign=gh-tech-internships) | Seoul, Korea |  | 10d |
 | **[Moloco](https://www.dreamworkhq.com/c/moloco.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Machine Learning Engineer Intern (3-month Internship)](https://www.dreamworkhq.com/job/788c91f7-f7d1-4405-95b3-40f2fffe3773?utm_source=github&utm_campaign=gh-tech-internships) | Seoul, Korea |  | 1mo |
 | **[Moloco](https://www.dreamworkhq.com/c/moloco.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Software Engineer Intern (3 months)](https://www.dreamworkhq.com/job/667da21f-83ba-4886-b1c2-425be5155aad?utm_source=github&utm_campaign=gh-tech-internships) | Seoul, Korea |  | 2mo |
 | **[Palantir](https://www.dreamworkhq.com/c/palantir.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Forward Deployed Software Engineer, Internship - Commercial](https://www.dreamworkhq.com/job/06198623-e39b-4a37-bf60-f86188b21b71?utm_source=github&utm_campaign=gh-tech-internships) | Seoul, South Korea (Hybrid) |  | 3mo |
@@ -26,7 +26,7 @@ These roles are grouped by their posted work location. Check each listing for wo
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **[Zoyi](https://www.dreamworkhq.com/c/channeltalk.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Security Engineer Intern](https://www.dreamworkhq.com/job/d94e2de8-6dc5-4185-b479-ccf566987ea0?utm_source=github&utm_campaign=gh-tech-internships) | Gangnam District, Seoul | $35K | 11d |
+| **[Zoyi](https://www.dreamworkhq.com/c/channeltalk.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Security Engineer Intern](https://www.dreamworkhq.com/job/d94e2de8-6dc5-4185-b479-ccf566987ea0?utm_source=github&utm_campaign=gh-tech-internships) | Gangnam District, Seoul | $35K | 12d |
 | **[Sendbird](https://www.dreamworkhq.com/c/delight.ai?utm_source=github&utm_campaign=gh-tech-internships)** | [Forward Deployed Product Manager, Intern](https://www.dreamworkhq.com/job/d9772481-695b-4989-a5f1-dbe37b353f98?utm_source=github&utm_campaign=gh-tech-internships) | Seoul, South Korea |  | 6mo |
 
 <!-- TABLE_END -->
