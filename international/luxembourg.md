@@ -2,7 +2,7 @@
 
 [← International index](../INTERNATIONAL.md) · [US internships](../README.md) · [Business internships](../BUSINESS.md) · [Crypto internships](../CRYPTO.md)
 
-**8 currently open roles** · Updated **2026-12-06**
+**8 currently open roles** · Updated **2026-12-08**
 
 These roles are grouped by their posted work location. Check each listing for work authorization, visa, and relocation requirements.
 
@@ -15,8 +15,8 @@ These roles are grouped by their posted work location. Check each listing for wo
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **[Nttlimited](https://www.dreamworkhq.com/c/nttlimitedinternal.service-now.com?utm_source=github&utm_campaign=gh-tech-internships)** | [AI Engineer - Internship](https://www.dreamworkhq.com/job/565a02b3-5763-4e76-8f70-7c1687981050?utm_source=github&utm_campaign=gh-tech-internships) | Capellen, Luxembourg |  | 13d |
-| **[Amazon](https://www.dreamworkhq.com/c/amazon.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Data Engineer Internship](https://www.dreamworkhq.com/job/933b1c20-3429-4bd8-a3bf-73334e80ce33?utm_source=github&utm_campaign=gh-tech-internships) | LU, Luxembourg (Hybrid) |  | 25d |
+| **[Nttlimited](https://www.dreamworkhq.com/c/nttlimitedinternal.service-now.com?utm_source=github&utm_campaign=gh-tech-internships)** | [AI Engineer - Internship](https://www.dreamworkhq.com/job/565a02b3-5763-4e76-8f70-7c1687981050?utm_source=github&utm_campaign=gh-tech-internships) | Capellen, Luxembourg |  | 14d |
+| **[Amazon](https://www.dreamworkhq.com/c/amazon.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Data Engineer Internship](https://www.dreamworkhq.com/job/933b1c20-3429-4bd8-a3bf-73334e80ce33?utm_source=github&utm_campaign=gh-tech-internships) | LU, Luxembourg (Hybrid) |  | 26d |
 | **[BorgWarner](https://www.dreamworkhq.com/c/borgwarner.com?utm_source=github&utm_campaign=gh-tech-internships)** | [IT Intern](https://www.dreamworkhq.com/job/7fa794d1-3b06-4462-9720-6f62ba3af2aa?utm_source=github&utm_campaign=gh-tech-internships) | Bascharage - Luxembourg |  | 1mo |
 | **[Nttlimited](https://www.dreamworkhq.com/c/nttlimitedinternal.service-now.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Next-Generation Access Control Platform with Cisco ISE Internship](https://www.dreamworkhq.com/job/72c092de-b1df-4b6b-8f91-844402c8b288?utm_source=github&utm_campaign=gh-tech-internships) | Capellen, Luxembourg |  | 1mo |
 | **[Amazon](https://www.dreamworkhq.com/c/amazon.com?utm_source=github&utm_campaign=gh-tech-internships)** | [2027 Software Dev Engineer Intern - Luxembourg](https://www.dreamworkhq.com/job/315b8ad4-3245-4d03-bcb9-97fddbf2bd3a?utm_source=github&utm_campaign=gh-tech-internships) | LU, Luxembourg |  | 2mo |
@@ -25,7 +25,7 @@ These roles are grouped by their posted work location. Check each listing for wo
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **[Amazon](https://www.dreamworkhq.com/c/amazon.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Business Intelligence Intern Luxembourg](https://www.dreamworkhq.com/job/3e822a13-747b-4bf4-a6a0-032962ab133e?utm_source=github&utm_campaign=gh-tech-internships) | LU, Luxembourg |  | 17d |
+| **[Amazon](https://www.dreamworkhq.com/c/amazon.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Business Intelligence Intern Luxembourg](https://www.dreamworkhq.com/job/3e822a13-747b-4bf4-a6a0-032962ab133e?utm_source=github&utm_campaign=gh-tech-internships) | LU, Luxembourg |  | 18d |
 | **[Amazon](https://www.dreamworkhq.com/c/amazon.com?utm_source=github&utm_campaign=gh-tech-internships)** | [UX Design Intern Luxembourg, Interaction Design](https://www.dreamworkhq.com/job/ddcadd7e-543d-41f4-af28-5b621817972e?utm_source=github&utm_campaign=gh-tech-internships) | LU, Luxembourg |  | 1mo |
 | **[Bertelsmann-Jobs](https://www.dreamworkhq.com/c/bertelsmann.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Internship in Information Security Services](https://www.dreamworkhq.com/job/ea7d66b8-e660-4b6b-8f1c-34033f38200d?utm_source=github&utm_campaign=gh-tech-internships) | Luxembourg, , Luxembourg |  | 2mo |
 

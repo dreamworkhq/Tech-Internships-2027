@@ -2,7 +2,7 @@
 
 [← US internships](README.md) · [Business internships](BUSINESS.md) · [Crypto internships](CRYPTO.md)
 
-**1542 country-located roles** across **68 countries** · **1 explicitly global remote** · Updated **2026-12-06**
+**1552 country-located roles** across **68 countries** · **1 explicitly global remote** · Updated **2026-12-08**
 
 This list is partial: 2 of its searches reached the public listings API's 1,000-row limit, so some open roles are missing.
 
@@ -10,42 +10,43 @@ This is the international view of the same verified-open internship corpus. Coun
 
 | Country | Open roles |
 | --- | ---: |
-| [Singapore](international/singapore.md) | 208 |
-| [Canada](international/canada.md) | 140 |
-| [India](international/india.md) | 99 |
-| [China](international/china.md) | 91 |
-| [United Kingdom](international/united-kingdom.md) | 86 |
-| [France](international/france.md) | 62 |
-| [Malaysia](international/malaysia.md) | 62 |
+| [Singapore](international/singapore.md) | 211 |
+| [Canada](international/canada.md) | 137 |
+| [India](international/india.md) | 102 |
+| [China](international/china.md) | 92 |
+| [United Kingdom](international/united-kingdom.md) | 85 |
+| [France](international/france.md) | 61 |
+| [Malaysia](international/malaysia.md) | 61 |
 | [Netherlands](international/netherlands.md) | 60 |
 | [Taiwan](international/taiwan.md) | 59 |
 | [Germany](international/germany.md) | 58 |
+| [Vietnam](international/vietnam.md) | 55 |
 | [Italy](international/italy.md) | 53 |
-| [Vietnam](international/vietnam.md) | 52 |
-| [Poland](international/poland.md) | 39 |
-| [Brazil](international/brazil.md) | 31 |
-| [Mexico](international/mexico.md) | 30 |
+| [Poland](international/poland.md) | 38 |
+| [Switzerland](international/switzerland.md) | 32 |
+| [Brazil](international/brazil.md) | 29 |
+| [Mexico](international/mexico.md) | 29 |
 | [Belgium](international/belgium.md) | 28 |
 | [Spain](international/spain.md) | 28 |
-| [Switzerland](international/switzerland.md) | 28 |
-| [Australia](international/australia.md) | 21 |
-| [Hong Kong SAR China](international/hong-kong-sar-china.md) | 21 |
+| [Hong Kong SAR China](international/hong-kong-sar-china.md) | 22 |
 | [Thailand](international/thailand.md) | 21 |
-| [Portugal](international/portugal.md) | 20 |
+| [Australia](international/australia.md) | 20 |
+| [Portugal](international/portugal.md) | 19 |
 | [Czechia](international/czechia.md) | 18 |
 | [Ireland](international/ireland.md) | 17 |
-| [Philippines](international/philippines.md) | 15 |
-| [Indonesia](international/indonesia.md) | 13 |
+| [Philippines](international/philippines.md) | 14 |
 | [Croatia](international/croatia.md) | 12 |
+| [Indonesia](international/indonesia.md) | 12 |
+| [Japan](international/japan.md) | 11 |
+| [Belarus](international/belarus.md) | 10 |
 | [Colombia](international/colombia.md) | 10 |
-| [Japan](international/japan.md) | 10 |
+| [Hungary](international/hungary.md) | 9 |
 | [Israel](international/israel.md) | 9 |
-| [Ukraine](international/ukraine.md) | 9 |
 | [Argentina](international/argentina.md) | 8 |
-| [Hungary](international/hungary.md) | 8 |
 | [Luxembourg](international/luxembourg.md) | 8 |
 | [Romania](international/romania.md) | 8 |
 | [South Korea](international/south-korea.md) | 8 |
+| [Ukraine](international/ukraine.md) | 8 |
 | [Puerto Rico](international/puerto-rico.md) | 7 |
 | [Austria](international/austria.md) | 6 |
 | [Peru](international/peru.md) | 6 |
@@ -62,7 +63,6 @@ This is the international view of the same verified-open internship corpus. Coun
 | [Bulgaria](international/bulgaria.md) | 2 |
 | [Denmark](international/denmark.md) | 2 |
 | [Egypt](international/egypt.md) | 2 |
-| [Finland](international/finland.md) | 2 |
 | [Lithuania](international/lithuania.md) | 2 |
 | [Morocco](international/morocco.md) | 2 |
 | [Norway](international/norway.md) | 2 |
@@ -85,7 +85,7 @@ Only roles whose listing explicitly says applicants can work from anywhere appea
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **[Yotta](https://www.dreamworkhq.com/c/yottalabs.ai?utm_source=github&utm_campaign=gh-tech-internships)** | [Research Engineer Intern - AI Systems](https://www.dreamworkhq.com/job/8b4a8a28-5248-4a7c-9985-0db6583a0c85?utm_source=github&utm_campaign=gh-tech-internships) | Remote (United States) |  | 3mo |
+| **[Yotta](https://www.dreamworkhq.com/c/yottalabs.ai?utm_source=github&utm_campaign=gh-tech-internships)** | [Research Engineer Intern - AI Systems](https://www.dreamworkhq.com/job/8b4a8a28-5248-4a7c-9985-0db6583a0c85?utm_source=github&utm_campaign=gh-tech-internships) | Remote (United States) |  | 4mo |
 
 ## Coverage notes
 
