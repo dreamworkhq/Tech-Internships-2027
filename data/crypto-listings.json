@@ -1,10 +1,42 @@
 {
-  "generatedAt": "2026-12-07T01:10:59.960Z",
+  "generatedAt": "2026-12-08T07:01:33.520Z",
   "source": "https://www.dreamworkhq.com",
   "list": "Tech-Internships-2027",
   "scope": "crypto",
   "count": 64,
   "listings": [
+    {
+      "id": "3728c38c-ef5d-483f-9e06-e858f9241fda",
+      "title": "Backend and AI Agent Development Intern / 后端及AI Agent 开发实习生",
+      "company": "Bybit",
+      "companyDomain": "bybit.com",
+      "location": "Hong Kong SAR",
+      "locationCountryCode": "HK",
+      "functionPrimary": "Engineering",
+      "remoteType": "onsite",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryPeriod": null,
+      "postedAt": "2026-12-07T10:50:58.000Z",
+      "firstIndexedAt": "2026-12-07T13:30:56.127Z",
+      "url": "https://www.dreamworkhq.com/job/3728c38c-ef5d-483f-9e06-e858f9241fda?utm_source=github&utm_campaign=gh-tech-internships"
+    },
+    {
+      "id": "30c43e53-989b-41f4-a281-f5803b25c67f",
+      "title": "DeFi Quant Research Intern (Digital Assets Market Making) - Brussels",
+      "company": "Keyrock",
+      "companyDomain": "keyrock.com",
+      "location": "London",
+      "locationCountryCode": "GB",
+      "functionPrimary": "Research",
+      "remoteType": "onsite",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryPeriod": null,
+      "postedAt": "2026-12-06T00:43:41.689Z",
+      "firstIndexedAt": "2026-12-07T03:15:33.989Z",
+      "url": "https://www.dreamworkhq.com/job/30c43e53-989b-41f4-a281-f5803b25c67f?utm_source=github&utm_campaign=gh-tech-internships"
+    },
     {
       "id": "96d03c98-cace-47b0-a876-70f32ed0b8ab",
       "title": "Research Intern - Crypto Agility for Hardware Root of Trust",
@@ -406,22 +438,6 @@
       "url": "https://www.dreamworkhq.com/job/9f4de7ea-4ff6-4b24-b5f1-c21677791ce8?utm_source=github&utm_campaign=gh-tech-internships"
     },
     {
-      "id": "a0ce5d36-3eec-4e74-a0e6-31660eec9eb1",
-      "title": "Binance Accelerator Program - Growth Operations (BigPay)",
-      "company": "Binance",
-      "companyDomain": "binance.com",
-      "location": "Hong Kong; Malaysia; Singapore; Taiwan",
-      "locationCountryCode": "TW",
-      "functionPrimary": "Operations",
-      "remoteType": "remote",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryPeriod": null,
-      "postedAt": "2026-11-16T01:26:14.000Z",
-      "firstIndexedAt": "2026-11-25T23:16:27.406Z",
-      "url": "https://www.dreamworkhq.com/job/a0ce5d36-3eec-4e74-a0e6-31660eec9eb1?utm_source=github&utm_campaign=gh-tech-internships"
-    },
-    {
       "id": "aeb47da8-34db-4b7f-9959-5a1dab9d0c9f",
       "title": "Binance Accelerator Program - Affiliate BD (Greater China)",
       "company": "Binance",
@@ -452,22 +468,6 @@
       "postedAt": "2026-10-14T06:41:18.000Z",
       "firstIndexedAt": "2026-11-25T23:16:27.406Z",
       "url": "https://www.dreamworkhq.com/job/b29fdf7d-5e9d-4963-b354-e40331ecb054?utm_source=github&utm_campaign=gh-tech-internships"
-    },
-    {
-      "id": "ba88a8a6-5f23-4c73-a891-3a6231261fa7",
-      "title": "Binance Accelerator Program - User Communications Specialist (Chinese Content)",
-      "company": "Binance",
-      "companyDomain": "binance.com",
-      "location": "Hong Kong; Malaysia; Singapore",
-      "locationCountryCode": "SG",
-      "functionPrimary": "Operations",
-      "remoteType": "remote",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryPeriod": null,
-      "postedAt": "2026-11-25T01:51:44.000Z",
-      "firstIndexedAt": "2026-11-25T23:16:27.406Z",
-      "url": "https://www.dreamworkhq.com/job/ba88a8a6-5f23-4c73-a891-3a6231261fa7?utm_source=github&utm_campaign=gh-tech-internships"
     },
     {
       "id": "c6120b11-1f90-4b09-9046-52cf9a1c1118",
@@ -609,7 +609,7 @@
       "salaryMin": null,
       "salaryMax": null,
       "salaryPeriod": null,
-      "postedAt": "2026-11-16T21:34:10.506Z",
+      "postedAt": "2026-12-06T00:42:34.229Z",
       "firstIndexedAt": "2026-11-17T08:32:49.698Z",
       "url": "https://www.dreamworkhq.com/job/d3f8ebfc-5978-4d79-9d18-21135a10223a?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -625,7 +625,7 @@
       "salaryMin": null,
       "salaryMax": null,
       "salaryPeriod": null,
-      "postedAt": "2026-11-16T13:02:21.716Z",
+      "postedAt": "2026-12-06T00:44:06.908Z",
       "firstIndexedAt": "2026-11-17T08:32:49.698Z",
       "url": "https://www.dreamworkhq.com/job/f6118736-e789-453c-a7ae-298b9a8106d1?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -673,7 +673,7 @@
       "salaryMin": null,
       "salaryMax": null,
       "salaryPeriod": null,
-      "postedAt": "2026-11-03T14:24:32.021Z",
+      "postedAt": "2026-12-06T00:44:02.493Z",
       "firstIndexedAt": "2026-10-30T06:30:18.650Z",
       "url": "https://www.dreamworkhq.com/job/4215c8b1-6676-4df9-a18b-e64e0c031956?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -689,7 +689,7 @@
       "salaryMin": null,
       "salaryMax": null,
       "salaryPeriod": null,
-      "postedAt": "2026-11-03T14:24:00.276Z",
+      "postedAt": "2026-12-06T00:43:51.225Z",
       "firstIndexedAt": "2026-10-30T06:30:18.650Z",
       "url": "https://www.dreamworkhq.com/job/7a684bfc-ce74-48a4-abe2-8a68c6839a9b?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -705,7 +705,7 @@
       "salaryMin": null,
       "salaryMax": null,
       "salaryPeriod": null,
-      "postedAt": "2026-11-03T14:25:52.226Z",
+      "postedAt": "2026-12-06T00:42:30.444Z",
       "firstIndexedAt": "2026-10-30T06:30:18.650Z",
       "url": "https://www.dreamworkhq.com/job/f98f7355-b869-4574-b3fb-6a330de84d3d?utm_source=github&utm_campaign=gh-tech-internships"
     },
