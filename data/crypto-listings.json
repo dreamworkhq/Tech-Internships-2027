@@ -1,10 +1,42 @@
 {
-  "generatedAt": "2026-12-08T07:01:33.520Z",
+  "generatedAt": "2026-12-09T04:40:26.910Z",
   "source": "https://www.dreamworkhq.com",
   "list": "Tech-Internships-2027",
   "scope": "crypto",
-  "count": 64,
+  "count": 65,
   "listings": [
+    {
+      "id": "b39f2d64-776a-4540-b711-13044dda2fae",
+      "title": "DeFi Quant Trader Intern (Digital Assets Market Making) - Brussels",
+      "company": "Keyrock",
+      "companyDomain": "keyrock.com",
+      "location": "London",
+      "locationCountryCode": "GB",
+      "functionPrimary": "Research",
+      "remoteType": "onsite",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryPeriod": null,
+      "postedAt": "2026-12-08T14:20:53.092Z",
+      "firstIndexedAt": "2026-12-08T20:30:57.682Z",
+      "url": "https://www.dreamworkhq.com/job/b39f2d64-776a-4540-b711-13044dda2fae?utm_source=github&utm_campaign=gh-tech-internships"
+    },
+    {
+      "id": "4ee4d4cc-33fd-473f-81d7-6467a09b2c5b",
+      "title": "Test Development Engineer Intern / 测试实习生",
+      "company": "Bybit",
+      "companyDomain": "bybit.com",
+      "location": "Hong Kong SAR",
+      "locationCountryCode": "HK",
+      "functionPrimary": "Engineering",
+      "remoteType": "onsite",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryPeriod": null,
+      "postedAt": "2026-12-08T09:24:24.000Z",
+      "firstIndexedAt": "2026-12-08T20:01:11.206Z",
+      "url": "https://www.dreamworkhq.com/job/4ee4d4cc-33fd-473f-81d7-6467a09b2c5b?utm_source=github&utm_campaign=gh-tech-internships"
+    },
     {
       "id": "3728c38c-ef5d-483f-9e06-e858f9241fda",
       "title": "Backend and AI Agent Development Intern / 后端及AI Agent 开发实习生",
@@ -548,22 +580,6 @@
       "postedAt": "2026-11-23T21:31:25.000Z",
       "firstIndexedAt": "2026-11-25T00:31:35.467Z",
       "url": "https://www.dreamworkhq.com/job/f208a482-8e56-4021-a518-f6e0d9972abc?utm_source=github&utm_campaign=gh-tech-internships"
-    },
-    {
-      "id": "0deba083-593c-42d4-94c4-9c385e3d5e4b",
-      "title": "Software Engineer Intern",
-      "company": "Ritual",
-      "companyDomain": "ritual.io",
-      "location": null,
-      "locationCountryCode": null,
-      "functionPrimary": "Engineering",
-      "remoteType": "remote",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryPeriod": null,
-      "postedAt": "2026-11-24T18:32:09.000Z",
-      "firstIndexedAt": "2026-11-24T18:45:55.299Z",
-      "url": "https://www.dreamworkhq.com/job/0deba083-593c-42d4-94c4-9c385e3d5e4b?utm_source=github&utm_campaign=gh-tech-internships"
     },
     {
       "id": "b5e4ded6-b2a5-4d3c-8cd6-2dc4b711ea83",
