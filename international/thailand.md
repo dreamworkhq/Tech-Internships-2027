@@ -2,7 +2,7 @@
 
 [← International index](../INTERNATIONAL.md) · [US internships](../README.md) · [Business internships](../BUSINESS.md) · [Crypto internships](../CRYPTO.md)
 
-**21 currently open roles** · Updated **2026-12-09**
+**21 currently open roles** · Updated **2026-12-10**
 
 These roles are grouped by their posted work location. Check each listing for work authorization, visa, and relocation requirements.
 
@@ -15,7 +15,7 @@ These roles are grouped by their posted work location. Check each listing for wo
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **[Sertis](https://www.dreamworkhq.com/c/sertiscorp.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Software Engineer Intern](https://www.dreamworkhq.com/job/cd2995d8-87ac-4829-b66c-6d666d5bd5ba?utm_source=github&utm_campaign=gh-tech-internships) | Bangkok, Bangkok Metropolis, Thailand |  | 3d |
+| **[Sertis](https://www.dreamworkhq.com/c/sertiscorp.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Software Engineer Intern](https://www.dreamworkhq.com/job/cd2995d8-87ac-4829-b66c-6d666d5bd5ba?utm_source=github&utm_campaign=gh-tech-internships) | Bangkok, Bangkok Metropolis, Thailand |  | 4d |
 | **[Agoda](https://www.dreamworkhq.com/c/agoda.com?utm_source=github&utm_campaign=gh-tech-internships)** | [\[Summer Internship 2027\] Full-stack Internship BKK](https://www.dreamworkhq.com/job/3dcabdcc-bc7d-4412-9a5f-0c7b5c328639?utm_source=github&utm_campaign=gh-tech-internships) | Bangkok based |  | 1mo |
 | **[Agoda](https://www.dreamworkhq.com/c/agoda.com?utm_source=github&utm_campaign=gh-tech-internships)** | [\[Summer Internship 2027\] Data Platform Intern, Devops](https://www.dreamworkhq.com/job/58737944-a2b0-4e2e-8861-7adfc478e840?utm_source=github&utm_campaign=gh-tech-internships) | Bangkok based |  | 1mo |
 | **[Agoda](https://www.dreamworkhq.com/c/agoda.com?utm_source=github&utm_campaign=gh-tech-internships)** | [\[Summer Internship 2027\] Supply Full-stack Internship BKK](https://www.dreamworkhq.com/job/78504a00-dccd-4673-b90b-ecc2f724c432?utm_source=github&utm_campaign=gh-tech-internships) | Bangkok based |  | 1mo |
@@ -35,7 +35,7 @@ These roles are grouped by their posted work location. Check each listing for wo
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **[AnyMind Group](https://www.dreamworkhq.com/c/anymindgroup.com?utm_source=github&utm_campaign=gh-tech-internships)** | [\[INTERNSHIP\] Graphic Designer](https://www.dreamworkhq.com/job/8033433b-8373-4015-8236-b4aad7182576?utm_source=github&utm_campaign=gh-tech-internships) | Bangkok |  | 6d |
+| **[AnyMind Group](https://www.dreamworkhq.com/c/anymindgroup.com?utm_source=github&utm_campaign=gh-tech-internships)** | [\[INTERNSHIP\] Graphic Designer](https://www.dreamworkhq.com/job/8033433b-8373-4015-8236-b4aad7182576?utm_source=github&utm_campaign=gh-tech-internships) | Bangkok |  | 7d |
 | **[Agoda](https://www.dreamworkhq.com/c/agoda.com?utm_source=github&utm_campaign=gh-tech-internships)** | [\[Summer Internship 2027\] CEG Data Analytics Intern (Bangkok Based)](https://www.dreamworkhq.com/job/7082765e-ea6a-4d0e-869d-e6b7f3b52229?utm_source=github&utm_campaign=gh-tech-internships) | Bangkok |  | 1mo |
 | **[Agoda](https://www.dreamworkhq.com/c/agoda.com?utm_source=github&utm_campaign=gh-tech-internships)** | [\[Cooperative Internship 2027\] Security Analyst Intern, Security team](https://www.dreamworkhq.com/job/c7dc0dde-b5b6-4eed-956a-0a37e34f8618?utm_source=github&utm_campaign=gh-tech-internships) | Bangkok |  | 1mo |
 | **[Pwc](https://www.dreamworkhq.com/c/pwc.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Data Analytics Intern](https://www.dreamworkhq.com/job/585bd552-3d2a-49b3-a10c-3f6acd249403?utm_source=github&utm_campaign=gh-tech-internships) | Bangkok |  | 1mo |
