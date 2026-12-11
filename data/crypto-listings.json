@@ -1,42 +1,10 @@
 {
-  "generatedAt": "2026-12-10T08:33:32.192Z",
+  "generatedAt": "2026-12-11T10:09:51.398Z",
   "source": "https://www.dreamworkhq.com",
   "list": "Tech-Internships-2027",
   "scope": "crypto",
-  "count": 63,
+  "count": 60,
   "listings": [
-    {
-      "id": "a3fc6d3d-8437-4133-a98a-3977110f78c8",
-      "title": "Software Intern Engineer for Crypto and Cross Domain Solutions",
-      "company": "General Dynamics Mission Systems",
-      "companyDomain": null,
-      "location": "Scottsdale, Arizona, United States",
-      "locationCountryCode": "US",
-      "functionPrimary": "Engineering",
-      "remoteType": "onsite",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryPeriod": null,
-      "postedAt": "2026-12-09T20:17:34.000Z",
-      "firstIndexedAt": "2026-12-10T02:56:52.702Z",
-      "url": "https://www.dreamworkhq.com/job/a3fc6d3d-8437-4133-a98a-3977110f78c8?utm_source=github&utm_campaign=gh-tech-internships"
-    },
-    {
-      "id": "e8af6bf4-31da-4bbf-ab43-7ba8e6e6beb5",
-      "title": "DeFi Quant Trader Intern (Digital Assets Market Making) - Brussels",
-      "company": "Keyrock",
-      "companyDomain": null,
-      "location": "London",
-      "locationCountryCode": "GB",
-      "functionPrimary": "Research",
-      "remoteType": "onsite",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryPeriod": null,
-      "postedAt": "2026-12-09T10:29:58.000Z",
-      "firstIndexedAt": "2026-12-10T02:50:26.009Z",
-      "url": "https://www.dreamworkhq.com/job/e8af6bf4-31da-4bbf-ab43-7ba8e6e6beb5?utm_source=github&utm_campaign=gh-tech-internships"
-    },
     {
       "id": "85835ade-99ca-40ba-a3d9-7d2c54bab56d",
       "title": "Binance Accelerator Program - Growth Operations (BigPay)",
@@ -68,6 +36,22 @@
       "postedAt": "2026-12-09T05:00:00.000Z",
       "firstIndexedAt": "2026-12-09T16:17:39.346Z",
       "url": "https://www.dreamworkhq.com/job/717699dd-ab82-4ff1-ac5f-15132225cfbb?utm_source=github&utm_campaign=gh-tech-internships"
+    },
+    {
+      "id": "b39f2d64-776a-4540-b711-13044dda2fae",
+      "title": "DeFi Quant Trader Intern (Digital Assets Market Making) - Brussels",
+      "company": "Keyrock",
+      "companyDomain": "keyrock.com",
+      "location": "London",
+      "locationCountryCode": "GB",
+      "functionPrimary": "Research",
+      "remoteType": "onsite",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryPeriod": null,
+      "postedAt": "2026-12-08T14:20:53.092Z",
+      "firstIndexedAt": "2026-12-08T20:30:57.682Z",
+      "url": "https://www.dreamworkhq.com/job/b39f2d64-776a-4540-b711-13044dda2fae?utm_source=github&utm_campaign=gh-tech-internships"
     },
     {
       "id": "4ee4d4cc-33fd-473f-81d7-6467a09b2c5b",
@@ -438,22 +422,6 @@
       "url": "https://www.dreamworkhq.com/job/96a8b487-6a42-4c7c-9247-fdcf54d12e6c?utm_source=github&utm_campaign=gh-tech-internships"
     },
     {
-      "id": "9713bb32-2f02-4f6c-8bcf-7f5af9c29376",
-      "title": "Binance Accelerator Program - Brand Design",
-      "company": "Binance",
-      "companyDomain": "binance.com",
-      "location": "Australia; Malaysia; Singapore; United Arab Emirates",
-      "locationCountryCode": "AE",
-      "functionPrimary": "Design",
-      "remoteType": "remote",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryPeriod": null,
-      "postedAt": "2026-11-05T08:05:07.000Z",
-      "firstIndexedAt": "2026-11-25T23:16:27.406Z",
-      "url": "https://www.dreamworkhq.com/job/9713bb32-2f02-4f6c-8bcf-7f5af9c29376?utm_source=github&utm_campaign=gh-tech-internships"
-    },
-    {
       "id": "9caff8e7-a7cf-4b33-8685-1908fcb3e768",
       "title": "Binance Accelerator Program - Ads Implementation",
       "company": "Binance",
@@ -564,22 +532,6 @@
       "postedAt": "2026-11-09T04:30:23.000Z",
       "firstIndexedAt": "2026-11-25T23:16:27.406Z",
       "url": "https://www.dreamworkhq.com/job/dc23b43c-1355-4a76-b00e-52b7c092a0a4?utm_source=github&utm_campaign=gh-tech-internships"
-    },
-    {
-      "id": "f2ede822-8d87-439a-b150-62c9ccbf8a44",
-      "title": "Binance Accelerator Program - Public Relations",
-      "company": "Binance",
-      "companyDomain": "binance.com",
-      "location": "United Arab Emirates",
-      "locationCountryCode": "AE",
-      "functionPrimary": "Marketing",
-      "remoteType": "remote",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryPeriod": null,
-      "postedAt": "2026-10-29T07:10:43.000Z",
-      "firstIndexedAt": "2026-11-25T23:16:27.406Z",
-      "url": "https://www.dreamworkhq.com/job/f2ede822-8d87-439a-b150-62c9ccbf8a44?utm_source=github&utm_campaign=gh-tech-internships"
     },
     {
       "id": "f4225662-28e2-41a7-9c01-4f5568315d96",
