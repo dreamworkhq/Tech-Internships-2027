@@ -2,7 +2,7 @@
 
 [← International index](../INTERNATIONAL.md) · [US internships](../README.md) · [Business internships](../BUSINESS.md) · [Crypto internships](../CRYPTO.md)
 
-**8 currently open roles** · Updated **2026-12-10**
+**8 currently open roles** · Updated **2026-12-11**
 
 These roles are grouped by their posted work location. Check each listing for work authorization, visa, and relocation requirements.
 
@@ -14,8 +14,8 @@ These roles are grouped by their posted work location. Check each listing for wo
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **[Assurant](https://www.dreamworkhq.com/c/assurant.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Analytics Engineer Intern](https://www.dreamworkhq.com/job/f2196c18-c045-48ae-a752-73a8126ed0a2?utm_source=github&utm_campaign=gh-tech-internships) | Buenos Aires (Butty) |  | 4d |
-| **[Red Hat](https://www.dreamworkhq.com/c/redhat.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Business Analyst Intern](https://www.dreamworkhq.com/job/0e5ff4fb-9a4b-435f-9e49-e51d06d7c57d?utm_source=github&utm_campaign=gh-tech-internships) | Buenos Aires |  | 23d |
+| **[Assurant](https://www.dreamworkhq.com/c/assurant.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Analytics Engineer Intern](https://www.dreamworkhq.com/job/f2196c18-c045-48ae-a752-73a8126ed0a2?utm_source=github&utm_campaign=gh-tech-internships) | Buenos Aires (Butty) |  | 5d |
+| **[Red Hat](https://www.dreamworkhq.com/c/redhat.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Business Analyst Intern](https://www.dreamworkhq.com/job/0e5ff4fb-9a4b-435f-9e49-e51d06d7c57d?utm_source=github&utm_campaign=gh-tech-internships) | Buenos Aires |  | 24d |
 | **[Sezzle](https://www.dreamworkhq.com/c/sezzle.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Graphic Design Intern](https://www.dreamworkhq.com/job/becc6d68-ddd9-4b8f-98fe-ecb5f228b7cc?utm_source=github&utm_campaign=gh-tech-internships) | Remote (Argentina) |  | 1mo |
 | **[Sezzle](https://www.dreamworkhq.com/c/sezzle.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Product Manager Intern, ShopX(Rewards)](https://www.dreamworkhq.com/job/e5a24d3a-f011-44d2-bb85-32337c0e075a?utm_source=github&utm_campaign=gh-tech-internships) | Remote (Argentina, Remote) |  | 1mo |
 | **[Sezzle](https://www.dreamworkhq.com/c/sezzle.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Product Management Intern](https://www.dreamworkhq.com/job/12f977d7-2d11-4dcc-b04b-7318d242ca24?utm_source=github&utm_campaign=gh-tech-internships) | Remote (Argentina, Remote) |  | 2mo |
