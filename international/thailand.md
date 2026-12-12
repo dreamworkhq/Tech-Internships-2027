@@ -2,12 +2,12 @@
 
 [← International index](../INTERNATIONAL.md) · [US internships](../README.md) · [Business internships](../BUSINESS.md) · [Crypto internships](../CRYPTO.md)
 
-**22 currently open roles** · Updated **2026-12-11**
+**21 currently open roles** · Updated **2026-12-12**
 
 These roles are grouped by their posted work location. Check each listing for work authorization, visa, and relocation requirements.
 
 - [Engineering](#engineering-16) · 16 roles
-- [Other](#other-6) · 6 roles
+- [Other](#other-5) · 5 roles
 
 <!-- TABLE_START (auto-generated: do not edit by hand; edits are overwritten daily) -->
 
@@ -15,8 +15,8 @@ These roles are grouped by their posted work location. Check each listing for wo
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **[Bosch](https://www.dreamworkhq.com/c/bosch.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Internship 2027,PS-GH/ENG5-TH Test & Software Engineer (R&D Engineering…](https://www.dreamworkhq.com/job/b0e20916-29b1-4a63-b797-434979fd8601?utm_source=github&utm_campaign=gh-tech-internships) | Hemaraj Eastern Seaboard Industrial Estate,… |  | 0d |
-| **[Sertis](https://www.dreamworkhq.com/c/sertiscorp.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Software Engineer Intern](https://www.dreamworkhq.com/job/cd2995d8-87ac-4829-b66c-6d666d5bd5ba?utm_source=github&utm_campaign=gh-tech-internships) | Bangkok, Bangkok Metropolis, Thailand |  | 6d |
+| **[Bosch](https://www.dreamworkhq.com/c/bosch.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Internship 2027,PS-GH/ENG5-TH Test & Software Engineer (R&D Engineering…](https://www.dreamworkhq.com/job/b0e20916-29b1-4a63-b797-434979fd8601?utm_source=github&utm_campaign=gh-tech-internships) | Hemaraj Eastern Seaboard Industrial Estate,… |  | 1d |
+| **[Sertis](https://www.dreamworkhq.com/c/sertiscorp.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Software Engineer Intern](https://www.dreamworkhq.com/job/cd2995d8-87ac-4829-b66c-6d666d5bd5ba?utm_source=github&utm_campaign=gh-tech-internships) | Bangkok, Bangkok Metropolis, Thailand |  | 7d |
 | **[Agoda](https://www.dreamworkhq.com/c/agoda.com?utm_source=github&utm_campaign=gh-tech-internships)** | [\[Summer Internship 2027\] Full-stack Internship BKK](https://www.dreamworkhq.com/job/3dcabdcc-bc7d-4412-9a5f-0c7b5c328639?utm_source=github&utm_campaign=gh-tech-internships) | Bangkok based |  | 1mo |
 | **[Agoda](https://www.dreamworkhq.com/c/agoda.com?utm_source=github&utm_campaign=gh-tech-internships)** | [\[Summer Internship 2027\] Data Platform Intern, Devops](https://www.dreamworkhq.com/job/58737944-a2b0-4e2e-8861-7adfc478e840?utm_source=github&utm_campaign=gh-tech-internships) | Bangkok based |  | 1mo |
 | **[Agoda](https://www.dreamworkhq.com/c/agoda.com?utm_source=github&utm_campaign=gh-tech-internships)** | [\[Summer Internship 2027\] Supply Full-stack Internship BKK](https://www.dreamworkhq.com/job/78504a00-dccd-4673-b90b-ecc2f724c432?utm_source=github&utm_campaign=gh-tech-internships) | Bangkok based |  | 1mo |
@@ -32,15 +32,14 @@ These roles are grouped by their posted work location. Check each listing for wo
 | **[Bosch](https://www.dreamworkhq.com/c/bosch.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Internship 2026, Product Quality Management, Power Solutions (PS/QMM1.2…](https://www.dreamworkhq.com/job/60e734b3-55ab-4b6e-9a8c-e4bd20443c1a?utm_source=github&utm_campaign=gh-tech-internships) | Hemaraj Eastern Seaboard Industrial Estate,… |  | 6mo |
 | **[Bosch](https://www.dreamworkhq.com/c/bosch.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Internship 2026, Data Analyst Engineer, Power Solutions (HmjP/TEF4)](https://www.dreamworkhq.com/job/8887900d-6e07-42fe-b06a-b6c403c289c7?utm_source=github&utm_campaign=gh-tech-internships) | Hemaraj Eastern Seaboard Industrial Estate,… |  | 6mo |
 
-### Other (6)
+### Other (5)
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **[AnyMind Group](https://www.dreamworkhq.com/c/anymindgroup.com?utm_source=github&utm_campaign=gh-tech-internships)** | [\[INTERNSHIP\] Graphic Designer](https://www.dreamworkhq.com/job/8033433b-8373-4015-8236-b4aad7182576?utm_source=github&utm_campaign=gh-tech-internships) | Bangkok |  | 8d |
+| **[AnyMind Group](https://www.dreamworkhq.com/c/anymindgroup.com?utm_source=github&utm_campaign=gh-tech-internships)** | [\[INTERNSHIP\] Graphic Designer](https://www.dreamworkhq.com/job/8033433b-8373-4015-8236-b4aad7182576?utm_source=github&utm_campaign=gh-tech-internships) | Bangkok |  | 9d |
 | **[Agoda](https://www.dreamworkhq.com/c/agoda.com?utm_source=github&utm_campaign=gh-tech-internships)** | [\[Summer Internship 2027\] CEG Data Analytics Intern (Bangkok Based)](https://www.dreamworkhq.com/job/7082765e-ea6a-4d0e-869d-e6b7f3b52229?utm_source=github&utm_campaign=gh-tech-internships) | Bangkok |  | 1mo |
 | **[Agoda](https://www.dreamworkhq.com/c/agoda.com?utm_source=github&utm_campaign=gh-tech-internships)** | [\[Cooperative Internship 2027\] Security Analyst Intern, Security team](https://www.dreamworkhq.com/job/c7dc0dde-b5b6-4eed-956a-0a37e34f8618?utm_source=github&utm_campaign=gh-tech-internships) | Bangkok |  | 1mo |
 | **[Pwc](https://www.dreamworkhq.com/c/pwc.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Data Analytics Intern](https://www.dreamworkhq.com/job/585bd552-3d2a-49b3-a10c-3f6acd249403?utm_source=github&utm_campaign=gh-tech-internships) | Bangkok |  | 1mo |
 | **[Sertis](https://www.dreamworkhq.com/c/sertiscorp.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Data Scientist Intern](https://www.dreamworkhq.com/job/91671027-ef0a-4430-b287-3d1c63310110?utm_source=github&utm_campaign=gh-tech-internships) | Bangkok, Bangkok Metropolis, Thailand |  | 2mo |
-| **[Western Digital](https://www.dreamworkhq.com/c/westerndigital.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Intern - Automation Development Engineer (Studying Master's Degree)](https://www.dreamworkhq.com/job/04951ce3-b9fb-44e6-abb2-bb1e117140a8?utm_source=github&utm_campaign=gh-tech-internships) | BangPa-in, PHRA NAKHON SI AYUTTHAYA, Thaila… |  | 5mo |
 
 <!-- TABLE_END -->

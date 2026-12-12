@@ -2,7 +2,7 @@
 
 [← International index](../INTERNATIONAL.md) · [US internships](../README.md) · [Business internships](../BUSINESS.md) · [Crypto internships](../CRYPTO.md)
 
-**8 currently open roles** · Updated **2026-12-11**
+**8 currently open roles** · Updated **2026-12-12**
 
 These roles are grouped by their posted work location. Check each listing for work authorization, visa, and relocation requirements.
 
@@ -14,9 +14,9 @@ These roles are grouped by their posted work location. Check each listing for wo
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **[Powerdigitalmarketing](https://www.dreamworkhq.com/c/powerdigital.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Analytics Reporting Intern](https://www.dreamworkhq.com/job/991c0c7d-2316-474e-a889-69bf3f5e7a4e?utm_source=github&utm_campaign=gh-tech-internships) | Remote (Remote - Colombia) |  | 16d |
-| **[Rockwell Automation](https://www.dreamworkhq.com/c/rockwellautomation.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Intern Developer](https://www.dreamworkhq.com/job/4db11929-363c-4686-960d-063dadc6afbf?utm_source=github&utm_campaign=gh-tech-internships) | Medellin, Antioquia, Colombia (Hybrid) |  | 21d |
-| **[Red Hat](https://www.dreamworkhq.com/c/redhat.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Cloud Services Intern](https://www.dreamworkhq.com/job/339dcfcd-59ee-4f13-af6a-f288e9a1e075?utm_source=github&utm_campaign=gh-tech-internships) | Bogota |  | 24d |
+| **[Powerdigitalmarketing](https://www.dreamworkhq.com/c/powerdigital.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Analytics Reporting Intern](https://www.dreamworkhq.com/job/991c0c7d-2316-474e-a889-69bf3f5e7a4e?utm_source=github&utm_campaign=gh-tech-internships) | Remote (Remote - Colombia) |  | 17d |
+| **[Rockwell Automation](https://www.dreamworkhq.com/c/rockwellautomation.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Intern Developer](https://www.dreamworkhq.com/job/4db11929-363c-4686-960d-063dadc6afbf?utm_source=github&utm_campaign=gh-tech-internships) | Medellin, Antioquia, Colombia (Hybrid) |  | 22d |
+| **[Red Hat](https://www.dreamworkhq.com/c/redhat.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Cloud Services Intern](https://www.dreamworkhq.com/job/339dcfcd-59ee-4f13-af6a-f288e9a1e075?utm_source=github&utm_campaign=gh-tech-internships) | Bogota |  | 25d |
 | **[Sezzle](https://www.dreamworkhq.com/c/sezzle.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Product Manager Intern, ShopX(Rewards)](https://www.dreamworkhq.com/job/7a5d0fa6-ad68-43f2-be9a-d735ac52a135?utm_source=github&utm_campaign=gh-tech-internships) | Remote (Colombia, Remote) |  | 1mo |
 | **[Sezzle](https://www.dreamworkhq.com/c/sezzle.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Product Intern](https://www.dreamworkhq.com/job/4def1e2c-4596-48b9-9d82-196678aa8214?utm_source=github&utm_campaign=gh-tech-internships) | Remote (Bogota, Colombia) |  | 2mo |
 | **[Sezzle](https://www.dreamworkhq.com/c/sezzle.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Graphic Design Intern](https://www.dreamworkhq.com/job/6dc80c90-072f-46db-b0c6-e87f910df945?utm_source=github&utm_campaign=gh-tech-internships) | Remote (Bogota, Colombia) |  | 2mo |

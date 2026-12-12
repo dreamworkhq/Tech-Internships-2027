@@ -2,19 +2,20 @@
 
 [← International index](../INTERNATIONAL.md) · [US internships](../README.md) · [Business internships](../BUSINESS.md) · [Crypto internships](../CRYPTO.md)
 
-**2 currently open roles** · Updated **2026-12-11**
+**3 currently open roles** · Updated **2026-12-12**
 
 These roles are grouped by their posted work location. Check each listing for work authorization, visa, and relocation requirements.
 
-- [Other](#other-2) · 2 roles
+- [Other](#other-3) · 3 roles
 
 <!-- TABLE_START (auto-generated: do not edit by hand; edits are overwritten daily) -->
 
-### Other (2)
+### Other (3)
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **[SAS](https://www.dreamworkhq.com/c/sas.com?utm_source=github&utm_campaign=gh-tech-internships)** | [CareerStart@SAS 2027 - Agentic AI and Pattern recognition intern](https://www.dreamworkhq.com/job/c5c606b7-bf61-4b21-9b71-4d3b7744594a?utm_source=github&utm_campaign=gh-tech-internships) | Riyadh, SA (Hybrid) |  | 0d |
+| **[SAS](https://www.dreamworkhq.com/c/sas.com?utm_source=github&utm_campaign=gh-tech-internships)** | [CareerStart@SAS 2027 - Agentic AI and Pattern recognition intern](https://www.dreamworkhq.com/job/c5c606b7-bf61-4b21-9b71-4d3b7744594a?utm_source=github&utm_campaign=gh-tech-internships) | Riyadh, SA (Hybrid) |  | 1d |
+| **[Mastercard](https://www.dreamworkhq.com/c/mastercard.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Summer internship 2027 - Sales Analyst Intern– Riyadh, Saudi Arabia](https://www.dreamworkhq.com/job/b059a1a2-a756-4a0b-9179-704838b351a8?utm_source=github&utm_campaign=gh-tech-internships) | Riyadh, Saudi Arabia |  | 1mo |
 | **[Amazon](https://www.dreamworkhq.com/c/amazon.com?utm_source=github&utm_campaign=gh-tech-internships)** | [(Physical) Security Specialist Intern - 2027 Internship](https://www.dreamworkhq.com/job/df75cbc6-1dfd-4b35-91df-3b4038e86b9d?utm_source=github&utm_campaign=gh-tech-internships) | SA, Riyadh |  | 2mo |
 
 <!-- TABLE_END -->
