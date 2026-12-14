@@ -1,30 +1,855 @@
 {
-  "generatedAt": "2026-12-13T02:56:54.032Z",
+  "generatedAt": "2026-12-14T02:52:18.878Z",
   "source": "https://www.dreamworkhq.com",
   "list": "Tech-Internships-2027",
-  "count": 1900,
+  "count": 1890,
   "partial": true,
   "listings": [
     {
-      "id": "ef4d1cf6-519c-449d-9015-3c1bb4a2e369",
+      "id": "071ca39b-0727-4b8f-9a54-7073f55456fb",
+      "title": "Product Development Intern",
+      "company": "Kendra Scott",
+      "companyDomain": "kendrascott.com",
+      "location": "Corporate Office Employees",
+      "remoteType": "hybrid",
+      "salaryMin": 35360,
+      "salaryMax": 35360,
+      "salaryPeriod": "annual",
+      "aiRoleKind": "non_ai",
+      "postedAt": "2026-12-13T12:32:03.000Z",
+      "firstIndexedAt": "2026-12-14T02:32:21.261Z",
+      "url": "https://www.dreamworkhq.com/job/071ca39b-0727-4b8f-9a54-7073f55456fb?utm_source=github&utm_campaign=gh-tech-internships"
+    },
+    {
+      "id": "183e2ef6-7759-4d09-ba3b-0000a6dee1bc",
+      "title": "Controls/Robotics Intern – Summer 2027",
+      "company": "Terranova",
+      "companyDomain": "terranova.earth",
+      "location": "Berkeley",
+      "remoteType": "onsite",
+      "salaryMin": 52000,
+      "salaryMax": 72800,
+      "salaryPeriod": "annual",
+      "aiRoleKind": "ai_explicit",
+      "postedAt": "2026-12-13T12:34:31.000Z",
+      "firstIndexedAt": "2026-12-14T02:30:23.568Z",
+      "url": "https://www.dreamworkhq.com/job/183e2ef6-7759-4d09-ba3b-0000a6dee1bc?utm_source=github&utm_campaign=gh-tech-internships"
+    },
+    {
+      "id": "fe4d31c8-ebe0-4913-8ef9-49951da35e57",
+      "title": "Intern - Personal Systems Trends & CMF",
+      "company": "HP Inc.",
+      "companyDomain": "hpwolf.com",
+      "location": "Palo Alto, California, United States of America",
+      "remoteType": "onsite",
+      "salaryMin": 60320,
+      "salaryMax": 66560,
+      "salaryPeriod": "annual",
+      "aiRoleKind": "non_ai",
+      "postedAt": "2026-12-12T01:04:37.937Z",
+      "firstIndexedAt": "2026-12-13T23:54:41.017Z",
+      "url": "https://www.dreamworkhq.com/job/fe4d31c8-ebe0-4913-8ef9-49951da35e57?utm_source=github&utm_campaign=gh-tech-internships"
+    },
+    {
+      "id": "0088f01c-dd64-42f4-84d2-ac14c01c3687",
+      "title": "Embedded Systems Intern – Summer 2027",
+      "company": "Terranova",
+      "companyDomain": "terranova.earth",
+      "location": "Berkeley",
+      "remoteType": "onsite",
+      "salaryMin": 52000,
+      "salaryMax": 72800,
+      "salaryPeriod": "annual",
+      "aiRoleKind": "non_ai",
+      "postedAt": "2026-12-12T20:06:33.445Z",
+      "firstIndexedAt": "2026-12-13T23:45:24.875Z",
+      "url": "https://www.dreamworkhq.com/job/0088f01c-dd64-42f4-84d2-ac14c01c3687?utm_source=github&utm_campaign=gh-tech-internships"
+    },
+    {
+      "id": "2f75c91f-b329-49a0-bc5e-45e59566d2f7",
+      "title": "Software Development Intern",
+      "company": "Veradigm",
+      "companyDomain": "veradigm.com",
+      "location": "Raleigh, NC",
+      "remoteType": "hybrid",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryPeriod": null,
+      "aiRoleKind": "non_ai",
+      "postedAt": "2026-12-11T18:08:27.161Z",
+      "firstIndexedAt": "2026-12-13T08:12:41.844Z",
+      "url": "https://www.dreamworkhq.com/job/2f75c91f-b329-49a0-bc5e-45e59566d2f7?utm_source=github&utm_campaign=gh-tech-internships"
+    },
+    {
+      "id": "84e43283-8420-474d-83eb-74dca853b54c",
+      "title": "Intern – Tax, Treasury & Risk Management Data Science & Analytics",
+      "company": "Labcorp",
+      "companyDomain": "labcorp.com",
+      "location": "Burlington NC",
+      "remoteType": "hybrid",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryPeriod": null,
+      "aiRoleKind": "ai_enabled",
+      "postedAt": "2026-12-10T22:46:03.915Z",
+      "firstIndexedAt": "2026-12-13T05:16:26.419Z",
+      "url": "https://www.dreamworkhq.com/job/84e43283-8420-474d-83eb-74dca853b54c?utm_source=github&utm_campaign=gh-tech-internships"
+    },
+    {
+      "id": "66b397fb-c578-4dd3-a728-9439758cf94c",
+      "title": "Intern - Software Engineer, Agent Platform",
+      "company": "Rescale",
+      "companyDomain": "rescale.com",
+      "location": "Remote (United States)",
+      "remoteType": "remote",
+      "salaryMin": 100568,
+      "salaryMax": 100568,
+      "salaryPeriod": "annual",
+      "aiRoleKind": "ai_explicit",
+      "postedAt": "2026-12-11T17:18:04.791Z",
+      "firstIndexedAt": "2026-12-13T04:30:13.269Z",
+      "url": "https://www.dreamworkhq.com/job/66b397fb-c578-4dd3-a728-9439758cf94c?utm_source=github&utm_campaign=gh-tech-internships"
+    },
+    {
+      "id": "3dba59f3-6014-4410-b94a-bc9011dcb349",
+      "title": "Mechanical Design Engineer Intern",
+      "company": "KLA",
+      "companyDomain": "kla.com",
+      "location": "USA-CA-Milpitas-KLA",
+      "remoteType": "onsite",
+      "salaryMin": 72800,
+      "salaryMax": 97760,
+      "salaryPeriod": "annual",
+      "aiRoleKind": "non_ai",
+      "postedAt": "2026-12-12T04:21:50.000Z",
+      "firstIndexedAt": "2026-12-13T02:52:56.691Z",
+      "url": "https://www.dreamworkhq.com/job/3dba59f3-6014-4410-b94a-bc9011dcb349?utm_source=github&utm_campaign=gh-tech-internships"
+    },
+    {
+      "id": "084694c1-2759-4ce7-b1e4-a2c8d95dcd5c",
+      "title": "Impact Data Analytics Intern",
+      "company": "WVI",
+      "companyDomain": "visionfund.org",
+      "location": "Home Working, California, United States",
+      "remoteType": "remote",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryPeriod": null,
+      "aiRoleKind": "non_ai",
+      "postedAt": "2026-12-12T20:40:10.000Z",
+      "firstIndexedAt": "2026-12-13T02:51:56.362Z",
+      "url": "https://www.dreamworkhq.com/job/084694c1-2759-4ce7-b1e4-a2c8d95dcd5c?utm_source=github&utm_campaign=gh-tech-internships"
+    },
+    {
+      "id": "0a26d337-cb3f-4d83-8362-de189a082c2e",
+      "title": "Summer 2027 Software Engineering Internship",
+      "company": "T-Mobile",
+      "companyDomain": "t-mobile.com",
+      "location": "GA-Atlanta Ravinia",
+      "remoteType": "onsite",
+      "salaryMin": 56160,
+      "salaryMax": 104000,
+      "salaryPeriod": "annual",
+      "aiRoleKind": "non_ai",
+      "postedAt": "2026-12-12T11:05:36.000Z",
+      "firstIndexedAt": "2026-12-13T02:51:47.413Z",
+      "url": "https://www.dreamworkhq.com/job/0a26d337-cb3f-4d83-8362-de189a082c2e?utm_source=github&utm_campaign=gh-tech-internships"
+    },
+    {
+      "id": "eda0d22f-4342-468a-9195-0b7323062b11",
+      "title": "Summer Intern, Data Analysis & Performance Reporting",
+      "company": "Port Authority of NY & NJ",
+      "companyDomain": "panynj.gov",
+      "location": "Jersey City, New Jersey",
+      "remoteType": "hybrid",
+      "salaryMin": 37586,
+      "salaryMax": 63045,
+      "salaryPeriod": "annual",
+      "aiRoleKind": "non_ai",
+      "postedAt": "2026-12-12T09:46:34.000Z",
+      "firstIndexedAt": "2026-12-13T02:51:40.390Z",
+      "url": "https://www.dreamworkhq.com/job/eda0d22f-4342-468a-9195-0b7323062b11?utm_source=github&utm_campaign=gh-tech-internships"
+    },
+    {
+      "id": "bcf0d9d6-0699-4f82-82eb-e158ba8799c9",
+      "title": "Internship - Digital Product Analytics",
+      "company": "Tiffany & Co",
+      "companyDomain": "tiffany.com",
+      "location": "New York, NY, United States",
+      "remoteType": "onsite",
+      "salaryMin": 52000,
+      "salaryMax": 52000,
+      "salaryPeriod": "annual",
+      "aiRoleKind": "non_ai",
+      "postedAt": "2026-12-12T19:32:05.000Z",
+      "firstIndexedAt": "2026-12-13T02:50:21.129Z",
+      "url": "https://www.dreamworkhq.com/job/bcf0d9d6-0699-4f82-82eb-e158ba8799c9?utm_source=github&utm_campaign=gh-tech-internships"
+    },
+    {
+      "id": "003eee54-f8a7-418a-a5c6-c97fbbe0c63e",
+      "title": "Intern, Structures Design Engineering",
+      "company": "Lanteris Space",
+      "companyDomain": "lanteris.space",
+      "location": "Mountain View, CA",
+      "remoteType": "onsite",
+      "salaryMin": 64480,
+      "salaryMax": 64480,
+      "salaryPeriod": "annual",
+      "aiRoleKind": "non_ai",
+      "postedAt": "2026-12-12T05:58:28.000Z",
+      "firstIndexedAt": "2026-12-13T02:49:13.753Z",
+      "url": "https://www.dreamworkhq.com/job/003eee54-f8a7-418a-a5c6-c97fbbe0c63e?utm_source=github&utm_campaign=gh-tech-internships"
+    },
+    {
+      "id": "5630f0a0-4c31-4d4b-9f7e-a6a42920052c",
+      "title": "AI & Machine Learning Engineering Intern",
+      "company": "Amercareroyal",
+      "companyDomain": "amercareroyal.com",
+      "location": "Exton, PA, 19341-2501, USA",
+      "remoteType": "hybrid",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryPeriod": null,
+      "aiRoleKind": "ai_first",
+      "postedAt": "2026-12-12T16:34:10.000Z",
+      "firstIndexedAt": "2026-12-13T02:49:08.994Z",
+      "url": "https://www.dreamworkhq.com/job/5630f0a0-4c31-4d4b-9f7e-a6a42920052c?utm_source=github&utm_campaign=gh-tech-internships"
+    },
+    {
+      "id": "aa15bc72-32ba-4abf-9baf-b265a1b5182e",
+      "title": "Software Engineer Intern",
+      "company": "KLA",
+      "companyDomain": "kla.com",
+      "location": "USA-MI-Ann Arbor-KLA",
+      "remoteType": null,
+      "salaryMin": 60320,
+      "salaryMax": 104000,
+      "salaryPeriod": "annual",
+      "aiRoleKind": "non_ai",
+      "postedAt": "2026-12-12T06:41:33.000Z",
+      "firstIndexedAt": "2026-12-13T02:49:02.618Z",
+      "url": "https://www.dreamworkhq.com/job/aa15bc72-32ba-4abf-9baf-b265a1b5182e?utm_source=github&utm_campaign=gh-tech-internships"
+    },
+    {
+      "id": "8b4bd4c3-d84d-4730-a8e8-53b56d846a66",
+      "title": "Cybersecurity Intern - Edgecombe-Martin County EMC",
+      "company": "North Carolina's Electric Cooperatives",
+      "companyDomain": "ncemc.org",
+      "location": "Raleigh, North Carolina, 27616, United States",
+      "remoteType": "onsite",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryPeriod": null,
+      "aiRoleKind": "non_ai",
+      "postedAt": "2026-12-12T17:51:06.000Z",
+      "firstIndexedAt": "2026-12-13T02:49:02.618Z",
+      "url": "https://www.dreamworkhq.com/job/8b4bd4c3-d84d-4730-a8e8-53b56d846a66?utm_source=github&utm_campaign=gh-tech-internships"
+    },
+    {
+      "id": "397a5c98-65e1-4087-bfa6-6ed84964acc5",
+      "title": "Creative Media & Graphic Design Summer Intern",
+      "company": "Towne Family of Companies",
+      "companyDomain": "townebank.com",
+      "location": "Norfolk, Virginia, 23510, United States",
+      "remoteType": "onsite",
+      "salaryMin": 33280,
+      "salaryMax": 33280,
+      "salaryPeriod": "annual",
+      "aiRoleKind": "non_ai",
+      "postedAt": "2026-12-12T20:38:50.000Z",
+      "firstIndexedAt": "2026-12-13T02:49:02.618Z",
+      "url": "https://www.dreamworkhq.com/job/397a5c98-65e1-4087-bfa6-6ed84964acc5?utm_source=github&utm_campaign=gh-tech-internships"
+    },
+    {
+      "id": "78efc593-5802-4834-9ab4-7a673434e876",
+      "title": "DevSecOps and Cybersecurity Intern CCI, Secret Clearance Eligible",
+      "company": "Blueskyinnovators",
+      "companyDomain": "blueskyinnovators.com",
+      "location": "Reston, VA",
+      "remoteType": "onsite",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryPeriod": null,
+      "aiRoleKind": "non_ai",
+      "postedAt": "2026-12-12T06:17:42.000Z",
+      "firstIndexedAt": "2026-12-13T02:48:46.590Z",
+      "url": "https://www.dreamworkhq.com/job/78efc593-5802-4834-9ab4-7a673434e876?utm_source=github&utm_campaign=gh-tech-internships"
+    },
+    {
+      "id": "231a9ae7-fd44-420e-9192-ff94aab3069b",
+      "title": "Product Intern",
+      "company": "Firestorm",
+      "companyDomain": "firestorm.tech",
+      "location": "San Diego, CA",
+      "remoteType": "onsite",
+      "salaryMin": 58240,
+      "salaryMax": 70720,
+      "salaryPeriod": "annual",
+      "aiRoleKind": "ai_enabled",
+      "postedAt": "2026-12-12T06:54:19.000Z",
+      "firstIndexedAt": "2026-12-13T02:48:46.590Z",
+      "url": "https://www.dreamworkhq.com/job/231a9ae7-fd44-420e-9192-ff94aab3069b?utm_source=github&utm_campaign=gh-tech-internships"
+    },
+    {
+      "id": "7a184f6b-86aa-4cbf-bbf0-39a283dd63ac",
+      "title": "Summer Intern, Climate Resilience & Sustainable Design",
+      "company": "Port Authority of NY & NJ",
+      "companyDomain": "panynj.gov",
+      "location": "New York, New York",
+      "remoteType": "hybrid",
+      "salaryMin": 37586,
+      "salaryMax": 63045,
+      "salaryPeriod": "annual",
+      "aiRoleKind": "non_ai",
+      "postedAt": "2026-12-12T08:31:02.000Z",
+      "firstIndexedAt": "2026-12-13T02:47:49.342Z",
+      "url": "https://www.dreamworkhq.com/job/7a184f6b-86aa-4cbf-bbf0-39a283dd63ac?utm_source=github&utm_campaign=gh-tech-internships"
+    },
+    {
+      "id": "f215c015-b61c-498c-92c7-aa6bcc07c7bf",
+      "title": "Insurance Product Management Analyst Intern",
+      "company": "New Jersey Manufacturers",
+      "companyDomain": "njm.com",
+      "location": "NJM - Trenton",
+      "remoteType": "onsite",
+      "salaryMin": 43680,
+      "salaryMax": 52000,
+      "salaryPeriod": "annual",
+      "aiRoleKind": "non_ai",
+      "postedAt": "2026-12-12T20:29:28.000Z",
+      "firstIndexedAt": "2026-12-13T02:47:13.364Z",
+      "url": "https://www.dreamworkhq.com/job/f215c015-b61c-498c-92c7-aa6bcc07c7bf?utm_source=github&utm_campaign=gh-tech-internships"
+    },
+    {
+      "id": "2d039fbe-d514-4170-a1d2-5ef58a4f4bcb",
+      "title": "Software Developer Intern – Summer Internship Program",
+      "company": "CGI",
+      "companyDomain": "cgi.com",
+      "location": "New Brunswick, New Jersey, United States",
+      "remoteType": null,
+      "salaryMin": 41600,
+      "salaryMax": 62400,
+      "salaryPeriod": "annual",
+      "aiRoleKind": "non_ai",
+      "postedAt": "2026-12-12T08:47:31.000Z",
+      "firstIndexedAt": "2026-12-13T02:46:56.367Z",
+      "url": "https://www.dreamworkhq.com/job/2d039fbe-d514-4170-a1d2-5ef58a4f4bcb?utm_source=github&utm_campaign=gh-tech-internships"
+    },
+    {
+      "id": "9ace331d-b251-44d4-b4d9-697e8aec5702",
+      "title": "PAID Software Development Intern - Summer 2027 - REMOTE - MUST RESIDE IN PA",
+      "company": "Vizo Financial Corporate Credit Union",
+      "companyDomain": "vizofinancial.com",
+      "location": "Middletown, PA",
+      "remoteType": "remote",
+      "salaryMin": 37440,
+      "salaryMax": 41600,
+      "salaryPeriod": "annual",
+      "aiRoleKind": "non_ai",
+      "postedAt": "2026-12-12T18:51:58.000Z",
+      "firstIndexedAt": "2026-12-13T02:46:13.425Z",
+      "url": "https://www.dreamworkhq.com/job/9ace331d-b251-44d4-b4d9-697e8aec5702?utm_source=github&utm_campaign=gh-tech-internships"
+    },
+    {
+      "id": "d8619fe4-7bd8-4a56-b54a-0ae7d303227e",
+      "title": "Summer Intern, Architecture",
+      "company": "Port Authority of NY & NJ",
+      "companyDomain": "panynj.gov",
+      "location": "New York, New York",
+      "remoteType": "hybrid",
+      "salaryMin": 37586,
+      "salaryMax": 63045,
+      "salaryPeriod": "annual",
+      "aiRoleKind": "non_ai",
+      "postedAt": "2026-12-12T10:48:55.000Z",
+      "firstIndexedAt": "2026-12-13T02:46:13.425Z",
+      "url": "https://www.dreamworkhq.com/job/d8619fe4-7bd8-4a56-b54a-0ae7d303227e?utm_source=github&utm_campaign=gh-tech-internships"
+    },
+    {
+      "id": "8decd673-6c16-4b5b-8d8c-d638b9bb7461",
+      "title": "Software Developer Intern – Summer Internship Program",
+      "company": "CGI",
+      "companyDomain": "cgi.com",
+      "location": "New York, New York, United States",
+      "remoteType": null,
+      "salaryMin": 41600,
+      "salaryMax": 62400,
+      "salaryPeriod": "annual",
+      "aiRoleKind": "non_ai",
+      "postedAt": "2026-12-12T07:24:34.000Z",
+      "firstIndexedAt": "2026-12-13T02:45:42.158Z",
+      "url": "https://www.dreamworkhq.com/job/8decd673-6c16-4b5b-8d8c-d638b9bb7461?utm_source=github&utm_campaign=gh-tech-internships"
+    },
+    {
+      "id": "c01552ab-4990-4f0f-8448-a68e2fae3215",
+      "title": "Intern, Merchandising Analytics",
+      "company": "KeHE Distributors",
+      "companyDomain": "kehe.com",
+      "location": "Boulder, Colorado, United States",
+      "remoteType": "onsite",
+      "salaryMin": 49920,
+      "salaryMax": 49920,
+      "salaryPeriod": "annual",
+      "aiRoleKind": "non_ai",
+      "postedAt": "2026-12-12T22:01:38.000Z",
+      "firstIndexedAt": "2026-12-13T02:45:29.612Z",
+      "url": "https://www.dreamworkhq.com/job/c01552ab-4990-4f0f-8448-a68e2fae3215?utm_source=github&utm_campaign=gh-tech-internships"
+    },
+    {
+      "id": "5c98dba7-2ed8-4e43-842b-084675928bf0",
+      "title": "Summer Internship",
+      "company": "NBBJ",
+      "companyDomain": "nbbj.com",
+      "location": "Seattle, Washington, United States",
+      "remoteType": "onsite",
+      "salaryMin": 52000,
+      "salaryMax": 52000,
+      "salaryPeriod": "annual",
+      "aiRoleKind": "non_ai",
+      "postedAt": "2026-12-12T08:56:31.000Z",
+      "firstIndexedAt": "2026-12-13T02:45:24.155Z",
+      "url": "https://www.dreamworkhq.com/job/5c98dba7-2ed8-4e43-842b-084675928bf0?utm_source=github&utm_campaign=gh-tech-internships"
+    },
+    {
+      "id": "73384efd-3daf-419e-bbab-55453c3b79db",
+      "title": "Software Engineer Cybersecurity Services - 2027 Summer Internship",
+      "company": "Motorola Solutions",
+      "companyDomain": "motorolasolutions.com",
+      "location": "New Hampshire Remote Work",
+      "remoteType": "remote",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryPeriod": null,
+      "aiRoleKind": "non_ai",
+      "postedAt": "2026-12-12T02:19:07.000Z",
+      "firstIndexedAt": "2026-12-13T02:45:15.014Z",
+      "url": "https://www.dreamworkhq.com/job/73384efd-3daf-419e-bbab-55453c3b79db?utm_source=github&utm_campaign=gh-tech-internships"
+    },
+    {
+      "id": "8cdd35a1-2755-46b7-9235-3b69a571c62a",
+      "title": "Data Analytics Intern - Summer 2027",
+      "company": "Witf",
+      "companyDomain": "witf.org",
+      "location": "Harrisburg, PA",
+      "remoteType": "remote",
+      "salaryMin": 24960,
+      "salaryMax": 24960,
+      "salaryPeriod": "annual",
+      "aiRoleKind": "non_ai",
+      "postedAt": "2026-12-12T03:54:45.000Z",
+      "firstIndexedAt": "2026-12-13T02:44:32.828Z",
+      "url": "https://www.dreamworkhq.com/job/8cdd35a1-2755-46b7-9235-3b69a571c62a?utm_source=github&utm_campaign=gh-tech-internships"
+    },
+    {
+      "id": "08ab2d9d-3782-45e0-b588-cb24149e38de",
+      "title": "Product Management Intern",
+      "company": "Danaher",
+      "companyDomain": "danaher.com",
+      "location": "Logan, Utah, United States",
+      "remoteType": "onsite",
+      "salaryMin": 52000,
+      "salaryMax": 52000,
+      "salaryPeriod": "annual",
+      "aiRoleKind": "non_ai",
+      "postedAt": "2026-12-12T02:19:00.000Z",
+      "firstIndexedAt": "2026-12-13T02:44:32.828Z",
+      "url": "https://www.dreamworkhq.com/job/08ab2d9d-3782-45e0-b588-cb24149e38de?utm_source=github&utm_campaign=gh-tech-internships"
+    },
+    {
+      "id": "c6eb69c6-1ac6-43fa-afb5-6836bd106944",
+      "title": "Winter Intern - City Design",
+      "company": "Skidmore Owings & Merrill",
+      "companyDomain": "som.com",
+      "location": "Chicago",
+      "remoteType": "onsite",
+      "salaryMin": 52000,
+      "salaryMax": 52000,
+      "salaryPeriod": "annual",
+      "aiRoleKind": "non_ai",
+      "postedAt": "2026-12-12T22:50:10.000Z",
+      "firstIndexedAt": "2026-12-13T02:44:32.828Z",
+      "url": "https://www.dreamworkhq.com/job/c6eb69c6-1ac6-43fa-afb5-6836bd106944?utm_source=github&utm_campaign=gh-tech-internships"
+    },
+    {
+      "id": "676f8d4f-69c1-4330-9830-19f95c0cfaa6",
+      "title": "Software Development Intern",
+      "company": "Veradigm",
+      "companyDomain": "veradigm.com",
+      "location": "Raleigh - North Hills",
+      "remoteType": "hybrid",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryPeriod": null,
+      "aiRoleKind": "non_ai",
+      "postedAt": "2026-12-12T21:00:49.000Z",
+      "firstIndexedAt": "2026-12-13T02:44:25.274Z",
+      "url": "https://www.dreamworkhq.com/job/676f8d4f-69c1-4330-9830-19f95c0cfaa6?utm_source=github&utm_campaign=gh-tech-internships"
+    },
+    {
+      "id": "ab893191-230e-4696-a045-a9954121f8ee",
+      "title": "Media Production & Audio-Visual Services Internship",
+      "company": "The Frick Collection",
+      "companyDomain": "frick.org",
+      "location": "New York, NY",
+      "remoteType": "onsite",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryPeriod": null,
+      "aiRoleKind": "non_ai",
+      "postedAt": "2026-12-12T10:29:33.000Z",
+      "firstIndexedAt": "2026-12-13T02:44:13.217Z",
+      "url": "https://www.dreamworkhq.com/job/ab893191-230e-4696-a045-a9954121f8ee?utm_source=github&utm_campaign=gh-tech-internships"
+    },
+    {
+      "id": "05c7424f-200c-446e-a04e-4586a9f35ae5",
+      "title": "Software Engineering Intern - Pay Platform",
+      "company": "Carmax",
+      "companyDomain": "carmax.com",
+      "location": "8901 - Corp Office West Crk",
+      "remoteType": "onsite",
+      "salaryMin": 47840,
+      "salaryMax": 72800,
+      "salaryPeriod": "annual",
+      "aiRoleKind": "non_ai",
+      "postedAt": "2026-12-12T20:29:51.000Z",
+      "firstIndexedAt": "2026-12-13T02:43:43.049Z",
+      "url": "https://www.dreamworkhq.com/job/05c7424f-200c-446e-a04e-4586a9f35ae5?utm_source=github&utm_campaign=gh-tech-internships"
+    },
+    {
+      "id": "8ebe7af5-1a54-445c-ae98-eec18acd3dc4",
       "title": "Marketing Graphic Design Summer 2027 Internship – Holmdel, Parsippany, or New York City",
       "company": "CohnReznick",
-      "companyDomain": null,
+      "companyDomain": "cohnreznick.com",
       "location": "Holmdel, New York, Parsippany",
       "remoteType": "hybrid",
       "salaryMin": 52000,
       "salaryMax": 52000,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-12T09:43:18.000Z",
-      "firstIndexedAt": "2026-12-13T02:33:41.496Z",
-      "url": "https://www.dreamworkhq.com/job/ef4d1cf6-519c-449d-9015-3c1bb4a2e369?utm_source=github&utm_campaign=gh-tech-internships"
+      "postedAt": "2026-12-12T09:05:28.000Z",
+      "firstIndexedAt": "2026-12-13T02:43:28.828Z",
+      "url": "https://www.dreamworkhq.com/job/8ebe7af5-1a54-445c-ae98-eec18acd3dc4?utm_source=github&utm_campaign=gh-tech-internships"
+    },
+    {
+      "id": "5155ce9d-705f-4405-bbf4-0df8c3f3e558",
+      "title": "Industrial Design Intern (Summer 2027)",
+      "company": "Formlabs",
+      "companyDomain": "formlabs.com",
+      "location": "Somerville, MA",
+      "remoteType": "onsite",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryPeriod": null,
+      "aiRoleKind": "non_ai",
+      "postedAt": "2026-12-12T09:48:19.000Z",
+      "firstIndexedAt": "2026-12-13T02:41:37.580Z",
+      "url": "https://www.dreamworkhq.com/job/5155ce9d-705f-4405-bbf4-0df8c3f3e558?utm_source=github&utm_campaign=gh-tech-internships"
+    },
+    {
+      "id": "0df822ec-d58a-4159-9586-052b0d8f3f74",
+      "title": "IT & Automation Intern",
+      "company": "Franklin Dental Care & Dentures",
+      "companyDomain": "franklindentalcare.com",
+      "location": "Franklin, OH",
+      "remoteType": "onsite",
+      "salaryMin": 22880,
+      "salaryMax": 41600,
+      "salaryPeriod": "annual",
+      "aiRoleKind": "ai_enabled",
+      "postedAt": "2026-12-12T22:08:01.000Z",
+      "firstIndexedAt": "2026-12-13T02:41:27.632Z",
+      "url": "https://www.dreamworkhq.com/job/0df822ec-d58a-4159-9586-052b0d8f3f74?utm_source=github&utm_campaign=gh-tech-internships"
+    },
+    {
+      "id": "2abd9e34-779e-408f-93bd-7228c552e2ab",
+      "title": "Embedded System Engineer Intern (Wireless Product)",
+      "company": "PassiveLogic",
+      "companyDomain": "passivelogic.com",
+      "location": "6510 Millrock Dr Holladay, 84121 United States",
+      "remoteType": "onsite",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryPeriod": null,
+      "aiRoleKind": "non_ai",
+      "postedAt": "2026-12-12T17:12:48.000Z",
+      "firstIndexedAt": "2026-12-13T02:41:27.632Z",
+      "url": "https://www.dreamworkhq.com/job/2abd9e34-779e-408f-93bd-7228c552e2ab?utm_source=github&utm_campaign=gh-tech-internships"
+    },
+    {
+      "id": "1a27fb18-0356-44ab-a14c-698a16d3baf0",
+      "title": "Intern: Mechanical Design",
+      "company": "Equipmentsharecom",
+      "companyDomain": "equipmentshare.com",
+      "location": "Columbia, MO (Headquarters)",
+      "remoteType": "onsite",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryPeriod": null,
+      "aiRoleKind": "non_ai",
+      "postedAt": "2026-12-12T08:55:04.000Z",
+      "firstIndexedAt": "2026-12-13T02:40:40.987Z",
+      "url": "https://www.dreamworkhq.com/job/1a27fb18-0356-44ab-a14c-698a16d3baf0?utm_source=github&utm_campaign=gh-tech-internships"
+    },
+    {
+      "id": "6f944ecc-d500-4bcb-bc6a-867838cffaa4",
+      "title": "MBA Internship - Global Pricing & Product Reporting Analytics",
+      "company": "Tiffany & Co",
+      "companyDomain": "tiffany.com",
+      "location": "New York, NY, United States",
+      "remoteType": "onsite",
+      "salaryMin": 72800,
+      "salaryMax": 104000,
+      "salaryPeriod": "annual",
+      "aiRoleKind": "non_ai",
+      "postedAt": "2026-12-12T08:30:11.000Z",
+      "firstIndexedAt": "2026-12-13T02:39:44.320Z",
+      "url": "https://www.dreamworkhq.com/job/6f944ecc-d500-4bcb-bc6a-867838cffaa4?utm_source=github&utm_campaign=gh-tech-internships"
+    },
+    {
+      "id": "6c04f916-19e2-426c-8f0d-add574470981",
+      "title": "Intern, IT Security",
+      "company": "Landmark Credit Union",
+      "companyDomain": "landmarkcu.com",
+      "location": "555 S Executive Dr, Brookfield, WI 53005, USA",
+      "remoteType": "onsite",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryPeriod": null,
+      "aiRoleKind": "non_ai",
+      "postedAt": "2026-12-12T10:30:53.000Z",
+      "firstIndexedAt": "2026-12-13T02:39:44.320Z",
+      "url": "https://www.dreamworkhq.com/job/6c04f916-19e2-426c-8f0d-add574470981?utm_source=github&utm_campaign=gh-tech-internships"
+    },
+    {
+      "id": "5f6d26df-a537-45f7-88a2-b16ba396865a",
+      "title": "Graphic Design Internship (Undergraduate level)",
+      "company": "The Frick Collection",
+      "companyDomain": "frick.org",
+      "location": "New York, NY",
+      "remoteType": "onsite",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryPeriod": null,
+      "aiRoleKind": "non_ai",
+      "postedAt": "2026-12-12T09:14:11.000Z",
+      "firstIndexedAt": "2026-12-13T02:39:44.320Z",
+      "url": "https://www.dreamworkhq.com/job/5f6d26df-a537-45f7-88a2-b16ba396865a?utm_source=github&utm_campaign=gh-tech-internships"
+    },
+    {
+      "id": "bb885c41-a10b-4e4b-ae9b-e8a795dcff5b",
+      "title": "JR2026111440 2027 Full-Stack Software Engineer Internship",
+      "company": "Rodriguez Services",
+      "companyDomain": null,
+      "location": "Remote",
+      "remoteType": "remote",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryPeriod": null,
+      "aiRoleKind": "non_ai",
+      "postedAt": "2026-12-12T07:04:09.000Z",
+      "firstIndexedAt": "2026-12-13T02:39:37.026Z",
+      "url": "https://www.dreamworkhq.com/job/bb885c41-a10b-4e4b-ae9b-e8a795dcff5b?utm_source=github&utm_campaign=gh-tech-internships"
+    },
+    {
+      "id": "c4d4235b-4d68-4375-82e6-1e40b4eb23e0",
+      "title": "Instructional Design & Adult Learning Intern - Summer 2027",
+      "company": "International Justice Mission",
+      "companyDomain": "ijm.org",
+      "location": "of Columbia - Hybrid",
+      "remoteType": "remote",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryPeriod": null,
+      "aiRoleKind": "non_ai",
+      "postedAt": "2026-12-12T17:47:47.000Z",
+      "firstIndexedAt": "2026-12-13T02:38:46.599Z",
+      "url": "https://www.dreamworkhq.com/job/c4d4235b-4d68-4375-82e6-1e40b4eb23e0?utm_source=github&utm_campaign=gh-tech-internships"
+    },
+    {
+      "id": "41824d4c-0c71-412b-ad04-a3bb62c5be19",
+      "title": "Summer 2027 Artificial Intelligence / Software Developer Internship",
+      "company": "GD Information Technology",
+      "companyDomain": "gd-its.com",
+      "location": "USA VA Sterling - 22626 Sally Ride Dr (VAS111)",
+      "remoteType": "hybrid",
+      "salaryMin": 47736,
+      "salaryMax": 64584,
+      "salaryPeriod": "annual",
+      "aiRoleKind": "ai_explicit",
+      "postedAt": "2026-12-12T10:57:35.000Z",
+      "firstIndexedAt": "2026-12-13T02:38:40.698Z",
+      "url": "https://www.dreamworkhq.com/job/41824d4c-0c71-412b-ad04-a3bb62c5be19?utm_source=github&utm_campaign=gh-tech-internships"
+    },
+    {
+      "id": "05d7572e-8cfd-44ae-ac32-f306390fa24d",
+      "title": "Summer 2026 Artificial Intelligence/Machine Learning Associate Internship",
+      "company": "GD Information Technology",
+      "companyDomain": "gd-its.com",
+      "location": "USA VA Falls Church - 3150 Fairview Park Dr (VAS095)",
+      "remoteType": "hybrid",
+      "salaryMin": 53040,
+      "salaryMax": 71760,
+      "salaryPeriod": "annual",
+      "aiRoleKind": "ai_first",
+      "postedAt": "2026-12-12T20:45:22.000Z",
+      "firstIndexedAt": "2026-12-13T02:37:35.753Z",
+      "url": "https://www.dreamworkhq.com/job/05d7572e-8cfd-44ae-ac32-f306390fa24d?utm_source=github&utm_campaign=gh-tech-internships"
+    },
+    {
+      "id": "2d7dec73-7ddd-4526-93ef-cab48a112fb4",
+      "title": "Cybersecurity Intern",
+      "company": "Thomas Jefferson University",
+      "companyDomain": "jefferson.edu",
+      "location": "Montgomery County, PA",
+      "remoteType": "onsite",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryPeriod": null,
+      "aiRoleKind": "non_ai",
+      "postedAt": "2026-12-12T06:12:32.000Z",
+      "firstIndexedAt": "2026-12-13T02:37:35.753Z",
+      "url": "https://www.dreamworkhq.com/job/2d7dec73-7ddd-4526-93ef-cab48a112fb4?utm_source=github&utm_campaign=gh-tech-internships"
+    },
+    {
+      "id": "fd4fd66f-5549-4aba-97ac-6045d61d62c1",
+      "title": "2027 M3 Summer Cybersecurity Intern",
+      "company": "M3 Insurance",
+      "companyDomain": "m3insurance.com",
+      "location": "Wauwatosa, Wisconsin, 53226, United States",
+      "remoteType": "remote",
+      "salaryMin": 37440,
+      "salaryMax": 37440,
+      "salaryPeriod": "annual",
+      "aiRoleKind": "non_ai",
+      "postedAt": "2026-12-12T19:43:32.000Z",
+      "firstIndexedAt": "2026-12-13T02:37:28.839Z",
+      "url": "https://www.dreamworkhq.com/job/fd4fd66f-5549-4aba-97ac-6045d61d62c1?utm_source=github&utm_campaign=gh-tech-internships"
+    },
+    {
+      "id": "9f5dbf8e-8152-4fc5-80f3-4378bb6e827a",
+      "title": "Urban Planning & Design Intern (Summer 2027)",
+      "company": "Woolpert",
+      "companyDomain": "woolpert.com",
+      "location": "Cincinnati, OH",
+      "remoteType": "hybrid",
+      "salaryMin": 41600,
+      "salaryMax": 45760,
+      "salaryPeriod": "annual",
+      "aiRoleKind": "non_ai",
+      "postedAt": "2026-12-12T16:40:41.000Z",
+      "firstIndexedAt": "2026-12-13T02:37:15.536Z",
+      "url": "https://www.dreamworkhq.com/job/9f5dbf8e-8152-4fc5-80f3-4378bb6e827a?utm_source=github&utm_campaign=gh-tech-internships"
+    },
+    {
+      "id": "ac4cdfe8-7396-45b9-9c19-54af18f5fe92",
+      "title": "Photographic Services Intern (2027-2028 Season)",
+      "company": "Indianapolis Colts",
+      "companyDomain": "colts.com",
+      "location": "Indiana Farm Bureau Football Center, 7001 W 56th St, Indianapolis, Indiana, United States of America",
+      "remoteType": "onsite",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryPeriod": null,
+      "aiRoleKind": "non_ai",
+      "postedAt": "2026-12-12T10:11:42.000Z",
+      "firstIndexedAt": "2026-12-13T02:37:15.536Z",
+      "url": "https://www.dreamworkhq.com/job/ac4cdfe8-7396-45b9-9c19-54af18f5fe92?utm_source=github&utm_campaign=gh-tech-internships"
+    },
+    {
+      "id": "479daa3b-c87b-46a1-b0ce-2346a085b282",
+      "title": "Summer 2026 Artificial Intelligence/Machine Learning Associate Internship",
+      "company": "General Dynamics Information Technology",
+      "companyDomain": null,
+      "location": "USA VA Falls Church - 3150 Fairview Park Dr (VAS095)",
+      "remoteType": "hybrid",
+      "salaryMin": 53040,
+      "salaryMax": 71760,
+      "salaryPeriod": "annual",
+      "aiRoleKind": "ai_first",
+      "postedAt": "2026-12-12T05:52:21.000Z",
+      "firstIndexedAt": "2026-12-13T02:37:06.507Z",
+      "url": "https://www.dreamworkhq.com/job/479daa3b-c87b-46a1-b0ce-2346a085b282?utm_source=github&utm_campaign=gh-tech-internships"
+    },
+    {
+      "id": "4219741c-3522-4566-bb3f-5649cb71af87",
+      "title": "Instructional Design Internship (Sales)",
+      "company": "Reyes Coca-Cola Bottling",
+      "companyDomain": "reyescocacola.com",
+      "location": "RCCB Corp Irvine",
+      "remoteType": "onsite",
+      "salaryMin": 56160,
+      "salaryMax": 56160,
+      "salaryPeriod": "annual",
+      "aiRoleKind": "non_ai",
+      "postedAt": "2026-12-12T08:26:52.000Z",
+      "firstIndexedAt": "2026-12-13T02:37:06.507Z",
+      "url": "https://www.dreamworkhq.com/job/4219741c-3522-4566-bb3f-5649cb71af87?utm_source=github&utm_campaign=gh-tech-internships"
+    },
+    {
+      "id": "9087929e-01dd-44b6-94a3-d6535ff307a9",
+      "title": "IT Cybersecurity Summer Intern",
+      "company": "Medical Associates",
+      "companyDomain": "medicalassociates.com",
+      "location": "Dubuque, Iowa",
+      "remoteType": "onsite",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryPeriod": null,
+      "aiRoleKind": "non_ai",
+      "postedAt": "2026-12-12T16:56:42.000Z",
+      "firstIndexedAt": "2026-12-13T02:36:30.744Z",
+      "url": "https://www.dreamworkhq.com/job/9087929e-01dd-44b6-94a3-d6535ff307a9?utm_source=github&utm_campaign=gh-tech-internships"
+    },
+    {
+      "id": "865e8967-e58d-4bd1-8833-34d8d81de000",
+      "title": "2027 Summer Internship (US) - Software Engineer",
+      "company": "Zebra",
+      "companyDomain": "zebra.com",
+      "location": "USA - Lincolnshire, Illinois",
+      "remoteType": "hybrid",
+      "salaryMin": 68640,
+      "salaryMax": 68640,
+      "salaryPeriod": "annual",
+      "aiRoleKind": "non_ai",
+      "postedAt": "2026-12-12T02:05:11.000Z",
+      "firstIndexedAt": "2026-12-13T02:34:52.290Z",
+      "url": "https://www.dreamworkhq.com/job/865e8967-e58d-4bd1-8833-34d8d81de000?utm_source=github&utm_campaign=gh-tech-internships"
+    },
+    {
+      "id": "1d5ad9a2-bcb8-4f4c-897e-98d308f0a314",
+      "title": "Cyber Security Intern (Summer 2027)",
+      "company": "Richmond National",
+      "companyDomain": "richmondn.com",
+      "location": "Glen Allen, VA",
+      "remoteType": "onsite",
+      "salaryMin": 37440,
+      "salaryMax": 37440,
+      "salaryPeriod": "annual",
+      "aiRoleKind": "non_ai",
+      "postedAt": "2026-12-12T17:56:40.000Z",
+      "firstIndexedAt": "2026-12-13T02:34:46.274Z",
+      "url": "https://www.dreamworkhq.com/job/1d5ad9a2-bcb8-4f4c-897e-98d308f0a314?utm_source=github&utm_campaign=gh-tech-internships"
+    },
+    {
+      "id": "95299d7d-7de0-4801-a497-f9e915b579f3",
+      "title": "Summer Intern - Engineering Services - Data Science",
+      "company": "Philadelphia Gas Works",
+      "companyDomain": "pgworks.com",
+      "location": "Philadelphia, Pennsylvania, United States",
+      "remoteType": "onsite",
+      "salaryMin": 33280,
+      "salaryMax": 43680,
+      "salaryPeriod": "annual",
+      "aiRoleKind": "non_ai",
+      "postedAt": "2026-12-12T10:50:29.000Z",
+      "firstIndexedAt": "2026-12-13T02:34:14.219Z",
+      "url": "https://www.dreamworkhq.com/job/95299d7d-7de0-4801-a497-f9e915b579f3?utm_source=github&utm_campaign=gh-tech-internships"
     },
     {
       "id": "b3ea7ee0-535b-499c-95e4-62ec5cd8c02f",
       "title": "Landscape Intern",
       "company": "Taleo Social Sourcing",
-      "companyDomain": null,
+      "companyDomain": "cps.edu",
       "location": "United States, Nebraska, Omaha",
       "remoteType": "onsite",
       "salaryMin": null,
@@ -46,7 +871,7 @@
       "salaryMax": 104000,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-12T02:18:25.450Z",
+      "postedAt": "2026-12-12T00:17:14.206Z",
       "firstIndexedAt": "2026-12-13T02:18:27.192Z",
       "url": "https://www.dreamworkhq.com/job/dcaec4ed-9d55-4f33-9d89-8b1f36c5a1f6?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -61,7 +886,7 @@
       "salaryMax": 108160,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-12T00:55:43.059Z",
+      "postedAt": "2026-12-11T21:46:52.759Z",
       "firstIndexedAt": "2026-12-13T00:55:47.467Z",
       "url": "https://www.dreamworkhq.com/job/cda50883-4b45-4fa9-8c3e-f79cb6fb95cc?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -151,7 +976,7 @@
       "salaryMax": 84240,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-11T14:19:28.994Z",
+      "postedAt": "2026-12-12T06:40:03.994Z",
       "firstIndexedAt": "2026-12-12T07:13:27.919Z",
       "url": "https://www.dreamworkhq.com/job/bd9aa2aa-bc21-47b6-8e04-bb7fac279cae?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -171,6 +996,21 @@
       "url": "https://www.dreamworkhq.com/job/30545f37-cd6b-469f-aac2-56b0bbb9b450?utm_source=github&utm_campaign=gh-tech-internships"
     },
     {
+      "id": "17984ad5-d448-45ad-acd7-31e3009f4fb6",
+      "title": "Software Engineer Intern",
+      "company": "KLA",
+      "companyDomain": "kla.com",
+      "location": "Ann Arbor, MI",
+      "remoteType": "onsite",
+      "salaryMin": 60320,
+      "salaryMax": 104000,
+      "salaryPeriod": "annual",
+      "aiRoleKind": "non_ai",
+      "postedAt": "2026-12-11T10:18:38.219Z",
+      "firstIndexedAt": "2026-12-12T05:07:34.417Z",
+      "url": "https://www.dreamworkhq.com/job/17984ad5-d448-45ad-acd7-31e3009f4fb6?utm_source=github&utm_campaign=gh-tech-internships"
+    },
+    {
       "id": "a439ab34-4126-4acb-b7d8-5d1edcd2819d",
       "title": "Summer 2026 Artificial Intelligence/Machine Learning Associate Internship",
       "company": "Gdit",
@@ -181,7 +1021,7 @@
       "salaryMax": 71760,
       "salaryPeriod": "annual",
       "aiRoleKind": "ai_first",
-      "postedAt": "2026-12-12T04:52:41.889Z",
+      "postedAt": "2026-12-11T23:04:16.882Z",
       "firstIndexedAt": "2026-12-12T04:52:45.948Z",
       "url": "https://www.dreamworkhq.com/job/a439ab34-4126-4acb-b7d8-5d1edcd2819d?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -220,13 +1060,13 @@
       "title": "Software Engineer Cybersecurity Services - 2027 Summer Internship",
       "company": "Motorola Solutions",
       "companyDomain": "motorolasolutions.com",
-      "location": "Missouri, US Offsite; Minnesota Remote Work; Mississippi Remote Work; New Hampshire Remote Work; New Jersey Remote Work (+34 more)",
+      "location": "Missouri, US Offsite, More...",
       "remoteType": "remote",
       "salaryMin": null,
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-12T02:38:38.086Z",
+      "postedAt": "2026-12-11T19:22:02.804Z",
       "firstIndexedAt": "2026-12-12T03:33:40.908Z",
       "url": "https://www.dreamworkhq.com/job/1760cac9-84d9-4ced-bbda-03ab728dc652?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -426,21 +1266,6 @@
       "url": "https://www.dreamworkhq.com/job/1468b64f-c4db-4578-81d1-67d6c73cf83f?utm_source=github&utm_campaign=gh-tech-internships"
     },
     {
-      "id": "4cfe5585-d7ce-4805-9dfa-2f21915cd242",
-      "title": "Intern – Tax, Treasury & Risk Management Data Science & Analytics",
-      "company": "Labcorp",
-      "companyDomain": "labcorp.com",
-      "location": "USA - NC - Burlington - 531 S Spring Street",
-      "remoteType": "hybrid",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryPeriod": null,
-      "aiRoleKind": "ai_enabled",
-      "postedAt": "2026-12-11T15:10:49.000Z",
-      "firstIndexedAt": "2026-12-12T02:45:55.526Z",
-      "url": "https://www.dreamworkhq.com/job/4cfe5585-d7ce-4805-9dfa-2f21915cd242?utm_source=github&utm_campaign=gh-tech-internships"
-    },
-    {
       "id": "b07bc198-90e9-4307-b926-b9b490f3db85",
       "title": "Landscape Architecture Intern",
       "company": "Kimley-Horn",
@@ -469,21 +1294,6 @@
       "postedAt": "2026-12-11T14:45:58.000Z",
       "firstIndexedAt": "2026-12-12T02:43:04.886Z",
       "url": "https://www.dreamworkhq.com/job/85ad6b28-4be8-492f-9ed8-46437f8a3650?utm_source=github&utm_campaign=gh-tech-internships"
-    },
-    {
-      "id": "7918d0f9-757c-4f62-821b-c29b5a46debb",
-      "title": "Intern - Personal Systems Trends & CMF",
-      "company": "HP Inc.",
-      "companyDomain": "hpwolf.com",
-      "location": "Palo Alto, California, United States of America",
-      "remoteType": "onsite",
-      "salaryMin": 60320,
-      "salaryMax": 66560,
-      "salaryPeriod": "annual",
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-12T01:17:55.978Z",
-      "firstIndexedAt": "2026-12-12T02:43:01.360Z",
-      "url": "https://www.dreamworkhq.com/job/7918d0f9-757c-4f62-821b-c29b5a46debb?utm_source=github&utm_campaign=gh-tech-internships"
     },
     {
       "id": "34ca7382-a78d-46d5-8235-0619ddf3e898",
@@ -916,7 +1726,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-12T01:48:05.088Z",
+      "postedAt": "2026-12-11T18:55:08.014Z",
       "firstIndexedAt": "2026-12-12T01:58:56.057Z",
       "url": "https://www.dreamworkhq.com/job/819f64f3-362a-4d75-85b8-f01e2665e231?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -941,12 +1751,12 @@
       "company": "RTX (Raytheon)",
       "companyDomain": "rtx.com",
       "location": "US-MA-TEWKSBURY-TB2 ~ 50 Apple Hill Dr ~ SUDBURY BLDG, Tewksbury Tb2 200 Sudbury",
-      "remoteType": "onsite",
+      "remoteType": "hybrid",
       "salaryMin": 37000,
       "salaryMax": 82000,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-10T01:27:00.468Z",
+      "postedAt": "2026-12-10T01:50:28.151Z",
       "firstIndexedAt": "2026-12-12T01:27:25.283Z",
       "url": "https://www.dreamworkhq.com/job/139f54a2-0a9c-4be1-89ac-eea1360d309b?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -961,7 +1771,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-11T23:16:44.804Z",
+      "postedAt": "2026-12-12T00:10:54.418Z",
       "firstIndexedAt": "2026-12-12T01:10:37.702Z",
       "url": "https://www.dreamworkhq.com/job/10cffba1-dd8c-43d8-84a7-82b41e2961ed?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -1006,24 +1816,9 @@
       "salaryMax": 91499,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-11T23:23:42.890Z",
+      "postedAt": "2026-12-11T17:32:56.776Z",
       "firstIndexedAt": "2026-12-11T23:37:49.068Z",
       "url": "https://www.dreamworkhq.com/job/d330e3a3-3f59-44d5-ab91-138fb172acd9?utm_source=github&utm_campaign=gh-tech-internships"
-    },
-    {
-      "id": "2191c3bb-5f1d-4b8d-9ddc-7178e5662258",
-      "title": "Software Engineer Intern",
-      "company": "KLA",
-      "companyDomain": "kla.com",
-      "location": "Ann Arbor, MI",
-      "remoteType": "onsite",
-      "salaryMin": 60320,
-      "salaryMax": 104000,
-      "salaryPeriod": "annual",
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-11T23:32:29.122Z",
-      "firstIndexedAt": "2026-12-11T23:32:41.071Z",
-      "url": "https://www.dreamworkhq.com/job/2191c3bb-5f1d-4b8d-9ddc-7178e5662258?utm_source=github&utm_campaign=gh-tech-internships"
     },
     {
       "id": "1f96f448-0c8d-4dab-bddb-e4f88552a484",
@@ -1036,7 +1831,7 @@
       "salaryMax": 104000,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-11T13:13:49.170Z",
+      "postedAt": "2026-12-12T05:57:37.934Z",
       "firstIndexedAt": "2026-12-11T20:26:11.374Z",
       "url": "https://www.dreamworkhq.com/job/1f96f448-0c8d-4dab-bddb-e4f88552a484?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -1051,7 +1846,7 @@
       "salaryMax": 104000,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-11T13:13:49.170Z",
+      "postedAt": "2026-12-12T05:57:37.934Z",
       "firstIndexedAt": "2026-12-11T20:26:11.374Z",
       "url": "https://www.dreamworkhq.com/job/3cc92dc8-d823-483b-90ae-26147f3c1ca6?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -1081,7 +1876,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-11T19:22:29.200Z",
+      "postedAt": "2026-12-11T23:42:41.536Z",
       "firstIndexedAt": "2026-12-11T19:22:30.096Z",
       "url": "https://www.dreamworkhq.com/job/501b057b-776a-4295-a095-c06f876f0b44?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -1096,7 +1891,7 @@
       "salaryMax": 48880,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-11T05:02:45.308Z",
+      "postedAt": "2026-12-10T19:53:01.799Z",
       "firstIndexedAt": "2026-12-11T19:16:04.427Z",
       "url": "https://www.dreamworkhq.com/job/d0aaf1e7-978d-4f27-b9fa-698ac75b38e7?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -1111,7 +1906,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "ai_first",
-      "postedAt": "2026-12-10T11:40:09.925Z",
+      "postedAt": "2026-12-11T04:44:37.689Z",
       "firstIndexedAt": "2026-12-11T19:05:15.995Z",
       "url": "https://www.dreamworkhq.com/job/05cd98af-65e1-4e8e-ac0c-482fbd5113b5?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -1126,7 +1921,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-10T11:40:09.934Z",
+      "postedAt": "2026-12-11T04:44:37.714Z",
       "firstIndexedAt": "2026-12-11T19:05:15.995Z",
       "url": "https://www.dreamworkhq.com/job/2871233c-dfda-4ec2-806a-8078af4a2982?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -1246,7 +2041,7 @@
       "salaryMax": 58906,
       "salaryPeriod": "annual",
       "aiRoleKind": "ai_enabled",
-      "postedAt": "2026-12-11T01:06:31.862Z",
+      "postedAt": "2026-12-11T00:50:14.985Z",
       "firstIndexedAt": "2026-12-11T03:16:01.908Z",
       "url": "https://www.dreamworkhq.com/job/100103ca-4452-424e-8adb-5211eff65372?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -2161,7 +2956,7 @@
       "salaryMax": 95680,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-10T20:30:55.909Z",
+      "postedAt": "2026-12-10T22:25:46.378Z",
       "firstIndexedAt": "2026-12-11T02:25:50.926Z",
       "url": "https://www.dreamworkhq.com/job/7507de6d-9417-4490-b218-5c4a69661c0d?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -2191,7 +2986,7 @@
       "salaryMax": 108160,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-11T02:04:58.365Z",
+      "postedAt": "2026-12-10T23:05:18.169Z",
       "firstIndexedAt": "2026-12-10T23:56:24.013Z",
       "url": "https://www.dreamworkhq.com/job/946ea1e6-2f3a-4ba0-9c52-3538a277240f?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -2311,7 +3106,7 @@
       "salaryMax": 60320,
       "salaryPeriod": "annual",
       "aiRoleKind": "ai_first",
-      "postedAt": "2026-12-10T23:32:29.122Z",
+      "postedAt": "2026-12-11T01:24:19.542Z",
       "firstIndexedAt": "2026-12-10T20:46:43.687Z",
       "url": "https://www.dreamworkhq.com/job/0dbbf1f7-4ac4-4e1d-a1b0-a2ff82565d9d?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -2326,7 +3121,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "ai_enabled",
-      "postedAt": "2026-12-08T23:50:04.515Z",
+      "postedAt": "2026-12-09T04:53:07.975Z",
       "firstIndexedAt": "2026-12-10T20:01:01.008Z",
       "url": "https://www.dreamworkhq.com/job/0adbd587-b9c4-489a-8a36-6d2b960f6866?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -2341,7 +3136,7 @@
       "salaryMax": 108160,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-10T16:24:07.276Z",
+      "postedAt": "2026-12-10T09:20:03.889Z",
       "firstIndexedAt": "2026-12-10T19:51:09.392Z",
       "url": "https://www.dreamworkhq.com/job/2c2c3334-7a49-456f-8f0e-28212eea1a0b?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -2356,7 +3151,7 @@
       "salaryMax": 49698,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-11T02:04:03.631Z",
+      "postedAt": "2026-12-11T06:41:54.419Z",
       "firstIndexedAt": "2026-12-10T19:24:40.781Z",
       "url": "https://www.dreamworkhq.com/job/49dc98ba-70eb-4fa9-8550-22788e1e9366?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -2371,7 +3166,7 @@
       "salaryMax": 60320,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-10T14:19:29.500Z",
+      "postedAt": "2026-12-11T06:40:04.350Z",
       "firstIndexedAt": "2026-12-10T19:17:51.591Z",
       "url": "https://www.dreamworkhq.com/job/2df757bd-249a-47eb-99dd-e9a7ae524576?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -2476,7 +3271,7 @@
       "salaryMax": 108160,
       "salaryPeriod": "annual",
       "aiRoleKind": "ai_explicit",
-      "postedAt": "2026-12-10T00:55:43.639Z",
+      "postedAt": "2026-12-09T21:46:53.450Z",
       "firstIndexedAt": "2026-12-10T05:35:34.063Z",
       "url": "https://www.dreamworkhq.com/job/8ff4cebf-c4dc-49dc-b18a-08a145585cee?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -2839,6 +3634,21 @@
       "postedAt": "2026-12-09T20:39:09.000Z",
       "firstIndexedAt": "2026-12-10T02:49:37.624Z",
       "url": "https://www.dreamworkhq.com/job/1b85642a-0186-4060-b1df-398c972e85cb?utm_source=github&utm_campaign=gh-tech-internships"
+    },
+    {
+      "id": "26f8763a-3662-46e2-bf88-b13d9ea542f5",
+      "title": "Cyber Security Intern – Identity & Access Management (IAM)",
+      "company": "Honeywell",
+      "companyDomain": "honeywell.com",
+      "location": "Phoenix, AZ, United States",
+      "remoteType": "hybrid",
+      "salaryMin": 47840,
+      "salaryMax": 86320,
+      "salaryPeriod": "annual",
+      "aiRoleKind": "non_ai",
+      "postedAt": "2026-12-09T02:51:42.000Z",
+      "firstIndexedAt": "2026-12-10T02:49:37.624Z",
+      "url": "https://www.dreamworkhq.com/job/26f8763a-3662-46e2-bf88-b13d9ea542f5?utm_source=github&utm_campaign=gh-tech-internships"
     },
     {
       "id": "a5db6066-a1aa-4428-816f-65345b6ab120",
@@ -3396,21 +4206,6 @@
       "url": "https://www.dreamworkhq.com/job/023a455a-4c99-419e-9e1f-59b6e882348b?utm_source=github&utm_campaign=gh-tech-internships"
     },
     {
-      "id": "0389e9e0-1782-4862-a06b-223cec61b0ad",
-      "title": "Summer 2027 Software Engineering Internship",
-      "company": "T-Mobile",
-      "companyDomain": "t-mobile.com",
-      "location": "GA-Atlanta Ravinia",
-      "remoteType": "onsite",
-      "salaryMin": 56160,
-      "salaryMax": 104000,
-      "salaryPeriod": "annual",
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-09T04:35:41.000Z",
-      "firstIndexedAt": "2026-12-10T02:34:31.736Z",
-      "url": "https://www.dreamworkhq.com/job/0389e9e0-1782-4862-a06b-223cec61b0ad?utm_source=github&utm_campaign=gh-tech-internships"
-    },
-    {
       "id": "2055ec34-3df4-4fe2-9e59-c964988258c0",
       "title": "Summer Intern, Photography & Videography",
       "company": "Port Authority of NY & NJ",
@@ -3481,7 +4276,7 @@
       "salaryMax": 185000,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-09T17:45:57.927Z",
+      "postedAt": "2026-12-09T17:43:24.617Z",
       "firstIndexedAt": "2026-12-10T01:51:43.738Z",
       "url": "https://www.dreamworkhq.com/job/cf0796cb-6521-46b6-a835-291c72d9eaf4?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -3496,7 +4291,7 @@
       "salaryMax": 185000,
       "salaryPeriod": "annual",
       "aiRoleKind": "ai_first",
-      "postedAt": "2026-12-09T17:45:57.927Z",
+      "postedAt": "2026-12-09T17:43:24.617Z",
       "firstIndexedAt": "2026-12-10T01:51:43.738Z",
       "url": "https://www.dreamworkhq.com/job/e2ca54cc-b461-463c-8dad-2dc17d90fe9e?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -3511,7 +4306,7 @@
       "salaryMax": 108000,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-10T04:22:38.465Z",
+      "postedAt": "2026-12-10T02:07:32.322Z",
       "firstIndexedAt": "2026-12-10T01:00:39.895Z",
       "url": "https://www.dreamworkhq.com/job/29202d84-e3a7-4030-8e8f-f90a73ee7ecc?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -3601,7 +4396,7 @@
       "salaryMax": 71323,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-09T23:18:38.098Z",
+      "postedAt": "2026-12-09T21:05:31.022Z",
       "firstIndexedAt": "2026-12-09T22:42:13.737Z",
       "url": "https://www.dreamworkhq.com/job/2a56e27c-888a-47b5-8fbb-aa0e9f8466d1?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -3681,21 +4476,6 @@
       "url": "https://www.dreamworkhq.com/job/ccee2623-c9f0-48a2-b597-45bb6e767c4b?utm_source=github&utm_campaign=gh-tech-internships"
     },
     {
-      "id": "ee5ab16e-6a50-4538-abd5-ab0e36499232",
-      "title": "Security Co-op",
-      "company": "Massgeneralbrigham",
-      "companyDomain": "massgeneralbrigham.org",
-      "location": "Boston-MA",
-      "remoteType": "onsite",
-      "salaryMin": 36837,
-      "salaryMax": 50502,
-      "salaryPeriod": "annual",
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-09T16:36:06.373Z",
-      "firstIndexedAt": "2026-12-09T19:35:32.949Z",
-      "url": "https://www.dreamworkhq.com/job/ee5ab16e-6a50-4538-abd5-ab0e36499232?utm_source=github&utm_campaign=gh-tech-internships"
-    },
-    {
       "id": "00a6e3a5-9745-4e41-8e46-52de2aaa03ce",
       "title": "Test Automation Engineering Intern",
       "company": "General Dynamics Mission Systems",
@@ -3766,7 +4546,7 @@
       "salaryMax": 64480,
       "salaryPeriod": "annual",
       "aiRoleKind": "ai_explicit",
-      "postedAt": "2026-12-07T18:36:21.765Z",
+      "postedAt": "2026-12-07T23:12:12.449Z",
       "firstIndexedAt": "2026-12-09T13:59:55.192Z",
       "url": "https://www.dreamworkhq.com/job/0dac7c57-4323-4d9c-a200-e0e8a2b0249d?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -3781,7 +4561,7 @@
       "salaryMax": 64480,
       "salaryPeriod": "annual",
       "aiRoleKind": "ai_explicit",
-      "postedAt": "2026-12-07T18:36:21.765Z",
+      "postedAt": "2026-12-07T23:12:12.449Z",
       "firstIndexedAt": "2026-12-09T13:59:55.192Z",
       "url": "https://www.dreamworkhq.com/job/5340ca5b-66c9-4be3-b633-9e7f0d9f4b4e?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -3916,7 +4696,7 @@
       "salaryMax": 104000,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-09T02:18:25.770Z",
+      "postedAt": "2026-12-09T00:17:14.293Z",
       "firstIndexedAt": "2026-12-09T07:15:32.383Z",
       "url": "https://www.dreamworkhq.com/job/2504bb1b-f34c-45e7-9a05-2bf6639fa3b6?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -4021,7 +4801,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-08T02:55:24.939Z",
+      "postedAt": "2026-12-07T19:38:35.400Z",
       "firstIndexedAt": "2026-12-09T03:44:02.385Z",
       "url": "https://www.dreamworkhq.com/job/ac510b5e-3005-40d9-ad26-2ff8f5f191a0?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -4411,7 +5191,7 @@
       "salaryMax": 54080,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-10T03:51:34.234Z",
+      "postedAt": "2026-12-09T20:22:52.777Z",
       "firstIndexedAt": "2026-12-09T02:55:10.707Z",
       "url": "https://www.dreamworkhq.com/job/a17249f3-40d3-4313-a574-dd0948ac0234?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -5046,36 +5826,6 @@
       "url": "https://www.dreamworkhq.com/job/0ea995e0-f5ca-471b-966b-48b1458b5ddf?utm_source=github&utm_campaign=gh-tech-internships"
     },
     {
-      "id": "a446939c-fd53-4e25-8038-e472304ed16f",
-      "title": "Aviation Design Intern (Summer 2027)",
-      "company": "Woolpert",
-      "companyDomain": "woolpert.com",
-      "location": "Indianapolis, IN",
-      "remoteType": "hybrid",
-      "salaryMin": 47840,
-      "salaryMax": 56160,
-      "salaryPeriod": "annual",
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-08T01:45:28.000Z",
-      "firstIndexedAt": "2026-12-09T02:40:12.251Z",
-      "url": "https://www.dreamworkhq.com/job/a446939c-fd53-4e25-8038-e472304ed16f?utm_source=github&utm_campaign=gh-tech-internships"
-    },
-    {
-      "id": "6afb278c-00d3-41a8-9205-b76c78ccfd4b",
-      "title": "UX/UI Design Intern- December 2026",
-      "company": "Reingold",
-      "companyDomain": "reingold.com",
-      "location": "Alexandria, VA",
-      "remoteType": "onsite",
-      "salaryMin": 47840,
-      "salaryMax": 47840,
-      "salaryPeriod": "annual",
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-08T03:56:29.000Z",
-      "firstIndexedAt": "2026-12-09T02:39:53.735Z",
-      "url": "https://www.dreamworkhq.com/job/6afb278c-00d3-41a8-9205-b76c78ccfd4b?utm_source=github&utm_campaign=gh-tech-internships"
-    },
-    {
       "id": "69732da5-b123-41c8-898c-3b313e74029c",
       "title": "Software Engineering Co-Op, Spring 2027, (Teradyne, North Reading, MA)",
       "company": "Teradyne",
@@ -5571,21 +6321,6 @@
       "url": "https://www.dreamworkhq.com/job/1c66c986-75c0-4435-8bdb-2f62915d6aa2?utm_source=github&utm_campaign=gh-tech-internships"
     },
     {
-      "id": "43c687d7-1491-4c14-893d-7903cc3098e2",
-      "title": "Cyber Security Intern – Identity & Access Management (IAM)",
-      "company": "Honeywell",
-      "companyDomain": "honeywell.com",
-      "location": "Phoenix, AZ, United States",
-      "remoteType": "hybrid",
-      "salaryMin": 47840,
-      "salaryMax": 86320,
-      "salaryPeriod": "annual",
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-08T22:34:33.000Z",
-      "firstIndexedAt": "2026-12-09T02:02:20.489Z",
-      "url": "https://www.dreamworkhq.com/job/43c687d7-1491-4c14-893d-7903cc3098e2?utm_source=github&utm_campaign=gh-tech-internships"
-    },
-    {
       "id": "ff693565-b21c-405e-8ea2-fc43b2e9f069",
       "title": "GNC Embedded Software Engineer - Co-Op",
       "company": "Dodmg",
@@ -5599,21 +6334,6 @@
       "postedAt": "2026-12-08T17:49:36.375Z",
       "firstIndexedAt": "2026-12-09T01:46:41.358Z",
       "url": "https://www.dreamworkhq.com/job/ff693565-b21c-405e-8ea2-fc43b2e9f069?utm_source=github&utm_campaign=gh-tech-internships"
-    },
-    {
-      "id": "00a6b38a-9d78-4047-89bb-ad8035870262",
-      "title": "Cyber Security Intern",
-      "company": "Tsys",
-      "companyDomain": "tsys.com",
-      "location": "COLUMBUS, GEORGIA",
-      "remoteType": "hybrid",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryPeriod": null,
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-09T20:17:17.681Z",
-      "firstIndexedAt": "2026-12-09T00:18:50.186Z",
-      "url": "https://www.dreamworkhq.com/job/00a6b38a-9d78-4047-89bb-ad8035870262?utm_source=github&utm_campaign=gh-tech-internships"
     },
     {
       "id": "fa22b80e-a574-4158-a872-cd75222c2843",
@@ -5641,7 +6361,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "ai_first",
-      "postedAt": "2026-12-08T21:03:59.730Z",
+      "postedAt": "2026-12-08T23:10:43.442Z",
       "firstIndexedAt": "2026-12-08T23:02:57.679Z",
       "url": "https://www.dreamworkhq.com/job/8ec216b6-f3df-45d9-ab55-2f1ff55a4789?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -5656,7 +6376,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-08T21:03:59.856Z",
+      "postedAt": "2026-12-08T23:10:43.603Z",
       "firstIndexedAt": "2026-12-08T23:02:57.679Z",
       "url": "https://www.dreamworkhq.com/job/6c8db239-7152-457e-a456-e2f73546af4f?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -5680,13 +6400,13 @@
       "title": "Software Engineer Intern",
       "company": "Proofpoint",
       "companyDomain": "proofpoint.com",
-      "location": "Draper, UT",
+      "location": "Draper, UT; Toronto, Canada; Pittsburgh, PA",
       "remoteType": null,
       "salaryMin": null,
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-08T03:05:54.658Z",
+      "postedAt": "2026-12-07T19:52:55.854Z",
       "firstIndexedAt": "2026-12-08T20:49:43.324Z",
       "url": "https://www.dreamworkhq.com/job/e7c92417-7059-4be2-8740-7874ff26e3be?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -5761,7 +6481,7 @@
       "salaryMax": 98000,
       "salaryPeriod": "annual",
       "aiRoleKind": "ai_explicit",
-      "postedAt": "2026-12-09T04:22:38.570Z",
+      "postedAt": "2026-12-09T02:07:32.323Z",
       "firstIndexedAt": "2026-12-08T19:08:39.378Z",
       "url": "https://www.dreamworkhq.com/job/3c27d307-47b0-46fd-b3e5-b0110eb18ac6?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -5776,7 +6496,7 @@
       "salaryMax": 104000,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-08T13:13:49.171Z",
+      "postedAt": "2026-12-09T05:57:37.934Z",
       "firstIndexedAt": "2026-12-08T18:47:59.024Z",
       "url": "https://www.dreamworkhq.com/job/238f2c37-3474-4054-ae5c-10d972fbc0a7?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -5791,7 +6511,7 @@
       "salaryMax": 104000,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-08T13:13:49.171Z",
+      "postedAt": "2026-12-09T05:57:37.934Z",
       "firstIndexedAt": "2026-12-08T18:47:59.024Z",
       "url": "https://www.dreamworkhq.com/job/263d217d-4eb1-4b81-a89b-2fd231dea519?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -5821,7 +6541,7 @@
       "salaryMax": 55598,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-09T01:06:31.862Z",
+      "postedAt": "2026-12-09T00:50:14.985Z",
       "firstIndexedAt": "2026-12-08T17:52:21.620Z",
       "url": "https://www.dreamworkhq.com/job/02bc5ce7-7a66-4632-a692-9230bb01799b?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -5851,7 +6571,7 @@
       "salaryMax": 72800,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-08T02:15:08.188Z",
+      "postedAt": "2026-12-07T19:31:52.105Z",
       "firstIndexedAt": "2026-12-08T14:29:01.803Z",
       "url": "https://www.dreamworkhq.com/job/23cc3432-76bb-4623-8a60-63a008052d51?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -5896,7 +6616,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "ai_explicit",
-      "postedAt": "2026-12-07T11:40:10.731Z",
+      "postedAt": "2026-12-08T04:44:38.395Z",
       "firstIndexedAt": "2026-12-08T12:51:32.748Z",
       "url": "https://www.dreamworkhq.com/job/60796124-0616-4134-938f-7f19502484f6?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -5911,7 +6631,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "ai_first",
-      "postedAt": "2026-12-07T11:40:10.704Z",
+      "postedAt": "2026-12-08T04:44:38.395Z",
       "firstIndexedAt": "2026-12-08T12:51:32.748Z",
       "url": "https://www.dreamworkhq.com/job/d1ccac71-bab5-44cf-9e79-e366770d9823?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -5926,7 +6646,7 @@
       "salaryMax": 76960,
       "salaryPeriod": "annual",
       "aiRoleKind": "ai_enabled",
-      "postedAt": "2026-12-10T11:40:10.230Z",
+      "postedAt": "2026-12-11T04:44:37.707Z",
       "firstIndexedAt": "2026-12-08T12:51:32.748Z",
       "url": "https://www.dreamworkhq.com/job/e51214ae-675c-49a3-8623-6a8f5f4b5fa1?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -6121,7 +6841,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-09T14:28:16.080Z",
+      "postedAt": "2026-12-10T02:01:26.949Z",
       "firstIndexedAt": "2026-12-07T17:32:00.423Z",
       "url": "https://www.dreamworkhq.com/job/21b21fff-57be-4672-9139-2cfd9bea6e24?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -6136,7 +6856,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-09T14:28:13.653Z",
+      "postedAt": "2026-12-10T02:01:23.943Z",
       "firstIndexedAt": "2026-12-07T16:17:09.299Z",
       "url": "https://www.dreamworkhq.com/job/3d9d97b8-2c51-44fe-b1b4-268a4bfff1f5?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -6151,7 +6871,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-09T14:28:13.422Z",
+      "postedAt": "2026-12-10T02:01:23.719Z",
       "firstIndexedAt": "2026-12-07T16:17:09.299Z",
       "url": "https://www.dreamworkhq.com/job/761713ed-b842-4e2e-b87b-a288ae35bab1?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -6166,7 +6886,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-09T14:28:13.479Z",
+      "postedAt": "2026-12-10T02:01:23.794Z",
       "firstIndexedAt": "2026-12-07T16:17:09.299Z",
       "url": "https://www.dreamworkhq.com/job/25c48356-609a-47db-a210-1857b73b281d?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -6181,7 +6901,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-09T14:28:16.174Z",
+      "postedAt": "2026-12-10T02:01:27.131Z",
       "firstIndexedAt": "2026-12-07T16:17:09.299Z",
       "url": "https://www.dreamworkhq.com/job/3554e9a6-44f0-48c5-924f-f91651ea011b?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -6196,7 +6916,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-09T14:28:15.253Z",
+      "postedAt": "2026-12-10T02:01:25.746Z",
       "firstIndexedAt": "2026-12-07T16:17:06.991Z",
       "url": "https://www.dreamworkhq.com/job/6d9d1087-a793-42ea-923c-3c233cc37ba9?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -6211,7 +6931,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-09T14:28:15.553Z",
+      "postedAt": "2026-12-10T02:01:26.131Z",
       "firstIndexedAt": "2026-12-07T16:17:06.991Z",
       "url": "https://www.dreamworkhq.com/job/a0e05416-fdc9-4d22-b81b-41e02467053a?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -6226,7 +6946,7 @@
       "salaryMax": 82000,
       "salaryPeriod": "annual",
       "aiRoleKind": "ai_explicit",
-      "postedAt": "2026-12-07T01:27:00.468Z",
+      "postedAt": "2026-12-07T01:50:28.151Z",
       "firstIndexedAt": "2026-12-07T14:10:23.866Z",
       "url": "https://www.dreamworkhq.com/job/ffe2a07f-ba17-4871-956c-eff239ba079d?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -6364,36 +7084,6 @@
       "postedAt": null,
       "firstIndexedAt": "2026-12-07T09:45:48.297Z",
       "url": "https://www.dreamworkhq.com/job/3c18f57e-41e6-4a94-87f3-7904a95acd36?utm_source=github&utm_campaign=gh-tech-internships"
-    },
-    {
-      "id": "ebec4ccc-71a6-41ff-981f-5ba7b1f21895",
-      "title": "For-Credit Product Management & Merchandising Intern (Spring 2027)",
-      "company": "Medical Diagnostic Laboratories",
-      "companyDomain": "mdlab.com",
-      "location": "Princeton, NJ, USA",
-      "remoteType": "remote",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryPeriod": null,
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-06T10:05:27.000Z",
-      "firstIndexedAt": "2026-12-07T02:34:13.533Z",
-      "url": "https://www.dreamworkhq.com/job/ebec4ccc-71a6-41ff-981f-5ba7b1f21895?utm_source=github&utm_campaign=gh-tech-internships"
-    },
-    {
-      "id": "295214b9-3e3e-4423-90c3-3132ba0615f7",
-      "title": "Impact Analytics Intern",
-      "company": "A New Leaf",
-      "companyDomain": "anewleaf.org",
-      "location": "Mesa, AZ, USA",
-      "remoteType": "hybrid",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryPeriod": null,
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-06T12:48:17.000Z",
-      "firstIndexedAt": "2026-12-07T02:31:53.780Z",
-      "url": "https://www.dreamworkhq.com/job/295214b9-3e3e-4423-90c3-3132ba0615f7?utm_source=github&utm_campaign=gh-tech-internships"
     },
     {
       "id": "bba2965a-36f5-4a49-9978-186143809987",
@@ -6631,7 +7321,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-05T02:06:57.750Z",
+      "postedAt": "2026-12-04T19:09:06.403Z",
       "firstIndexedAt": "2026-12-05T21:07:37.184Z",
       "url": "https://www.dreamworkhq.com/job/a02abf1a-6a8b-4adb-ad2e-9b73a4d608d4?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -6646,7 +7336,7 @@
       "salaryMax": 64480,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-05T02:28:33.159Z",
+      "postedAt": "2026-12-05T00:03:50.456Z",
       "firstIndexedAt": "2026-12-05T20:03:32.032Z",
       "url": "https://www.dreamworkhq.com/job/3829b0a9-b1d1-4e9a-9f73-9acf0493d9a8?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -6736,7 +7426,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-04T02:55:25.357Z",
+      "postedAt": "2026-12-03T19:38:35.439Z",
       "firstIndexedAt": "2026-12-05T11:18:28.912Z",
       "url": "https://www.dreamworkhq.com/job/bb02b925-e6b9-4075-af59-efb0dfd207df?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -6811,7 +7501,7 @@
       "salaryMax": 89440,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-04T19:53:23.847Z",
+      "postedAt": "2026-12-04T23:12:08.314Z",
       "firstIndexedAt": "2026-12-05T05:25:41.331Z",
       "url": "https://www.dreamworkhq.com/job/e598a666-e696-4a98-a118-2a1aa6ebc608?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -7081,7 +7771,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "ai_first",
-      "postedAt": "2026-12-04T20:45:28.310Z",
+      "postedAt": "2026-12-04T20:09:14.120Z",
       "firstIndexedAt": "2026-12-05T00:49:48.554Z",
       "url": "https://www.dreamworkhq.com/job/8d290e33-beb8-475f-bf04-22e772754636?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -7141,7 +7831,7 @@
       "salaryMax": 83491,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-12T04:17:41.059Z",
+      "postedAt": "2026-12-11T09:57:29.986Z",
       "firstIndexedAt": "2026-12-04T23:15:25.930Z",
       "url": "https://www.dreamworkhq.com/job/8b2a92b3-1965-4bb6-982c-4de5217ac40b?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -7156,7 +7846,7 @@
       "salaryMax": 83491,
       "salaryPeriod": "annual",
       "aiRoleKind": "ai_first",
-      "postedAt": "2026-12-05T07:54:51.873Z",
+      "postedAt": "2026-12-05T03:16:32.596Z",
       "firstIndexedAt": "2026-12-04T23:15:25.930Z",
       "url": "https://www.dreamworkhq.com/job/8746299c-d9f1-4ce6-b386-0222ae68155b?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -7306,7 +7996,7 @@
       "salaryMax": 126880,
       "salaryPeriod": "annual",
       "aiRoleKind": "ai_first",
-      "postedAt": "2026-12-04T18:26:38.296Z",
+      "postedAt": "2026-12-04T23:46:41.663Z",
       "firstIndexedAt": "2026-12-04T21:52:01.213Z",
       "url": "https://www.dreamworkhq.com/job/21e0dbf0-6a8a-4997-99fe-fddc1717d21d?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -7366,7 +8056,7 @@
       "salaryMax": 39595,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-04T22:39:50.036Z",
+      "postedAt": "2026-12-05T01:45:48.277Z",
       "firstIndexedAt": "2026-12-04T17:12:11.716Z",
       "url": "https://www.dreamworkhq.com/job/20629dec-130c-4e92-8a89-debe0e59388c?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -7381,7 +8071,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-05T05:53:37.103Z",
+      "postedAt": "2026-12-05T02:53:48.145Z",
       "firstIndexedAt": "2026-12-04T16:13:07.728Z",
       "url": "https://www.dreamworkhq.com/job/8d64978b-2664-4988-8c8d-4b46ac4c963b?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -7396,7 +8086,7 @@
       "salaryMax": 93600,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-07T14:24:30.233Z",
+      "postedAt": "2026-12-07T19:12:10.998Z",
       "firstIndexedAt": "2026-12-04T14:30:21.777Z",
       "url": "https://www.dreamworkhq.com/job/2ddc2297-ead8-4097-bf7f-8d444d77a303?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -7411,7 +8101,7 @@
       "salaryMax": 71200,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-03T23:54:28.559Z",
+      "postedAt": "2026-12-04T00:25:54.828Z",
       "firstIndexedAt": "2026-12-04T10:44:23.279Z",
       "url": "https://www.dreamworkhq.com/job/1f32e4c2-bafb-4e3c-901f-ca4fd25243b7?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -7441,7 +8131,7 @@
       "salaryMax": 50128,
       "salaryPeriod": "annual",
       "aiRoleKind": "ai_explicit",
-      "postedAt": "2026-12-04T02:38:45.064Z",
+      "postedAt": "2026-12-03T19:22:02.805Z",
       "firstIndexedAt": "2026-12-04T03:18:56.077Z",
       "url": "https://www.dreamworkhq.com/job/53cf8f5a-b341-4dd3-a090-3c277c4b5196?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -7521,21 +8211,6 @@
       "url": "https://www.dreamworkhq.com/job/1e6f5dd1-efb1-49eb-8950-410f96ae7cee?utm_source=github&utm_campaign=gh-tech-internships"
     },
     {
-      "id": "5ffa4afc-79e8-48c4-9804-162a76bf19a3",
-      "title": "Engineering Intern Summer 2027 – Agile Software Development - Onsite",
-      "company": "RTX",
-      "companyDomain": "pratt-whitney.com",
-      "location": "US-CT-EAST HARTFORD-ETC ~ 400 Main St ~ BLDG ETC",
-      "remoteType": "hybrid",
-      "salaryMin": 37000,
-      "salaryMax": 82000,
-      "salaryPeriod": "annual",
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-03T04:54:38.000Z",
-      "firstIndexedAt": "2026-12-04T02:47:12.074Z",
-      "url": "https://www.dreamworkhq.com/job/5ffa4afc-79e8-48c4-9804-162a76bf19a3?utm_source=github&utm_campaign=gh-tech-internships"
-    },
-    {
       "id": "fe782cf6-57a3-407e-b00b-ed251e3f2f7d",
       "title": "Digital Design Intern (Summer 2027)",
       "company": "JPL",
@@ -7549,21 +8224,6 @@
       "postedAt": "2026-12-03T17:22:14.000Z",
       "firstIndexedAt": "2026-12-04T02:45:40.331Z",
       "url": "https://www.dreamworkhq.com/job/fe782cf6-57a3-407e-b00b-ed251e3f2f7d?utm_source=github&utm_campaign=gh-tech-internships"
-    },
-    {
-      "id": "454405fa-dc02-4473-a286-24326b1a513c",
-      "title": "Data Science Intern (Master's) - Boston (2027 Start Date)",
-      "company": "Analysis Group",
-      "companyDomain": "analysisgroup.com",
-      "location": "Boston, Massachusetts, United States",
-      "remoteType": "onsite",
-      "salaryMin": 44200,
-      "salaryMax": 44200,
-      "salaryPeriod": "annual",
-      "aiRoleKind": "ai_explicit",
-      "postedAt": "2026-12-03T17:52:25.000Z",
-      "firstIndexedAt": "2026-12-04T02:43:22.445Z",
-      "url": "https://www.dreamworkhq.com/job/454405fa-dc02-4473-a286-24326b1a513c?utm_source=github&utm_campaign=gh-tech-internships"
     },
     {
       "id": "247fa488-cfab-4b54-b74d-653571f34ac9",
@@ -7606,7 +8266,7 @@
       "salaryMax": 41600,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-02T22:21:42.830Z",
+      "postedAt": "2026-12-03T04:14:11.918Z",
       "firstIndexedAt": "2026-12-04T00:51:23.714Z",
       "url": "https://www.dreamworkhq.com/job/b8df154e-15e5-4f39-b5d2-786affb19ae5?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -7671,51 +8331,6 @@
       "url": "https://www.dreamworkhq.com/job/49bb60db-a852-47bf-bc60-553b8ba997c5?utm_source=github&utm_campaign=gh-tech-internships"
     },
     {
-      "id": "f102a725-dc85-4b64-8b91-ba42fb94a01e",
-      "title": "2027 Computer Systems Analyst Intern - Baltimore MD",
-      "company": "Northrop Grumman",
-      "companyDomain": "northropgrumman.com",
-      "location": "United States-Maryland-Linthicum",
-      "remoteType": "hybrid",
-      "salaryMin": 53040,
-      "salaryMax": 64480,
-      "salaryPeriod": "annual",
-      "aiRoleKind": "ai_explicit",
-      "postedAt": "2026-12-04T03:06:32.104Z",
-      "firstIndexedAt": "2026-12-03T22:44:37.132Z",
-      "url": "https://www.dreamworkhq.com/job/f102a725-dc85-4b64-8b91-ba42fb94a01e?utm_source=github&utm_campaign=gh-tech-internships"
-    },
-    {
-      "id": "4efd1b93-a35c-4a24-8fd2-14ea4342d89c",
-      "title": "2027 Spring Mechanical Design Engineer Co-op - Sunnyvale CA",
-      "company": "Northrop Grumman",
-      "companyDomain": "northropgrumman.com",
-      "location": "United States-California-Sunnyvale",
-      "remoteType": "onsite",
-      "salaryMin": 44720,
-      "salaryMax": 81120,
-      "salaryPeriod": "annual",
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-04T01:21:37.373Z",
-      "firstIndexedAt": "2026-12-03T22:44:13.773Z",
-      "url": "https://www.dreamworkhq.com/job/4efd1b93-a35c-4a24-8fd2-14ea4342d89c?utm_source=github&utm_campaign=gh-tech-internships"
-    },
-    {
-      "id": "bcdd205d-9e71-4593-b451-c6bdeef26ab4",
-      "title": "Intern Summer 2027 - Engineering - Agile Software Development - Onsite",
-      "company": "RTX (Raytheon)",
-      "companyDomain": "rtx.com",
-      "location": "US-CT-EAST HARTFORD-ETC ~ 400 Main St ~ BLDG ETC",
-      "remoteType": "hybrid",
-      "salaryMin": 37000,
-      "salaryMax": 82000,
-      "salaryPeriod": "annual",
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-04T04:52:38.196Z",
-      "firstIndexedAt": "2026-12-03T20:55:45.064Z",
-      "url": "https://www.dreamworkhq.com/job/bcdd205d-9e71-4593-b451-c6bdeef26ab4?utm_source=github&utm_campaign=gh-tech-internships"
-    },
-    {
       "id": "3a146b56-4984-426e-aae3-696461e150e1",
       "title": "Part Time Co-op – Software Engineer (Remote)",
       "company": "RTX (Raytheon)",
@@ -7726,7 +8341,7 @@
       "salaryMax": 82000,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-11T01:27:00.467Z",
+      "postedAt": "2026-12-11T01:50:28.151Z",
       "firstIndexedAt": "2026-12-03T20:55:45.064Z",
       "url": "https://www.dreamworkhq.com/job/3a146b56-4984-426e-aae3-696461e150e1?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -7786,7 +8401,7 @@
       "salaryMax": 76960,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-04T02:05:43.908Z",
+      "postedAt": "2026-12-03T19:09:28.547Z",
       "firstIndexedAt": "2026-12-03T19:05:41.201Z",
       "url": "https://www.dreamworkhq.com/job/f54cb606-36ce-4cef-8670-fbe3604becbc?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -7801,7 +8416,7 @@
       "salaryMax": 52624,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-04T04:52:41.890Z",
+      "postedAt": "2026-12-03T23:04:16.883Z",
       "firstIndexedAt": "2026-12-03T18:43:13.263Z",
       "url": "https://www.dreamworkhq.com/job/874f1237-5293-403a-8b45-360b5fb1e9b4?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -7996,7 +8611,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "ai_first",
-      "postedAt": "2026-12-02T23:32:29.123Z",
+      "postedAt": "2026-12-03T01:24:19.542Z",
       "firstIndexedAt": "2026-12-03T06:21:08.762Z",
       "url": "https://www.dreamworkhq.com/job/22e2bc36-8aef-4017-aa80-712f07e87e7e?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -8281,7 +8896,7 @@
       "salaryMax": 64480,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-03T16:50:51.235Z",
+      "postedAt": "2026-12-04T00:23:42.278Z",
       "firstIndexedAt": "2026-12-03T00:55:38.551Z",
       "url": "https://www.dreamworkhq.com/job/0f926a2d-55bd-4d38-9d37-80bed1fb0504?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -8296,7 +8911,7 @@
       "salaryMax": 64480,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-03T16:50:51.235Z",
+      "postedAt": "2026-12-04T00:23:42.359Z",
       "firstIndexedAt": "2026-12-03T00:55:38.551Z",
       "url": "https://www.dreamworkhq.com/job/f678f9b5-2323-4eff-a3e1-16dcf9c1a339?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -8311,7 +8926,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-05T03:21:10.267Z",
+      "postedAt": "2026-12-04T18:08:27.561Z",
       "firstIndexedAt": "2026-12-03T00:47:53.579Z",
       "url": "https://www.dreamworkhq.com/job/ae9e1e1a-4e5c-476f-b648-bbb381bea628?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -8350,13 +8965,13 @@
       "title": "Cyber Security - 2027 Summer Internship (Chicago Hybrid)",
       "company": "Motorola Solutions",
       "companyDomain": "motorolasolutions.com",
-      "location": "Chicago, IL; Schaumburg, IL",
+      "location": "Chicago, IL, More...",
       "remoteType": "hybrid",
       "salaryMin": null,
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-03T02:38:46.611Z",
+      "postedAt": "2026-12-02T19:22:02.805Z",
       "firstIndexedAt": "2026-12-02T22:05:51.479Z",
       "url": "https://www.dreamworkhq.com/job/67eb843d-cd56-423e-83d9-c35eaf604e0c?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -8374,6 +8989,21 @@
       "postedAt": "2026-12-02T16:58:09.363Z",
       "firstIndexedAt": "2026-12-02T19:28:34.188Z",
       "url": "https://www.dreamworkhq.com/job/15a481f0-a68e-4b0e-bbe0-9bb7e904827a?utm_source=github&utm_campaign=gh-tech-internships"
+    },
+    {
+      "id": "92922acf-33df-474c-9180-d15ff2fd7ba4",
+      "title": "Hardware Engineering Intern - Digital",
+      "company": "Emerson",
+      "companyDomain": "emerson.com",
+      "location": "Austin, TX, United States",
+      "remoteType": "hybrid",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryPeriod": null,
+      "aiRoleKind": "non_ai",
+      "postedAt": "2026-12-02T15:38:46.000Z",
+      "firstIndexedAt": "2026-12-02T19:18:31.014Z",
+      "url": "https://www.dreamworkhq.com/job/92922acf-33df-474c-9180-d15ff2fd7ba4?utm_source=github&utm_campaign=gh-tech-internships"
     },
     {
       "id": "4c0b3306-b197-464c-8fd7-56f57c7325d1",
@@ -8419,21 +9049,6 @@
       "postedAt": "2026-12-10T05:00:00.000Z",
       "firstIndexedAt": "2026-12-02T16:47:11.078Z",
       "url": "https://www.dreamworkhq.com/job/534d3c77-c828-4742-88cb-7e95cc51d8cd?utm_source=github&utm_campaign=gh-tech-internships"
-    },
-    {
-      "id": "aee263d0-6b0d-4dec-ac07-808ce681171b",
-      "title": "Hardware Engineering Intern - Digital",
-      "company": "Emerson",
-      "companyDomain": "emerson.com",
-      "location": "Austin, TX, United States",
-      "remoteType": "hybrid",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryPeriod": null,
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-02T15:38:46.000Z",
-      "firstIndexedAt": "2026-12-02T16:32:38.185Z",
-      "url": "https://www.dreamworkhq.com/job/aee263d0-6b0d-4dec-ac07-808ce681171b?utm_source=github&utm_campaign=gh-tech-internships"
     },
     {
       "id": "de3907a6-57c1-4ec2-8936-2125bf91dcd1",
@@ -8526,21 +9141,6 @@
       "url": "https://www.dreamworkhq.com/job/83d29b44-f16a-47c5-b5a4-0a13faecc151?utm_source=github&utm_campaign=gh-tech-internships"
     },
     {
-      "id": "03448034-e280-42ea-b12d-77476f1ca2b1",
-      "title": "2027 Data Engineer Grad Intern",
-      "company": "Aero",
-      "companyDomain": "aeropostale.com",
-      "location": "Colorado Springs, CO",
-      "remoteType": "onsite",
-      "salaryMin": 66560,
-      "salaryMax": 79040,
-      "salaryPeriod": "annual",
-      "aiRoleKind": "ai_explicit",
-      "postedAt": "2026-12-01T01:41:14.840Z",
-      "firstIndexedAt": "2026-12-02T10:39:07.468Z",
-      "url": "https://www.dreamworkhq.com/job/03448034-e280-42ea-b12d-77476f1ca2b1?utm_source=github&utm_campaign=gh-tech-internships"
-    },
-    {
       "id": "13001195-efac-4bd5-8251-58ffd08abb4d",
       "title": "Enterprise Analytics Intern",
       "company": "Racetrac",
@@ -8551,7 +9151,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-08T21:43:59.776Z",
+      "postedAt": "2026-12-09T03:37:49.155Z",
       "firstIndexedAt": "2026-12-02T06:15:08.355Z",
       "url": "https://www.dreamworkhq.com/job/13001195-efac-4bd5-8251-58ffd08abb4d?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -8566,7 +9166,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "ai_explicit",
-      "postedAt": "2026-12-01T21:43:59.776Z",
+      "postedAt": "2026-12-02T03:37:49.197Z",
       "firstIndexedAt": "2026-12-02T06:15:08.355Z",
       "url": "https://www.dreamworkhq.com/job/83e367ca-6a0a-48bc-bc1e-a488f3ceccf3?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -8581,7 +9181,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "ai_first",
-      "postedAt": "2026-12-08T21:43:59.776Z",
+      "postedAt": "2026-12-09T03:37:48.947Z",
       "firstIndexedAt": "2026-12-02T06:15:08.355Z",
       "url": "https://www.dreamworkhq.com/job/a13506fb-c17a-4a8c-9edf-12e588658be1?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -8691,36 +9291,6 @@
       "url": "https://www.dreamworkhq.com/job/facdf907-6479-4b7a-8e60-b2e2076cfcbd?utm_source=github&utm_campaign=gh-tech-internships"
     },
     {
-      "id": "d13b3f2c-74f2-4124-bb84-81f470de91e4",
-      "title": "CMF Designer Intern",
-      "company": "Garmin International, Inc.",
-      "companyDomain": "garmin.com",
-      "location": "Olathe",
-      "remoteType": "onsite",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryPeriod": null,
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-01T10:43:38.000Z",
-      "firstIndexedAt": "2026-12-02T03:07:35.081Z",
-      "url": "https://www.dreamworkhq.com/job/d13b3f2c-74f2-4124-bb84-81f470de91e4?utm_source=github&utm_campaign=gh-tech-internships"
-    },
-    {
-      "id": "b5637f35-b15f-43c8-9247-080a84c4c530",
-      "title": "Landscape Architecture Intern",
-      "company": "Kimley-Horn",
-      "companyDomain": "kimley-horn.com",
-      "location": "Fort Worth, Texas, United States",
-      "remoteType": "remote",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryPeriod": null,
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-01T10:50:14.000Z",
-      "firstIndexedAt": "2026-12-02T03:05:58.835Z",
-      "url": "https://www.dreamworkhq.com/job/b5637f35-b15f-43c8-9247-080a84c4c530?utm_source=github&utm_campaign=gh-tech-internships"
-    },
-    {
       "id": "6ec269fa-54f3-4a7a-b0e3-4d7a0fd6d248",
       "title": "Content Production Intern Spring 2027",
       "company": "J/PR",
@@ -8734,21 +9304,6 @@
       "postedAt": "2026-12-01T18:22:26.000Z",
       "firstIndexedAt": "2026-12-02T03:03:54.406Z",
       "url": "https://www.dreamworkhq.com/job/6ec269fa-54f3-4a7a-b0e3-4d7a0fd6d248?utm_source=github&utm_campaign=gh-tech-internships"
-    },
-    {
-      "id": "c752b384-feee-4202-a2dc-035ec0c21187",
-      "title": "Video Production Intern - AI & Automation - Summer 2027 - Diablo Tools",
-      "company": "Diablo Tools",
-      "companyDomain": "diablotools.com",
-      "location": "251 Armour Dr NE, Atlanta, GA 30324, USA",
-      "remoteType": "onsite",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryPeriod": null,
-      "aiRoleKind": "ai_enabled",
-      "postedAt": "2026-12-01T08:23:25.000Z",
-      "firstIndexedAt": "2026-12-02T03:00:00.372Z",
-      "url": "https://www.dreamworkhq.com/job/c752b384-feee-4202-a2dc-035ec0c21187?utm_source=github&utm_campaign=gh-tech-internships"
     },
     {
       "id": "e0be8605-81f8-4050-97af-5a3a08d6dbfe",
@@ -8766,21 +9321,6 @@
       "url": "https://www.dreamworkhq.com/job/e0be8605-81f8-4050-97af-5a3a08d6dbfe?utm_source=github&utm_campaign=gh-tech-internships"
     },
     {
-      "id": "e8bf2ecf-2640-4849-aafd-226fd658cc1e",
-      "title": "Product Management Internship - Summer 2027",
-      "company": "Enterprise",
-      "companyDomain": "enterprisecarsales.com",
-      "location": "St. Louis, Missouri, United States",
-      "remoteType": "hybrid",
-      "salaryMin": 41600,
-      "salaryMax": 41600,
-      "salaryPeriod": "annual",
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-01T09:25:01.000Z",
-      "firstIndexedAt": "2026-12-02T02:38:01.296Z",
-      "url": "https://www.dreamworkhq.com/job/e8bf2ecf-2640-4849-aafd-226fd658cc1e?utm_source=github&utm_campaign=gh-tech-internships"
-    },
-    {
       "id": "bb894278-cc4c-4943-b745-b71b48ff42a4",
       "title": "Creative Intern - AI + Automation - Summer 2027 - Diablo Tools",
       "company": "Diablo Tools",
@@ -8794,21 +9334,6 @@
       "postedAt": "2026-12-01T13:23:36.000Z",
       "firstIndexedAt": "2026-12-02T02:35:20.082Z",
       "url": "https://www.dreamworkhq.com/job/bb894278-cc4c-4943-b745-b71b48ff42a4?utm_source=github&utm_campaign=gh-tech-internships"
-    },
-    {
-      "id": "d10de3b8-4008-4112-89ad-57359ee7789f",
-      "title": "Digital Design Intern - AI + Automation - Summer 2027 - Diablo Tools",
-      "company": "Diablo Tools",
-      "companyDomain": "diablotools.com",
-      "location": "251 Armour Dr NE, Atlanta, GA 30324, USA",
-      "remoteType": "onsite",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryPeriod": null,
-      "aiRoleKind": "ai_enabled",
-      "postedAt": "2026-12-01T07:18:12.000Z",
-      "firstIndexedAt": "2026-12-02T02:33:09.073Z",
-      "url": "https://www.dreamworkhq.com/job/d10de3b8-4008-4112-89ad-57359ee7789f?utm_source=github&utm_campaign=gh-tech-internships"
     },
     {
       "id": "0895f814-5608-4bbf-a128-ae8808daf0ab",
@@ -8851,7 +9376,7 @@
       "salaryMax": 55700,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-02T23:54:28.934Z",
+      "postedAt": "2026-12-03T00:25:54.828Z",
       "firstIndexedAt": "2026-12-01T22:31:02.813Z",
       "url": "https://www.dreamworkhq.com/job/8a5b9d3f-ee00-404e-baa2-eb3b4c3df4a9?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -8881,7 +9406,7 @@
       "salaryMax": 54080,
       "salaryPeriod": "annual",
       "aiRoleKind": "ai_explicit",
-      "postedAt": "2026-12-03T01:46:25.333Z",
+      "postedAt": "2026-12-02T12:28:48.490Z",
       "firstIndexedAt": "2026-12-01T22:08:28.990Z",
       "url": "https://www.dreamworkhq.com/job/119849d1-742a-48fc-87e8-d54bb5b122a8?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -8926,7 +9451,7 @@
       "salaryMax": 65000,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-02T00:13:43.955Z",
+      "postedAt": "2026-12-01T22:09:02.740Z",
       "firstIndexedAt": "2026-12-01T20:17:23.834Z",
       "url": "https://www.dreamworkhq.com/job/49cb215b-8ce8-4393-b30b-ab90443a4ec9?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -8941,7 +9466,7 @@
       "salaryMax": 62400,
       "salaryPeriod": "annual",
       "aiRoleKind": "ai_first",
-      "postedAt": "2026-12-02T02:28:33.159Z",
+      "postedAt": "2026-12-02T00:03:51.318Z",
       "firstIndexedAt": "2026-12-01T20:02:37.210Z",
       "url": "https://www.dreamworkhq.com/job/77072213-b083-4d8b-aace-b54fe961822e?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -8971,7 +9496,7 @@
       "salaryMax": 45760,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-02T00:00:05.044Z",
+      "postedAt": "2026-12-02T00:23:42.242Z",
       "firstIndexedAt": "2026-12-01T19:10:58.429Z",
       "url": "https://www.dreamworkhq.com/job/81e1e948-31a3-44ec-9c88-d3b78fe6fdc9?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -9046,7 +9571,7 @@
       "salaryMax": 55120,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-01T21:49:29.984Z",
+      "postedAt": "2026-12-01T15:45:13.069Z",
       "firstIndexedAt": "2026-12-01T16:59:59.224Z",
       "url": "https://www.dreamworkhq.com/job/53bf4a3f-c3aa-4106-ab13-eb47c3a19c1e?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -9061,7 +9586,7 @@
       "salaryMax": 74880,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-09T20:32:43.858Z",
+      "postedAt": "2026-12-09T20:03:35.713Z",
       "firstIndexedAt": "2026-12-01T16:58:58.613Z",
       "url": "https://www.dreamworkhq.com/job/81acd1f2-3668-4c44-b393-4f92492a78a5?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -9076,7 +9601,7 @@
       "salaryMax": 70803,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-02T01:06:31.863Z",
+      "postedAt": "2026-12-02T00:50:14.985Z",
       "firstIndexedAt": "2026-12-01T16:55:24.548Z",
       "url": "https://www.dreamworkhq.com/job/375c3a6d-23bc-47c2-ad5d-85a70fe8ae66?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -9151,7 +9676,7 @@
       "salaryMax": 95680,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-30T09:38:28.598Z",
+      "postedAt": "2026-11-30T15:49:42.157Z",
       "firstIndexedAt": "2026-12-01T09:45:48.248Z",
       "url": "https://www.dreamworkhq.com/job/d4fac6d8-cfc9-4290-a78a-39e0295af2a2?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -9186,36 +9711,6 @@
       "url": "https://www.dreamworkhq.com/job/11e5fef1-3870-488b-93da-5ecf854f2f77?utm_source=github&utm_campaign=gh-tech-internships"
     },
     {
-      "id": "190a8efb-4cf8-4c10-adec-4805afb1d867",
-      "title": "Data Science Leadership Development Program (DSLDP) Intern",
-      "company": "Travelers",
-      "companyDomain": "travelers.com",
-      "location": "Hartford - Tower",
-      "remoteType": "onsite",
-      "salaryMin": 74880,
-      "salaryMax": 95680,
-      "salaryPeriod": "annual",
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-30T15:42:49.000Z",
-      "firstIndexedAt": "2026-12-01T02:33:43.620Z",
-      "url": "https://www.dreamworkhq.com/job/190a8efb-4cf8-4c10-adec-4805afb1d867?utm_source=github&utm_campaign=gh-tech-internships"
-    },
-    {
-      "id": "2a0b569a-d5bf-4ce5-8fd7-65b8abd90451",
-      "title": "Strategy and Analytics Intern",
-      "company": "Live Nation Entertainment",
-      "companyDomain": "livenationentertainment.com",
-      "location": "Beverly Hills, CA, USA",
-      "remoteType": "onsite",
-      "salaryMin": 35152,
-      "salaryMax": 41600,
-      "salaryPeriod": "annual",
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-30T11:49:31.000Z",
-      "firstIndexedAt": "2026-12-01T02:32:28.502Z",
-      "url": "https://www.dreamworkhq.com/job/2a0b569a-d5bf-4ce5-8fd7-65b8abd90451?utm_source=github&utm_campaign=gh-tech-internships"
-    },
-    {
       "id": "36a028e6-386e-4005-957e-388c45af4b85",
       "title": "Hardware Applications Engineering Intern, Physical AI – Summer 2027",
       "company": "Nvidia",
@@ -9226,7 +9721,7 @@
       "salaryMax": 178880,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-30T20:33:26.725Z",
+      "postedAt": "2026-11-30T22:46:13.112Z",
       "firstIndexedAt": "2026-12-01T01:22:51.339Z",
       "url": "https://www.dreamworkhq.com/job/36a028e6-386e-4005-957e-388c45af4b85?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -9241,7 +9736,7 @@
       "salaryMax": 101920,
       "salaryPeriod": "annual",
       "aiRoleKind": "ai_explicit",
-      "postedAt": "2026-11-30T23:32:29.123Z",
+      "postedAt": "2026-12-01T01:24:19.542Z",
       "firstIndexedAt": "2026-12-01T00:42:43.155Z",
       "url": "https://www.dreamworkhq.com/job/2423cb98-334b-468e-9017-ada6d2cf4324?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -9261,21 +9756,6 @@
       "url": "https://www.dreamworkhq.com/job/d9ae1772-8b08-454e-8dfc-3d745d5a5756?utm_source=github&utm_campaign=gh-tech-internships"
     },
     {
-      "id": "e3802bca-c88e-4b96-922f-472d07ff526b",
-      "title": "Summer 2027 Intern - Product Solutions & Strategy: Financial Services",
-      "company": "Salesforce",
-      "companyDomain": "salesforce.com",
-      "location": "California - San Francisco",
-      "remoteType": null,
-      "salaryMin": 112320,
-      "salaryMax": 118560,
-      "salaryPeriod": "annual",
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-30T14:47:49.337Z",
-      "firstIndexedAt": "2026-11-30T23:33:46.429Z",
-      "url": "https://www.dreamworkhq.com/job/e3802bca-c88e-4b96-922f-472d07ff526b?utm_source=github&utm_campaign=gh-tech-internships"
-    },
-    {
       "id": "714191d3-f431-4c8e-bf4d-2091b18b3940",
       "title": "Intern - Technical Application Analyst (Financials Software, SQL)",
       "company": "Nisc",
@@ -9291,6 +9771,21 @@
       "url": "https://www.dreamworkhq.com/job/714191d3-f431-4c8e-bf4d-2091b18b3940?utm_source=github&utm_campaign=gh-tech-internships"
     },
     {
+      "id": "cd2f0654-c99b-44ff-a310-38881b5bc9a9",
+      "title": "Strategy and Analytics Intern",
+      "company": "Live Nation Entertainment",
+      "companyDomain": "livenationentertainment.com",
+      "location": "Beverly Hills, CA, USA",
+      "remoteType": "onsite",
+      "salaryMin": 35152,
+      "salaryMax": 41600,
+      "salaryPeriod": "annual",
+      "aiRoleKind": "non_ai",
+      "postedAt": "2026-12-01T04:20:57.523Z",
+      "firstIndexedAt": "2026-11-30T11:01:26.656Z",
+      "url": "https://www.dreamworkhq.com/job/cd2f0654-c99b-44ff-a310-38881b5bc9a9?utm_source=github&utm_campaign=gh-tech-internships"
+    },
+    {
       "id": "06292b18-df40-4cf9-a44c-93f99190f123",
       "title": "Summer Internship - IT Technician",
       "company": "Seaworldentertainment",
@@ -9301,7 +9796,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-01T02:40:33.842Z",
+      "postedAt": "2026-11-30T17:59:27.359Z",
       "firstIndexedAt": "2026-11-30T09:16:34.077Z",
       "url": "https://www.dreamworkhq.com/job/06292b18-df40-4cf9-a44c-93f99190f123?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -9376,7 +9871,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "ai_explicit",
-      "postedAt": "2026-12-09T00:59:28.974Z",
+      "postedAt": "2026-12-08T18:15:36.342Z",
       "firstIndexedAt": "2026-11-27T03:34:11.596Z",
       "url": "https://www.dreamworkhq.com/job/23313e54-03fb-4fe2-938c-47c86b2c1bf9?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -9814,21 +10309,6 @@
       "postedAt": "2026-10-12T14:44:28.868Z",
       "firstIndexedAt": "2026-11-26T07:16:18.525Z",
       "url": "https://www.dreamworkhq.com/job/b155f27f-169b-44b4-9242-2f272cba6ae2?utm_source=github&utm_campaign=gh-tech-internships"
-    },
-    {
-      "id": "f0d5b596-6833-4c0e-bba7-b66b0e7f8a04",
-      "title": "Paid Internship -- Software Development -- React",
-      "company": "Interco",
-      "companyDomain": "interco.com",
-      "location": "St. Louis, MO, United States",
-      "remoteType": "hybrid",
-      "salaryMin": 31200,
-      "salaryMax": 31200,
-      "salaryPeriod": "annual",
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-10-29T17:51:35.285Z",
-      "firstIndexedAt": "2026-11-26T06:48:00.795Z",
-      "url": "https://www.dreamworkhq.com/job/f0d5b596-6833-4c0e-bba7-b66b0e7f8a04?utm_source=github&utm_campaign=gh-tech-internships"
     },
     {
       "id": "1a4025b1-1901-4627-98d0-b86abbb1c6e0",
@@ -10501,7 +10981,7 @@
       "salaryMax": 65000,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-26T00:13:43.955Z",
+      "postedAt": "2026-11-25T22:09:02.740Z",
       "firstIndexedAt": "2026-11-25T20:18:38.076Z",
       "url": "https://www.dreamworkhq.com/job/5c26cd5a-67cf-4d5e-813f-ed6e92adfded?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -10546,7 +11026,7 @@
       "salaryMax": 93600,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-04T14:24:30.233Z",
+      "postedAt": "2026-12-04T19:12:11.338Z",
       "firstIndexedAt": "2026-11-25T16:54:46.756Z",
       "url": "https://www.dreamworkhq.com/job/83a25bc0-c7e0-4038-9c31-2fe958ca0ef8?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -10576,24 +11056,9 @@
       "salaryMax": 85280,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-22T20:31:26.200Z",
+      "postedAt": "2026-11-22T22:26:03.416Z",
       "firstIndexedAt": "2026-11-25T06:49:53.483Z",
       "url": "https://www.dreamworkhq.com/job/80c845ea-59dd-4db9-823d-712278fcf181?utm_source=github&utm_campaign=gh-tech-internships"
-    },
-    {
-      "id": "161f8016-6dbf-42ac-9786-6346bd3da45c",
-      "title": "Cloud Security Engagement Intern",
-      "company": "HPE",
-      "companyDomain": "hpe.com",
-      "location": "Spring, Texas, United States of America",
-      "remoteType": "onsite",
-      "salaryMin": 72800,
-      "salaryMax": 85280,
-      "salaryPeriod": "annual",
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-03T14:40:50.792Z",
-      "firstIndexedAt": "2026-11-25T06:49:49.616Z",
-      "url": "https://www.dreamworkhq.com/job/161f8016-6dbf-42ac-9786-6346bd3da45c?utm_source=github&utm_campaign=gh-tech-internships"
     },
     {
       "id": "9b0b7c6d-8c8a-4853-a916-6f21c6b46acc",
@@ -10681,7 +11146,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-25T02:45:44.226Z",
+      "postedAt": "2026-11-24T20:29:17.768Z",
       "firstIndexedAt": "2026-11-24T22:35:38.240Z",
       "url": "https://www.dreamworkhq.com/job/86b1d708-c224-48de-bcd3-d30f3ba31532?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -10756,7 +11221,7 @@
       "salaryMax": 58906,
       "salaryPeriod": "annual",
       "aiRoleKind": "ai_explicit",
-      "postedAt": "2026-11-24T01:06:31.863Z",
+      "postedAt": "2026-11-24T00:50:14.985Z",
       "firstIndexedAt": "2026-11-24T21:17:08.379Z",
       "url": "https://www.dreamworkhq.com/job/1cdec2f3-c4e8-4594-be0e-854762b50ff7?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -11026,39 +11491,9 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-23T19:18:50.986Z",
+      "postedAt": "2026-11-24T02:02:29.727Z",
       "firstIndexedAt": "2026-11-24T04:03:15.057Z",
       "url": "https://www.dreamworkhq.com/job/0b47fd27-684a-4de0-a079-ca7c18c43bed?utm_source=github&utm_campaign=gh-tech-internships"
-    },
-    {
-      "id": "768ea952-bd18-4a93-a757-ca5bfbe59a5a",
-      "title": "Product Engineering Intern - Threat Detection",
-      "company": "CrowdStrike",
-      "companyDomain": "crowdstrike.com",
-      "location": "USA - Sunnyvale, CA",
-      "remoteType": "hybrid",
-      "salaryMin": 79040,
-      "salaryMax": 93600,
-      "salaryPeriod": "annual",
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-03T18:46:16.025Z",
-      "firstIndexedAt": "2026-11-24T02:17:24.515Z",
-      "url": "https://www.dreamworkhq.com/job/768ea952-bd18-4a93-a757-ca5bfbe59a5a?utm_source=github&utm_campaign=gh-tech-internships"
-    },
-    {
-      "id": "24ad3d16-8158-455c-8140-5c3c89a04aaa",
-      "title": "Software Development Engineer Intern - Artificial General Intelligence (Summer 2027)",
-      "company": "Amazon",
-      "companyDomain": "amazon.com",
-      "location": "US, CA, Sunnyvale",
-      "remoteType": "onsite",
-      "salaryMin": 109650,
-      "salaryMax": 126140,
-      "salaryPeriod": "annual",
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-17T00:00:00.000Z",
-      "firstIndexedAt": "2026-11-23T21:48:54.461Z",
-      "url": "https://www.dreamworkhq.com/job/24ad3d16-8158-455c-8140-5c3c89a04aaa?utm_source=github&utm_campaign=gh-tech-internships"
     },
     {
       "id": "51ec7aa6-735c-4f9d-8cf8-a0ccfdea70a5",
@@ -11071,7 +11506,7 @@
       "salaryMax": 66560,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-24T02:25:07.014Z",
+      "postedAt": "2026-11-24T04:28:17.955Z",
       "firstIndexedAt": "2026-11-23T18:01:51.975Z",
       "url": "https://www.dreamworkhq.com/job/51ec7aa6-735c-4f9d-8cf8-a0ccfdea70a5?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -11131,7 +11566,7 @@
       "salaryMax": 104400,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-20T20:45:28.310Z",
+      "postedAt": "2026-11-20T20:09:14.120Z",
       "firstIndexedAt": "2026-11-22T06:27:53.967Z",
       "url": "https://www.dreamworkhq.com/job/86d58f4c-3e1f-4b7a-ab68-c7183aa7d746?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -11161,7 +11596,7 @@
       "salaryMax": 56160,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-20T19:32:15.949Z",
+      "postedAt": "2026-11-20T20:39:52.249Z",
       "firstIndexedAt": "2026-11-22T00:06:12.025Z",
       "url": "https://www.dreamworkhq.com/job/a880c570-d56e-40a8-b7b1-7ee50abf027e?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -11206,7 +11641,7 @@
       "salaryMax": 49698,
       "salaryPeriod": "annual",
       "aiRoleKind": "ai_first",
-      "postedAt": "2026-11-21T02:04:03.550Z",
+      "postedAt": "2026-11-21T06:41:54.419Z",
       "firstIndexedAt": "2026-11-21T15:50:12.692Z",
       "url": "https://www.dreamworkhq.com/job/419d6ff9-7354-433a-82e0-b4aaa7638055?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -11251,7 +11686,7 @@
       "salaryMax": 106080,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-20T08:45:46.720Z",
+      "postedAt": "2026-11-20T12:03:15.991Z",
       "firstIndexedAt": "2026-11-21T03:30:09.626Z",
       "url": "https://www.dreamworkhq.com/job/94fa5203-4c73-4a8a-aee5-9fa88254dd3d?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -11296,7 +11731,7 @@
       "salaryMax": 79040,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-21T04:50:36.804Z",
+      "postedAt": "2026-11-20T19:44:50.158Z",
       "firstIndexedAt": "2026-11-20T23:08:41.754Z",
       "url": "https://www.dreamworkhq.com/job/2744d35d-c0f3-4514-83d5-7cf869344286?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -11386,7 +11821,7 @@
       "salaryMax": 85280,
       "salaryPeriod": "annual",
       "aiRoleKind": "ai_first",
-      "postedAt": "2026-11-19T20:31:26.200Z",
+      "postedAt": "2026-11-19T22:26:03.416Z",
       "firstIndexedAt": "2026-11-20T10:31:49.399Z",
       "url": "https://www.dreamworkhq.com/job/0114451a-983a-4015-b818-d62bec88baa6?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -11401,7 +11836,7 @@
       "salaryMax": 85280,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-19T20:31:26.200Z",
+      "postedAt": "2026-11-19T22:26:03.416Z",
       "firstIndexedAt": "2026-11-20T10:31:49.399Z",
       "url": "https://www.dreamworkhq.com/job/22aca47a-55b6-48c7-9335-29805859193a?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -11446,7 +11881,7 @@
       "salaryMax": 62400,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-19T20:32:43.859Z",
+      "postedAt": "2026-11-19T20:03:38.607Z",
       "firstIndexedAt": "2026-11-20T09:32:29.999Z",
       "url": "https://www.dreamworkhq.com/job/26934158-8230-4643-923d-feb3661ce1fb?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -11506,7 +11941,7 @@
       "salaryMax": 147680,
       "salaryPeriod": "annual",
       "aiRoleKind": "ai_explicit",
-      "postedAt": "2026-11-25T20:33:26.728Z",
+      "postedAt": "2026-11-25T22:46:13.113Z",
       "firstIndexedAt": "2026-11-20T05:50:24.149Z",
       "url": "https://www.dreamworkhq.com/job/12c70582-3ad8-423c-b47b-d845ac6c0822?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -11521,7 +11956,7 @@
       "salaryMax": 195520,
       "salaryPeriod": "annual",
       "aiRoleKind": "ai_first",
-      "postedAt": "2026-11-25T20:33:26.727Z",
+      "postedAt": "2026-11-25T22:46:13.113Z",
       "firstIndexedAt": "2026-11-20T05:50:24.149Z",
       "url": "https://www.dreamworkhq.com/job/cc7e4600-2dea-4ffd-9263-dcc76fb91b77?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -11656,7 +12091,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-20T02:24:19.574Z",
+      "postedAt": "2026-11-19T15:32:55.558Z",
       "firstIndexedAt": "2026-11-19T19:41:04.000Z",
       "url": "https://www.dreamworkhq.com/job/8a7cfcd8-8a9a-4d23-9860-3a6a818415e5?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -11686,7 +12121,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-17T22:57:13.707Z",
+      "postedAt": "2026-11-17T21:15:02.794Z",
       "firstIndexedAt": "2026-11-19T14:40:41.286Z",
       "url": "https://www.dreamworkhq.com/job/4c573bc0-da8a-41cc-b2ce-1aafbf56635f?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -11701,7 +12136,7 @@
       "salaryMax": 74880,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-20T04:04:33.986Z",
+      "postedAt": "2026-11-19T23:36:49.322Z",
       "firstIndexedAt": "2026-11-19T10:56:01.764Z",
       "url": "https://www.dreamworkhq.com/job/0d7f6da4-da10-46fb-b8e0-faeb97d62afe?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -11746,7 +12181,7 @@
       "salaryMax": 104000,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-18T18:26:39.165Z",
+      "postedAt": "2026-11-18T23:46:42.814Z",
       "firstIndexedAt": "2026-11-19T05:33:33.751Z",
       "url": "https://www.dreamworkhq.com/job/07455a4e-5a17-4b82-a856-4d5407b0004a?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -11791,7 +12226,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-18T15:32:08.586Z",
+      "postedAt": "2026-11-18T22:42:59.737Z",
       "firstIndexedAt": "2026-11-19T01:57:13.647Z",
       "url": "https://www.dreamworkhq.com/job/fdbd16b8-8492-469b-bff2-cd68154c1222?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -11806,7 +12241,7 @@
       "salaryMax": 77480,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-18T14:44:59.016Z",
+      "postedAt": "2026-11-19T07:19:37.520Z",
       "firstIndexedAt": "2026-11-18T22:27:09.171Z",
       "url": "https://www.dreamworkhq.com/job/87412f93-515a-4a30-89ac-306d3886cb8f?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -11821,7 +12256,7 @@
       "salaryMax": 93600,
       "salaryPeriod": "annual",
       "aiRoleKind": "ai_first",
-      "postedAt": "2026-12-11T11:40:09.600Z",
+      "postedAt": "2026-12-12T04:44:37.325Z",
       "firstIndexedAt": "2026-11-18T22:11:29.304Z",
       "url": "https://www.dreamworkhq.com/job/f6a2fcc8-c125-4f44-a8a2-6dbac4d5e88f?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -11851,7 +12286,7 @@
       "salaryMax": 54080,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-19T01:17:56.053Z",
+      "postedAt": "2026-11-19T01:44:28.018Z",
       "firstIndexedAt": "2026-11-18T21:33:42.743Z",
       "url": "https://www.dreamworkhq.com/job/0edc19e0-8aec-415b-b04f-4d72f3f75b00?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -11866,7 +12301,7 @@
       "salaryMax": 85280,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-19T01:04:30.297Z",
+      "postedAt": "2026-11-18T18:36:38.310Z",
       "firstIndexedAt": "2026-11-18T20:57:31.873Z",
       "url": "https://www.dreamworkhq.com/job/18685d67-b90b-48c9-8179-33afce908153?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -11881,24 +12316,9 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-18T23:09:56.904Z",
+      "postedAt": "2026-11-19T00:02:07.451Z",
       "firstIndexedAt": "2026-11-18T20:35:21.916Z",
       "url": "https://www.dreamworkhq.com/job/999ea291-f535-484e-a04b-75d574d89f6c?utm_source=github&utm_campaign=gh-tech-internships"
-    },
-    {
-      "id": "637b7f57-5b23-49a5-be4d-5c01904be9e8",
-      "title": "Product Engineering Intern - Falcon Guardian",
-      "company": "CrowdStrike",
-      "companyDomain": "crowdstrike.com",
-      "location": "USA - Sunnyvale, CA",
-      "remoteType": "hybrid",
-      "salaryMin": 79040,
-      "salaryMax": 93600,
-      "salaryPeriod": "annual",
-      "aiRoleKind": "ai_explicit",
-      "postedAt": "2026-12-03T18:46:15.866Z",
-      "firstIndexedAt": "2026-11-18T20:20:33.788Z",
-      "url": "https://www.dreamworkhq.com/job/637b7f57-5b23-49a5-be4d-5c01904be9e8?utm_source=github&utm_campaign=gh-tech-internships"
     },
     {
       "id": "74f86cc3-67f8-40f1-921c-8f76237ee5d3",
@@ -11911,7 +12331,7 @@
       "salaryMax": 72800,
       "salaryPeriod": "annual",
       "aiRoleKind": "ai_enabled",
-      "postedAt": "2026-11-19T02:30:36.560Z",
+      "postedAt": "2026-11-18T17:33:26.814Z",
       "firstIndexedAt": "2026-11-18T20:04:49.547Z",
       "url": "https://www.dreamworkhq.com/job/74f86cc3-67f8-40f1-921c-8f76237ee5d3?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -11926,7 +12346,7 @@
       "salaryMax": 82597,
       "salaryPeriod": "annual",
       "aiRoleKind": "ai_explicit",
-      "postedAt": "2026-11-18T23:31:07.229Z",
+      "postedAt": "2026-11-18T22:42:30.839Z",
       "firstIndexedAt": "2026-11-18T19:45:26.745Z",
       "url": "https://www.dreamworkhq.com/job/802da923-ddfd-42d5-8201-9f92b2a9c93d?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -11941,7 +12361,7 @@
       "salaryMax": 75088,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-18T23:31:07.229Z",
+      "postedAt": "2026-11-18T22:42:30.839Z",
       "firstIndexedAt": "2026-11-18T19:45:26.745Z",
       "url": "https://www.dreamworkhq.com/job/5a61f906-0da6-4ae5-bf0b-750643fe52d0?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -11986,7 +12406,7 @@
       "salaryMax": 53040,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-19T05:02:50.710Z",
+      "postedAt": "2026-11-18T19:53:04.443Z",
       "firstIndexedAt": "2026-11-18T18:52:30.846Z",
       "url": "https://www.dreamworkhq.com/job/fe267a58-10c8-41df-bd07-119bc2bdf04c?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -12016,7 +12436,7 @@
       "salaryMax": 85280,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-19T01:04:30.297Z",
+      "postedAt": "2026-11-18T18:36:38.310Z",
       "firstIndexedAt": "2026-11-18T17:56:39.666Z",
       "url": "https://www.dreamworkhq.com/job/0ee5d6d3-b8d2-4458-af43-d8246a4221de?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -12031,7 +12451,7 @@
       "salaryMax": 85280,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-19T01:04:30.297Z",
+      "postedAt": "2026-11-18T18:36:38.310Z",
       "firstIndexedAt": "2026-11-18T17:56:39.666Z",
       "url": "https://www.dreamworkhq.com/job/e14ba5a5-d43a-4c48-9134-987a7f2bb585?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -12066,21 +12486,6 @@
       "url": "https://www.dreamworkhq.com/job/d1d21f06-110f-46a8-8a4a-cca521590584?utm_source=github&utm_campaign=gh-tech-internships"
     },
     {
-      "id": "64dfe57a-4f14-4c98-b8a5-aa83fa941330",
-      "title": "Product & Test Engineering, Intern Summer 2027",
-      "company": "Lightmatter",
-      "companyDomain": "lightmatter.co",
-      "location": "Boston, MA",
-      "remoteType": "hybrid",
-      "salaryMin": 89440,
-      "salaryMax": 97760,
-      "salaryPeriod": "annual",
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-17T17:01:37.000Z",
-      "firstIndexedAt": "2026-11-18T13:15:52.433Z",
-      "url": "https://www.dreamworkhq.com/job/64dfe57a-4f14-4c98-b8a5-aa83fa941330?utm_source=github&utm_campaign=gh-tech-internships"
-    },
-    {
       "id": "a02e6664-165b-4c3b-9923-addd507e84c1",
       "title": "Data & AI Platform, Intern - Summer 2027",
       "company": "Lightmatter",
@@ -12106,7 +12511,7 @@
       "salaryMax": 58240,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-17T22:23:49.176Z",
+      "postedAt": "2026-11-17T21:51:03.702Z",
       "firstIndexedAt": "2026-11-18T13:02:33.694Z",
       "url": "https://www.dreamworkhq.com/job/28a3e400-f53a-4ddb-8de1-0ebcd6335ee0?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -12121,7 +12526,7 @@
       "salaryMax": 112944,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-17T01:26:39.798Z",
+      "postedAt": "2026-11-16T18:46:10.294Z",
       "firstIndexedAt": "2026-11-18T12:27:46.239Z",
       "url": "https://www.dreamworkhq.com/job/86c9a7ae-8d53-46a4-92e2-9166b51af101?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -12171,21 +12576,6 @@
       "url": "https://www.dreamworkhq.com/job/0192d1ef-70a9-4019-b6d6-86d2059d2e02?utm_source=github&utm_campaign=gh-tech-internships"
     },
     {
-      "id": "52654801-d1c2-4ada-9824-7a501a30a075",
-      "title": "Intern - IT Software Engineer (Summer 2027)",
-      "company": "Nelnet",
-      "companyDomain": "nelnet.com",
-      "location": "Lincoln, NE",
-      "remoteType": null,
-      "salaryMin": 43680,
-      "salaryMax": 52000,
-      "salaryPeriod": "annual",
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-17T19:55:38.700Z",
-      "firstIndexedAt": "2026-11-17T22:08:13.211Z",
-      "url": "https://www.dreamworkhq.com/job/52654801-d1c2-4ada-9824-7a501a30a075?utm_source=github&utm_campaign=gh-tech-internships"
-    },
-    {
       "id": "8097494d-cb3e-4021-b2c9-9303b5bec3dd",
       "title": "UX Designer Intern [Summer 2027]",
       "company": "Zoox",
@@ -12226,7 +12616,7 @@
       "salaryMax": 65000,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-08T00:13:43.954Z",
+      "postedAt": "2026-12-07T22:09:02.740Z",
       "firstIndexedAt": "2026-11-17T20:25:32.090Z",
       "url": "https://www.dreamworkhq.com/job/2a7a1418-8155-4ab1-8743-ce5841820d06?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -12241,7 +12631,7 @@
       "salaryMax": 83200,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-01T02:25:05.742Z",
+      "postedAt": "2026-12-01T04:28:17.955Z",
       "firstIndexedAt": "2026-11-17T19:53:45.897Z",
       "url": "https://www.dreamworkhq.com/job/75c7c935-c77a-49b1-9aa2-b94bdb14df62?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -12256,7 +12646,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-17T23:10:50.368Z",
+      "postedAt": "2026-11-17T17:07:19.864Z",
       "firstIndexedAt": "2026-11-17T19:00:19.924Z",
       "url": "https://www.dreamworkhq.com/job/a4ed677c-10c3-43ab-88b8-cf7b06a571b5?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -12271,7 +12661,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-17T20:54:59.927Z",
+      "postedAt": "2026-11-17T23:05:54.932Z",
       "firstIndexedAt": "2026-11-17T18:17:10.028Z",
       "url": "https://www.dreamworkhq.com/job/a4a995a5-f58e-4356-98bd-3a03b1547337?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -12286,7 +12676,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-17T01:25:32.050Z",
+      "postedAt": "2026-11-16T23:26:48.049Z",
       "firstIndexedAt": "2026-11-17T16:12:19.394Z",
       "url": "https://www.dreamworkhq.com/job/6408e208-fe47-4829-9301-5668538b68b0?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -12331,7 +12721,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-23T23:09:56.604Z",
+      "postedAt": "2026-11-24T00:02:07.150Z",
       "firstIndexedAt": "2026-11-17T08:53:15.440Z",
       "url": "https://www.dreamworkhq.com/job/4d8c6c13-c122-4fcd-98d1-3620eca819cc?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -12496,7 +12886,7 @@
       "salaryMax": 83824,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-16T11:24:35.895Z",
+      "postedAt": "2026-11-17T04:38:20.358Z",
       "firstIndexedAt": "2026-11-16T22:30:40.367Z",
       "url": "https://www.dreamworkhq.com/job/8358d466-5e31-4fdb-910f-edd8e93b8bc5?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -12526,7 +12916,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-17T02:24:20.244Z",
+      "postedAt": "2026-11-16T15:32:55.558Z",
       "firstIndexedAt": "2026-11-16T19:58:56.110Z",
       "url": "https://www.dreamworkhq.com/job/1a48f2dc-62ed-443c-958d-7cf8c7b30f07?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -12541,7 +12931,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "ai_first",
-      "postedAt": "2026-12-10T22:02:19.995Z",
+      "postedAt": "2026-12-10T23:50:01.583Z",
       "firstIndexedAt": "2026-11-16T18:22:49.152Z",
       "url": "https://www.dreamworkhq.com/job/fbb91d6e-5d67-47b5-9743-358987ca038c?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -12571,7 +12961,7 @@
       "salaryMax": 72800,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-15T23:50:04.515Z",
+      "postedAt": "2026-11-16T04:53:09.397Z",
       "firstIndexedAt": "2026-11-16T04:34:38.975Z",
       "url": "https://www.dreamworkhq.com/job/1fa6a525-1be1-44b5-948a-5cf725205c7a?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -12721,7 +13111,7 @@
       "salaryMax": 41600,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-13T22:21:42.915Z",
+      "postedAt": "2026-11-14T04:14:11.970Z",
       "firstIndexedAt": "2026-11-15T11:20:50.499Z",
       "url": "https://www.dreamworkhq.com/job/934881ae-0ae0-4333-8458-75d9461997d4?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -12826,7 +13216,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2024-12-12T23:45:46.826Z",
+      "postedAt": "2024-12-14T00:00:46.729Z",
       "firstIndexedAt": "2026-11-15T07:46:44.754Z",
       "url": "https://www.dreamworkhq.com/job/5ccf71c5-31cd-4cfe-bc39-607ae305a5f3?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -12901,7 +13291,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-13T23:43:52.606Z",
+      "postedAt": "2026-11-14T04:50:29.815Z",
       "firstIndexedAt": "2026-11-15T03:45:31.845Z",
       "url": "https://www.dreamworkhq.com/job/c351aa3d-18cf-4670-b72d-a0939fbe1253?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -12966,36 +13356,6 @@
       "url": "https://www.dreamworkhq.com/job/ee2c76eb-77dd-48fb-811a-efb262daf283?utm_source=github&utm_campaign=gh-tech-internships"
     },
     {
-      "id": "36330ad7-b715-41da-a446-2706cebd0a4d",
-      "title": "Data Science Intern",
-      "company": "Bloomenergy",
-      "companyDomain": "bloomenergy.com",
-      "location": "San Jose, California",
-      "remoteType": "onsite",
-      "salaryMin": 74880,
-      "salaryMax": 104000,
-      "salaryPeriod": "annual",
-      "aiRoleKind": "ai_first",
-      "postedAt": "2026-11-11T20:44:23.801Z",
-      "firstIndexedAt": "2026-11-14T21:00:54.862Z",
-      "url": "https://www.dreamworkhq.com/job/36330ad7-b715-41da-a446-2706cebd0a4d?utm_source=github&utm_campaign=gh-tech-internships"
-    },
-    {
-      "id": "a03324ad-4ec9-4a5b-8cfb-eaf44498e136",
-      "title": "RMCC Data Science Intern",
-      "company": "Bloomenergy",
-      "companyDomain": "bloomenergy.com",
-      "location": "San Jose, California",
-      "remoteType": "onsite",
-      "salaryMin": 74880,
-      "salaryMax": 104000,
-      "salaryPeriod": "annual",
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-11T20:44:23.801Z",
-      "firstIndexedAt": "2026-11-14T21:00:54.862Z",
-      "url": "https://www.dreamworkhq.com/job/a03324ad-4ec9-4a5b-8cfb-eaf44498e136?utm_source=github&utm_campaign=gh-tech-internships"
-    },
-    {
       "id": "20190557-c390-4bc0-90dc-73a7b5222727",
       "title": "Security Intern",
       "company": "Trace3",
@@ -13039,21 +13399,6 @@
       "postedAt": "2026-11-11T04:14:19.000Z",
       "firstIndexedAt": "2026-11-14T18:00:38.344Z",
       "url": "https://www.dreamworkhq.com/job/1e0d9586-b9f6-40b4-b0e4-56bfb21a5629?utm_source=github&utm_campaign=gh-tech-internships"
-    },
-    {
-      "id": "8f63afde-3db2-4c62-b765-8690674c61fc",
-      "title": "Business Intelligence & Systems Analyst Intern 2027",
-      "company": "Stratolaunch",
-      "companyDomain": "stratolaunch.com",
-      "location": "Mojave, California, United States",
-      "remoteType": "onsite",
-      "salaryMin": 52000,
-      "salaryMax": 58240,
-      "salaryPeriod": "annual",
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-12T19:18:36.000Z",
-      "firstIndexedAt": "2026-11-14T17:45:37.633Z",
-      "url": "https://www.dreamworkhq.com/job/8f63afde-3db2-4c62-b765-8690674c61fc?utm_source=github&utm_campaign=gh-tech-internships"
     },
     {
       "id": "2aa82b73-0754-477f-bd55-bfde34cf8d33",
@@ -13146,21 +13491,6 @@
       "url": "https://www.dreamworkhq.com/job/09cf6b01-ea76-4076-8765-e2da000c3bf2?utm_source=github&utm_campaign=gh-tech-internships"
     },
     {
-      "id": "32ac4f9c-93ae-4a58-91c4-7fe636842b22",
-      "title": "Product Designer, Thrive Intern",
-      "company": "Duolingo",
-      "companyDomain": "duolingo.com",
-      "location": "Pittsburgh, PA",
-      "remoteType": "onsite",
-      "salaryMin": 89440,
-      "salaryMax": 93600,
-      "salaryPeriod": "annual",
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-09T20:00:05.000Z",
-      "firstIndexedAt": "2026-11-14T01:45:13.914Z",
-      "url": "https://www.dreamworkhq.com/job/32ac4f9c-93ae-4a58-91c4-7fe636842b22?utm_source=github&utm_campaign=gh-tech-internships"
-    },
-    {
       "id": "10393e6e-9a09-49bd-9768-f8b347be045a",
       "title": "Software Engineer Intern (Year-Round)",
       "company": "Valeo",
@@ -13171,7 +13501,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-14T02:00:07.531Z",
+      "postedAt": "2026-11-13T23:44:51.742Z",
       "firstIndexedAt": "2026-11-14T00:31:12.288Z",
       "url": "https://www.dreamworkhq.com/job/10393e6e-9a09-49bd-9768-f8b347be045a?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -13471,7 +13801,7 @@
       "salaryMax": 82000,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-09T01:27:00.468Z",
+      "postedAt": "2026-12-09T01:50:28.151Z",
       "firstIndexedAt": "2026-11-12T02:35:34.758Z",
       "url": "https://www.dreamworkhq.com/job/66b39170-bebb-4d23-9a46-89bed019b7cf?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -13666,7 +13996,7 @@
       "salaryMax": 83200,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-04T04:49:38.889Z",
+      "postedAt": "2026-12-03T21:44:50.873Z",
       "firstIndexedAt": "2026-11-11T01:49:16.149Z",
       "url": "https://www.dreamworkhq.com/job/3ba40d58-b0e6-4e17-9feb-c0f616d0e625?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -13741,7 +14071,7 @@
       "salaryMax": 83824,
       "salaryPeriod": "annual",
       "aiRoleKind": "ai_first",
-      "postedAt": "2026-12-03T01:03:05.702Z",
+      "postedAt": "2026-12-03T00:31:08.632Z",
       "firstIndexedAt": "2026-11-10T19:33:28.224Z",
       "url": "https://www.dreamworkhq.com/job/3ad7ba1e-f271-446c-9353-dda76d32d0f0?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -13756,7 +14086,7 @@
       "salaryMax": 83824,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-03T01:03:05.702Z",
+      "postedAt": "2026-12-03T00:31:08.890Z",
       "firstIndexedAt": "2026-11-10T19:33:28.224Z",
       "url": "https://www.dreamworkhq.com/job/622870f4-7080-4c47-be41-5ebad24db37d?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -13771,7 +14101,7 @@
       "salaryMax": 72800,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-18T04:50:36.804Z",
+      "postedAt": "2026-11-17T19:44:50.158Z",
       "firstIndexedAt": "2026-11-10T18:51:45.515Z",
       "url": "https://www.dreamworkhq.com/job/00bb8e26-c4a4-4836-96b6-9311185185a8?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -13966,7 +14296,7 @@
       "salaryMax": 195520,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-25T20:33:26.728Z",
+      "postedAt": "2026-11-25T22:46:13.113Z",
       "firstIndexedAt": "2026-11-09T16:48:48.856Z",
       "url": "https://www.dreamworkhq.com/job/df3f6374-bfcf-4f19-a941-7381f5d7af7a?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -14071,24 +14401,9 @@
       "salaryMax": 58240,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-09T02:58:57.075Z",
+      "postedAt": "2026-12-08T19:53:58.773Z",
       "firstIndexedAt": "2026-11-07T02:08:29.191Z",
       "url": "https://www.dreamworkhq.com/job/20cc1c68-4dac-448f-9cea-53b5ddd1f7d9?utm_source=github&utm_campaign=gh-tech-internships"
-    },
-    {
-      "id": "b3b46bfe-ec1a-4855-85a4-954fd0738622",
-      "title": "Data Analyst Spring Internship",
-      "company": "Uhaul",
-      "companyDomain": "uhaul.com",
-      "location": "Phoenix, Arizona",
-      "remoteType": "onsite",
-      "salaryMin": 35360,
-      "salaryMax": 35360,
-      "salaryPeriod": "annual",
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-18T17:07:58.613Z",
-      "firstIndexedAt": "2026-11-06T23:16:10.924Z",
-      "url": "https://www.dreamworkhq.com/job/b3b46bfe-ec1a-4855-85a4-954fd0738622?utm_source=github&utm_campaign=gh-tech-internships"
     },
     {
       "id": "1d9411af-ecef-410d-8483-d749162b8a13",
@@ -14511,21 +14826,6 @@
       "url": "https://www.dreamworkhq.com/job/aac088c8-c6a9-46ca-b4f8-929a647b003f?utm_source=github&utm_campaign=gh-tech-internships"
     },
     {
-      "id": "bc9f2a08-7d66-404e-accd-e43f3929aefc",
-      "title": "Sales Data Analytics Explorer Intern",
-      "company": "CrowdStrike",
-      "companyDomain": "crowdstrike.com",
-      "location": "USA - Sunnyvale, CA; USA - Arlington, VA",
-      "remoteType": "onsite",
-      "salaryMin": 41600,
-      "salaryMax": 52000,
-      "salaryPeriod": "annual",
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-04T01:47:22.454Z",
-      "firstIndexedAt": "2026-11-05T20:00:10.308Z",
-      "url": "https://www.dreamworkhq.com/job/bc9f2a08-7d66-404e-accd-e43f3929aefc?utm_source=github&utm_campaign=gh-tech-internships"
-    },
-    {
       "id": "a6162604-2856-4d8f-b2c9-b989747d4214",
       "title": "Spring 2027: Design & Engineering Co-op (January through June)",
       "company": "Sharkninjaoperatingllc",
@@ -14686,7 +14986,7 @@
       "salaryMax": 114400,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-11T18:13:24.543Z",
+      "postedAt": "2026-12-11T21:35:51.281Z",
       "firstIndexedAt": "2026-11-04T16:42:33.796Z",
       "url": "https://www.dreamworkhq.com/job/2d9b6935-78d1-4b51-9df6-768f457e1e09?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -14764,21 +15064,6 @@
       "postedAt": "2026-11-04T03:12:39.810Z",
       "firstIndexedAt": "2026-11-04T06:30:58.419Z",
       "url": "https://www.dreamworkhq.com/job/eccc3b30-8722-4d03-9bcb-acb5efd7aaa8?utm_source=github&utm_campaign=gh-tech-internships"
-    },
-    {
-      "id": "f2f31b80-f5b9-45c7-9747-d501ca36b3f6",
-      "title": "Business Operations Software Engineer 2027 Co-op",
-      "company": "Sunlife",
-      "companyDomain": "sunlife.com",
-      "location": "Sun Life Wellesley",
-      "remoteType": "hybrid",
-      "salaryMin": 45760,
-      "salaryMax": 45760,
-      "salaryPeriod": "annual",
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-03T20:12:56.806Z",
-      "firstIndexedAt": "2026-11-04T06:11:26.834Z",
-      "url": "https://www.dreamworkhq.com/job/f2f31b80-f5b9-45c7-9747-d501ca36b3f6?utm_source=github&utm_campaign=gh-tech-internships"
     },
     {
       "id": "ec280601-0350-44c1-bd0a-3aec50ec672f",
@@ -14926,7 +15211,7 @@
       "salaryMax": 66810,
       "salaryPeriod": "annual",
       "aiRoleKind": "ai_first",
-      "postedAt": "2026-12-09T01:06:31.862Z",
+      "postedAt": "2026-12-09T00:50:14.985Z",
       "firstIndexedAt": "2026-11-03T20:42:00.553Z",
       "url": "https://www.dreamworkhq.com/job/edd1b0b2-cce5-46a7-8570-c8a00a5c05f3?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -14991,21 +15276,6 @@
       "url": "https://www.dreamworkhq.com/job/34a0ff5d-9f54-4af1-88c0-4974a751f1c7?utm_source=github&utm_campaign=gh-tech-internships"
     },
     {
-      "id": "39dbe21a-370e-4223-984e-9a8e67686305",
-      "title": "Global Education Intern (Summer 2027 Internship)",
-      "company": "Motorola Solutions",
-      "companyDomain": "motorolasolutions.com",
-      "location": "Chicago, IL; Indiana Remote Work; Schaumburg, IL",
-      "remoteType": "onsite",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryPeriod": null,
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-26T02:38:50.196Z",
-      "firstIndexedAt": "2026-11-03T18:19:27.963Z",
-      "url": "https://www.dreamworkhq.com/job/39dbe21a-370e-4223-984e-9a8e67686305?utm_source=github&utm_campaign=gh-tech-internships"
-    },
-    {
       "id": "f029e3cb-d324-407a-917c-5cfa87c4b8fc",
       "title": "Security Operations Intern",
       "company": "Two Six Technologies",
@@ -15034,21 +15304,6 @@
       "postedAt": "2026-11-02T20:54:23.000Z",
       "firstIndexedAt": "2026-11-03T16:45:28.524Z",
       "url": "https://www.dreamworkhq.com/job/b67997f2-83b2-42a3-b8f6-ebaf0818e4b0?utm_source=github&utm_campaign=gh-tech-internships"
-    },
-    {
-      "id": "8de331b7-4d68-44d3-af70-9f802240b97e",
-      "title": "DevOps Engineer Intern (Summer 2027)",
-      "company": "Snc",
-      "companyDomain": "sncorp.com",
-      "location": "Southern Pines, NC",
-      "remoteType": "hybrid",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryPeriod": null,
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-03T03:50:13.041Z",
-      "firstIndexedAt": "2026-11-03T13:18:34.970Z",
-      "url": "https://www.dreamworkhq.com/job/8de331b7-4d68-44d3-af70-9f802240b97e?utm_source=github&utm_campaign=gh-tech-internships"
     },
     {
       "id": "77e7e080-7d59-4496-b19e-7476f07ba85d",
@@ -15321,21 +15576,6 @@
       "url": "https://www.dreamworkhq.com/job/3d4537df-e1a4-4b1d-b44e-0b257351e4db?utm_source=github&utm_campaign=gh-tech-internships"
     },
     {
-      "id": "d207aa27-315c-44c2-a2ba-adbebdc720f8",
-      "title": "Information Security Intern",
-      "company": "Ensco",
-      "companyDomain": "ensco.com",
-      "location": "Melbourne, Florida, United States",
-      "remoteType": "onsite",
-      "salaryMin": 41600,
-      "salaryMax": 56160,
-      "salaryPeriod": "annual",
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-10-30T13:23:26.000Z",
-      "firstIndexedAt": "2026-10-30T16:15:26.288Z",
-      "url": "https://www.dreamworkhq.com/job/d207aa27-315c-44c2-a2ba-adbebdc720f8?utm_source=github&utm_campaign=gh-tech-internships"
-    },
-    {
       "id": "00086059-e208-4031-b8bb-3a71aa79beca",
       "title": "Intern - Software Engineer, CPU Debugger (NTD)",
       "company": "Nintendo",
@@ -15496,7 +15736,7 @@
       "salaryMax": 147680,
       "salaryPeriod": "annual",
       "aiRoleKind": "ai_explicit",
-      "postedAt": "2026-11-25T20:33:26.727Z",
+      "postedAt": "2026-11-25T22:46:13.113Z",
       "firstIndexedAt": "2026-10-29T22:45:54.911Z",
       "url": "https://www.dreamworkhq.com/job/252eb074-a031-4aee-b97d-b70b92243c17?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -15736,7 +15976,7 @@
       "salaryMax": 57803,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-03T01:06:31.862Z",
+      "postedAt": "2026-12-03T00:50:14.985Z",
       "firstIndexedAt": "2026-10-29T02:50:14.966Z",
       "url": "https://www.dreamworkhq.com/job/577199a4-f04a-4972-b157-fd62536aa344?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -15829,21 +16069,6 @@
       "postedAt": "2026-11-05T15:08:32.333Z",
       "firstIndexedAt": "2026-10-28T21:49:09.004Z",
       "url": "https://www.dreamworkhq.com/job/949b538c-ddf3-417a-ab46-286d73eb94b3?utm_source=github&utm_campaign=gh-tech-internships"
-    },
-    {
-      "id": "1b4f5118-bc4d-4a9a-a7bb-58dd2263df97",
-      "title": "Data ITSM Analyst Intern - Summer 2027",
-      "company": "Gaig",
-      "companyDomain": "gaig.com",
-      "location": "Cincinnati, OH (USA)",
-      "remoteType": "hybrid",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryPeriod": null,
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-10-29T03:47:30.358Z",
-      "firstIndexedAt": "2026-10-28T20:27:21.266Z",
-      "url": "https://www.dreamworkhq.com/job/1b4f5118-bc4d-4a9a-a7bb-58dd2263df97?utm_source=github&utm_campaign=gh-tech-internships"
     },
     {
       "id": "1c1f5c51-3732-4767-967f-72ce68947886",
@@ -15966,21 +16191,6 @@
       "url": "https://www.dreamworkhq.com/job/950cb78d-dafa-4c23-8ed3-db5a898736dd?utm_source=github&utm_campaign=gh-tech-internships"
     },
     {
-      "id": "97855e56-009a-4a58-8de1-71f03ea6071b",
-      "title": "Summer 2027 Enterprise Architecture Software Engineer & Architect enGen Undergradute Intern",
-      "company": "Highmark Health",
-      "companyDomain": "highmark.com",
-      "location": "Pittsburgh PA, 15222, PAP, Penn Avenue Place",
-      "remoteType": "hybrid",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryPeriod": null,
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-10-26T20:09:57.629Z",
-      "firstIndexedAt": "2026-10-28T04:32:37.498Z",
-      "url": "https://www.dreamworkhq.com/job/97855e56-009a-4a58-8de1-71f03ea6071b?utm_source=github&utm_campaign=gh-tech-internships"
-    },
-    {
       "id": "3d59495a-3927-431f-8054-677f65adbeff",
       "title": "Summer 2027 Software Engineer enGen Graduate Intern",
       "company": "Highmark Health",
@@ -16036,7 +16246,7 @@
       "salaryMax": 116106,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-07T22:02:19.996Z",
+      "postedAt": "2026-12-07T23:50:01.584Z",
       "firstIndexedAt": "2026-10-28T04:17:38.777Z",
       "url": "https://www.dreamworkhq.com/job/2f1c876b-0aed-4d22-9c23-d5b07da6c0b8?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -16159,21 +16369,6 @@
       "postedAt": "2026-10-27T04:00:00.000Z",
       "firstIndexedAt": "2026-10-27T17:31:47.522Z",
       "url": "https://www.dreamworkhq.com/job/7e5cf344-d919-4aa3-953b-d552a63866ae?utm_source=github&utm_campaign=gh-tech-internships"
-    },
-    {
-      "id": "0430035f-b2aa-4432-9cd5-96cc2e06da57",
-      "title": "University - 2027 Summer Games Software Developer Intern - Albuquerque, NM",
-      "company": "Booz Allen Hamilton",
-      "companyDomain": "boozallen.com",
-      "location": "Albuquerque, NM",
-      "remoteType": "hybrid",
-      "salaryMin": 52900,
-      "salaryMax": 108000,
-      "salaryPeriod": "annual",
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-08T02:35:04.762Z",
-      "firstIndexedAt": "2026-10-27T11:39:32.769Z",
-      "url": "https://www.dreamworkhq.com/job/0430035f-b2aa-4432-9cd5-96cc2e06da57?utm_source=github&utm_campaign=gh-tech-internships"
     },
     {
       "id": "b02eb0bf-1f25-4289-b228-37bbb20def25",
@@ -16366,7 +16561,7 @@
       "salaryMax": 62400,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-03T04:50:36.804Z",
+      "postedAt": "2026-12-02T19:44:50.157Z",
       "firstIndexedAt": "2026-10-24T01:05:32.299Z",
       "url": "https://www.dreamworkhq.com/job/5ce3635a-4908-4d50-b84d-ed9203753583?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -16459,21 +16654,6 @@
       "postedAt": "2026-10-22T19:17:18.000Z",
       "firstIndexedAt": "2026-10-23T18:00:35.369Z",
       "url": "https://www.dreamworkhq.com/job/15aee3a0-737e-433e-acb2-c56c525570b9?utm_source=github&utm_campaign=gh-tech-internships"
-    },
-    {
-      "id": "3e9c5aaa-e873-49f3-b01c-90b434a35a5a",
-      "title": "Product Engineering Intern - Summer 2027",
-      "company": "Advanced Quality ...",
-      "companyDomain": "yanfeng.com",
-      "location": "Novi, MI, United States",
-      "remoteType": "onsite",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryPeriod": null,
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-10-23T15:08:51.000Z",
-      "firstIndexedAt": "2026-10-23T16:47:08.142Z",
-      "url": "https://www.dreamworkhq.com/job/3e9c5aaa-e873-49f3-b01c-90b434a35a5a?utm_source=github&utm_campaign=gh-tech-internships"
     },
     {
       "id": "1866b5ba-faee-49cd-9eea-12359c60a131",
@@ -16791,21 +16971,6 @@
       "url": "https://www.dreamworkhq.com/job/c70c0d81-56cb-44aa-b474-83783c22a741?utm_source=github&utm_campaign=gh-tech-internships"
     },
     {
-      "id": "3224a00f-97d9-4c7d-b3cb-45f0f7d5e7a7",
-      "title": "Information Security Intern",
-      "company": "DP World",
-      "companyDomain": "strgdpworldweb.z1.web.core.windows.net",
-      "location": "Charlotte, NC, United States",
-      "remoteType": "hybrid",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryPeriod": null,
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-10-21T17:22:52.000Z",
-      "firstIndexedAt": "2026-10-22T05:16:15.034Z",
-      "url": "https://www.dreamworkhq.com/job/3224a00f-97d9-4c7d-b3cb-45f0f7d5e7a7?utm_source=github&utm_campaign=gh-tech-internships"
-    },
-    {
       "id": "898fe2ab-b3d0-4f43-a53c-2cea5282de45",
       "title": "Security Engineer Posture Management, Intern (Summer 2027)",
       "company": "Meta",
@@ -16951,7 +17116,7 @@
       "salaryMax": 72800,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-17T04:50:36.805Z",
+      "postedAt": "2026-11-16T19:44:50.158Z",
       "firstIndexedAt": "2026-10-21T21:35:03.819Z",
       "url": "https://www.dreamworkhq.com/job/0ffdef28-5cd4-4ea3-acf3-0b62bca7d3a4?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -17101,7 +17266,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-08T17:26:30.381Z",
+      "postedAt": "2026-12-08T21:23:48.258Z",
       "firstIndexedAt": "2026-10-21T07:01:43.956Z",
       "url": "https://www.dreamworkhq.com/job/2830077b-92ab-4dbe-9b3e-5615753d62cd?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -17521,7 +17686,7 @@
       "salaryMax": 195520,
       "salaryPeriod": "annual",
       "aiRoleKind": "ai_first",
-      "postedAt": "2026-11-25T20:33:26.727Z",
+      "postedAt": "2026-11-25T22:46:13.113Z",
       "firstIndexedAt": "2026-10-19T22:21:47.786Z",
       "url": "https://www.dreamworkhq.com/job/039d5123-4071-449d-addc-deb0e60ad9b3?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -17644,21 +17809,6 @@
       "postedAt": "2026-10-15T18:25:40.000Z",
       "firstIndexedAt": "2026-10-17T00:45:37.620Z",
       "url": "https://www.dreamworkhq.com/job/b9eb4136-f708-4a45-94cf-10d245c7cd2c?utm_source=github&utm_campaign=gh-tech-internships"
-    },
-    {
-      "id": "236d291e-17f2-420e-89c0-ef768ab52dfc",
-      "title": "Software Engineer Data & AI PhD (Intern) - United States",
-      "company": "Cisco",
-      "companyDomain": "cisco.com",
-      "location": "San Jose, California, US",
-      "remoteType": "hybrid",
-      "salaryMin": 44000,
-      "salaryMax": 185000,
-      "salaryPeriod": "annual",
-      "aiRoleKind": "ai_explicit",
-      "postedAt": "2026-12-02T03:34:39.704Z",
-      "firstIndexedAt": "2026-10-16T23:00:44.474Z",
-      "url": "https://www.dreamworkhq.com/job/236d291e-17f2-420e-89c0-ef768ab52dfc?utm_source=github&utm_campaign=gh-tech-internships"
     },
     {
       "id": "3bf9ac21-99f2-44d0-bed7-449398672b06",
@@ -17851,7 +18001,7 @@
       "salaryMax": 104000,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-02T01:25:51.520Z",
+      "postedAt": "2026-12-02T01:48:47.130Z",
       "firstIndexedAt": "2026-10-16T02:23:00.404Z",
       "url": "https://www.dreamworkhq.com/job/07729ac0-122b-49d2-97e7-e96b56173973?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -17971,7 +18121,7 @@
       "salaryMax": 195520,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-25T20:33:26.728Z",
+      "postedAt": "2026-11-25T22:46:13.113Z",
       "firstIndexedAt": "2026-10-15T16:09:00.338Z",
       "url": "https://www.dreamworkhq.com/job/43517ab8-28e7-43b5-88d3-1271da5a95d3?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -18391,7 +18541,7 @@
       "salaryMax": 126880,
       "salaryPeriod": "annual",
       "aiRoleKind": "ai_first",
-      "postedAt": "2026-11-24T11:48:48.883Z",
+      "postedAt": "2026-11-25T00:11:37.654Z",
       "firstIndexedAt": "2026-10-13T19:21:49.197Z",
       "url": "https://www.dreamworkhq.com/job/b0cea3fd-8b02-4fad-8a75-69ee827b83cd?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -18436,7 +18586,7 @@
       "salaryMax": 95680,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-24T20:31:26.200Z",
+      "postedAt": "2026-11-24T22:26:03.416Z",
       "firstIndexedAt": "2026-10-13T16:26:00.917Z",
       "url": "https://www.dreamworkhq.com/job/3c9c8d3b-7360-42af-9518-bdf4c59fd7a8?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -18496,7 +18646,7 @@
       "salaryMax": 87360,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-24T16:08:36.852Z",
+      "postedAt": "2026-11-24T20:32:47.191Z",
       "firstIndexedAt": "2026-10-13T15:52:18.935Z",
       "url": "https://www.dreamworkhq.com/job/39a15883-63e5-45b9-9701-273b58f8f477?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -18511,7 +18661,7 @@
       "salaryMax": 124800,
       "salaryPeriod": "annual",
       "aiRoleKind": "ai_first",
-      "postedAt": "2026-12-01T17:39:35.093Z",
+      "postedAt": "2026-12-01T21:30:20.647Z",
       "firstIndexedAt": "2026-10-13T08:39:00.773Z",
       "url": "https://www.dreamworkhq.com/job/18cf5a6d-0037-4874-b8e1-0884771ab2b8?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -18666,21 +18816,6 @@
       "url": "https://www.dreamworkhq.com/job/40b210ff-dbcc-4c81-abc8-5867dd2b0fdf?utm_source=github&utm_campaign=gh-tech-internships"
     },
     {
-      "id": "5f3f72c7-99c4-409f-9fa8-6a8218134799",
-      "title": "2027 Software Engineering Summer Intern",
-      "company": "Gcmgrosvenor",
-      "companyDomain": "gcmgrosvenor.com",
-      "location": "Chicago, Illinois, United States",
-      "remoteType": "hybrid",
-      "salaryMin": 75000,
-      "salaryMax": 80000,
-      "salaryPeriod": "annual",
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-10-09T15:06:57.000Z",
-      "firstIndexedAt": "2026-10-11T04:00:35.237Z",
-      "url": "https://www.dreamworkhq.com/job/5f3f72c7-99c4-409f-9fa8-6a8218134799?utm_source=github&utm_campaign=gh-tech-internships"
-    },
-    {
       "id": "07330e6a-135c-4ca0-a784-d8c9d17a2747",
       "title": "Infrastructure Engineer Intern",
       "company": "Arcesiumllc",
@@ -18706,7 +18841,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-03T22:02:19.996Z",
+      "postedAt": "2026-12-03T23:50:01.584Z",
       "firstIndexedAt": "2026-10-10T20:18:50.324Z",
       "url": "https://www.dreamworkhq.com/job/1ba27a68-a4b2-477a-97a9-0be4d1042d5f?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -19081,7 +19216,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-19T05:02:50.710Z",
+      "postedAt": "2026-11-18T19:53:04.443Z",
       "firstIndexedAt": "2026-10-09T15:57:45.345Z",
       "url": "https://www.dreamworkhq.com/job/f9d4a2e8-1b94-4b78-b290-70d61a340a6a?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -19171,7 +19306,7 @@
       "salaryMax": 54080,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-11T18:13:24.541Z",
+      "postedAt": "2026-12-11T21:35:51.280Z",
       "firstIndexedAt": "2026-10-09T07:22:24.951Z",
       "url": "https://www.dreamworkhq.com/job/f11b6286-b4f3-413f-a34b-8bef9f85393a?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -19531,7 +19666,7 @@
       "salaryMax": 70720,
       "salaryPeriod": "annual",
       "aiRoleKind": "ai_first",
-      "postedAt": "2026-12-01T21:50:57.046Z",
+      "postedAt": "2026-12-01T17:39:15.222Z",
       "firstIndexedAt": "2026-10-07T06:47:31.473Z",
       "url": "https://www.dreamworkhq.com/job/16a85e34-41f0-4932-a532-bbbc07334a22?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -19546,7 +19681,7 @@
       "salaryMax": 70720,
       "salaryPeriod": "annual",
       "aiRoleKind": "ai_first",
-      "postedAt": "2026-12-01T21:50:57.149Z",
+      "postedAt": "2026-12-01T17:39:15.222Z",
       "firstIndexedAt": "2026-10-07T06:47:31.473Z",
       "url": "https://www.dreamworkhq.com/job/3a051283-10df-49f0-99ed-8232f964a44d?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -19621,7 +19756,7 @@
       "salaryMax": 147680,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-25T20:33:26.727Z",
+      "postedAt": "2026-11-25T22:46:13.113Z",
       "firstIndexedAt": "2026-10-07T02:18:21.995Z",
       "url": "https://www.dreamworkhq.com/job/043c8f60-5ea4-44eb-99d9-6f31580610bb?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -19896,21 +20031,6 @@
       "url": "https://www.dreamworkhq.com/job/3afc2db1-4acd-4768-a1b7-9190af40a0dc?utm_source=github&utm_campaign=gh-tech-internships"
     },
     {
-      "id": "cf815308-7dfe-4b4e-ab0f-187cca8ed5bf",
-      "title": "Graduate Internship (Year-Round) - Geospatial Data Science Modeling and Analysis",
-      "company": "NLR",
-      "companyDomain": "nlr.gov",
-      "location": "Golden, CO",
-      "remoteType": "onsite",
-      "salaryMin": 44500,
-      "salaryMax": 71200,
-      "salaryPeriod": "annual",
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-16T17:35:31.676Z",
-      "firstIndexedAt": "2026-10-04T00:32:19.190Z",
-      "url": "https://www.dreamworkhq.com/job/cf815308-7dfe-4b4e-ab0f-187cca8ed5bf?utm_source=github&utm_campaign=gh-tech-internships"
-    },
-    {
       "id": "18128756-70e3-47ae-8179-7145dc22a4fc",
       "title": "Software Engineering Intern",
       "company": "Range",
@@ -20101,7 +20221,7 @@
       "salaryMax": 66040,
       "salaryPeriod": "annual",
       "aiRoleKind": "ai_first",
-      "postedAt": "2026-11-17T14:44:59.013Z",
+      "postedAt": "2026-11-18T07:19:37.706Z",
       "firstIndexedAt": "2026-10-03T01:03:20.284Z",
       "url": "https://www.dreamworkhq.com/job/00949717-54ee-4e81-9f19-017c606c3a95?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -20176,7 +20296,7 @@
       "salaryMax": 123600,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-24T22:04:53.783Z",
+      "postedAt": "2026-12-13T20:09:04.679Z",
       "firstIndexedAt": "2026-10-02T22:19:46.618Z",
       "url": "https://www.dreamworkhq.com/job/91be3b37-62ac-4334-b9b0-14d35511d615?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -20596,7 +20716,7 @@
       "salaryMax": 185000,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-04T17:45:57.928Z",
+      "postedAt": "2026-12-04T17:43:24.618Z",
       "firstIndexedAt": "2026-10-01T15:56:58.799Z",
       "url": "https://www.dreamworkhq.com/job/3a90f7f4-3153-47ea-8d03-f2c727cab02b?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -20746,7 +20866,7 @@
       "salaryMax": 101920,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-18T23:32:29.124Z",
+      "postedAt": "2026-11-19T01:24:19.542Z",
       "firstIndexedAt": "2026-09-30T23:06:15.896Z",
       "url": "https://www.dreamworkhq.com/job/3fb2a7af-a9cc-4adc-ab28-aea431244d64?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -20896,7 +21016,7 @@
       "salaryMax": 185000,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-11T17:45:57.927Z",
+      "postedAt": "2026-12-11T17:43:24.617Z",
       "firstIndexedAt": "2026-09-30T01:45:39.696Z",
       "url": "https://www.dreamworkhq.com/job/2e9577fb-40b2-434d-995f-55f317384e24?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -20956,7 +21076,7 @@
       "salaryMax": 77869,
       "salaryPeriod": "annual",
       "aiRoleKind": "ai_first",
-      "postedAt": "2026-11-19T01:27:14.233Z",
+      "postedAt": "2026-11-18T18:46:08.009Z",
       "firstIndexedAt": "2026-09-29T22:12:22.640Z",
       "url": "https://www.dreamworkhq.com/job/2b708fa4-6531-474e-8fd2-1fa1e93a9422?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -21076,7 +21196,7 @@
       "salaryMax": 67184,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-26T02:13:28.745Z",
+      "postedAt": "2026-11-26T02:19:24.978Z",
       "firstIndexedAt": "2026-09-29T14:02:38.171Z",
       "url": "https://www.dreamworkhq.com/job/e5acde6e-98fc-4cb5-b9f2-3cf2e9bcba77?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -21441,21 +21561,6 @@
       "url": "https://www.dreamworkhq.com/job/0e839b1d-6ff7-40a3-9bd1-6602fb8ff077?utm_source=github&utm_campaign=gh-tech-internships"
     },
     {
-      "id": "d1fefcea-a63a-45aa-9910-1b6271dcdb0c",
-      "title": "Summer 2027 Internships - Design Engineering",
-      "company": "Silabs",
-      "companyDomain": "silabs.com",
-      "location": "Austin",
-      "remoteType": null,
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryPeriod": null,
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-09-10T05:03:06.751Z",
-      "firstIndexedAt": "2026-09-25T10:32:16.442Z",
-      "url": "https://www.dreamworkhq.com/job/d1fefcea-a63a-45aa-9910-1b6271dcdb0c?utm_source=github&utm_campaign=gh-tech-internships"
-    },
-    {
       "id": "59eef569-3c4c-4b16-80f0-dfac37bc4ca8",
       "title": "Information Security Intern",
       "company": "Ibotta",
@@ -21544,21 +21649,6 @@
       "postedAt": "2026-09-24T19:02:11.000Z",
       "firstIndexedAt": "2026-09-24T21:16:54.936Z",
       "url": "https://www.dreamworkhq.com/job/a6c5fc43-aae8-4b6f-9b09-e849b99f4258?utm_source=github&utm_campaign=gh-tech-internships"
-    },
-    {
-      "id": "e85e2d40-46f2-4722-81cc-c56de4fbd4db",
-      "title": "WaveLogic Software Intern Spring 2027",
-      "company": "Ciena",
-      "companyDomain": "ciena.com",
-      "location": "Atlanta",
-      "remoteType": null,
-      "salaryMin": 56160,
-      "salaryMax": 78000,
-      "salaryPeriod": "annual",
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-09-24T19:35:22.260Z",
-      "firstIndexedAt": "2026-09-24T16:34:27.266Z",
-      "url": "https://www.dreamworkhq.com/job/e85e2d40-46f2-4722-81cc-c56de4fbd4db?utm_source=github&utm_campaign=gh-tech-internships"
     },
     {
       "id": "81a6c56e-240d-4b52-8e83-40c146537efb",
@@ -21711,21 +21801,6 @@
       "url": "https://www.dreamworkhq.com/job/24977551-1c73-4acd-8355-acb5aea70ff8?utm_source=github&utm_campaign=gh-tech-internships"
     },
     {
-      "id": "08321aa3-8800-4b8c-aae6-3dfecff483c0",
-      "title": "Embedded Firmware Engineer Co-Op",
-      "company": "Keenfinity",
-      "companyDomain": "keenfinity-group.com",
-      "location": "Fairport, NY, United States",
-      "remoteType": "onsite",
-      "salaryMin": 49920,
-      "salaryMax": 56160,
-      "salaryPeriod": "annual",
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-09-23T14:13:47.059Z",
-      "firstIndexedAt": "2026-09-23T15:00:25.271Z",
-      "url": "https://www.dreamworkhq.com/job/08321aa3-8800-4b8c-aae6-3dfecff483c0?utm_source=github&utm_campaign=gh-tech-internships"
-    },
-    {
       "id": "53d02cec-104e-4491-8557-6d6eba6d15c8",
       "title": "Applied Scientist Intern",
       "company": "Upstart",
@@ -21766,7 +21841,7 @@
       "salaryMax": 58240,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-10T17:56:49.044Z",
+      "postedAt": "2026-12-10T21:33:52.150Z",
       "firstIndexedAt": "2026-09-23T10:23:11.039Z",
       "url": "https://www.dreamworkhq.com/job/67c5dd83-7579-4b91-b31e-e136296b801e?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -21781,7 +21856,7 @@
       "salaryMax": 62400,
       "salaryPeriod": "annual",
       "aiRoleKind": "ai_explicit",
-      "postedAt": "2026-11-24T20:56:05.126Z",
+      "postedAt": "2026-11-24T20:32:51.163Z",
       "firstIndexedAt": "2026-09-23T09:27:02.640Z",
       "url": "https://www.dreamworkhq.com/job/d856f1a8-a26a-4ce7-b848-1c9ed4de777c?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -21981,21 +22056,6 @@
       "url": "https://www.dreamworkhq.com/job/e1aa248b-3f7c-4a69-9f7c-9849cb29a994?utm_source=github&utm_campaign=gh-tech-internships"
     },
     {
-      "id": "8611371b-63ff-4db0-9db5-b15097e84b3b",
-      "title": "Technical Product Management Intern - Product Management Product Development (Spring 2027 Co-Op)",
-      "company": "Rivian",
-      "companyDomain": "rivian.com",
-      "location": "Palo Alto, California, United States",
-      "remoteType": "onsite",
-      "salaryMin": 68640,
-      "salaryMax": 106080,
-      "salaryPeriod": "annual",
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-09-21T22:36:00.000Z",
-      "firstIndexedAt": "2026-09-23T03:16:27.576Z",
-      "url": "https://www.dreamworkhq.com/job/8611371b-63ff-4db0-9db5-b15097e84b3b?utm_source=github&utm_campaign=gh-tech-internships"
-    },
-    {
       "id": "58273c52-656b-4595-9c41-711d51e6b2cd",
       "title": "Security Engineer Internship – 2027 (US)",
       "company": "Amazon",
@@ -22066,7 +22126,7 @@
       "salaryMax": 86320,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-10T19:05:13.227Z",
+      "postedAt": "2026-12-10T23:40:30.106Z",
       "firstIndexedAt": "2026-09-22T20:09:11.427Z",
       "url": "https://www.dreamworkhq.com/job/0dcbf553-dce9-4420-ae72-1a25c9ebfb42?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -22186,7 +22246,7 @@
       "salaryMax": 82000,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-24T01:27:00.471Z",
+      "postedAt": "2026-11-24T01:50:28.153Z",
       "firstIndexedAt": "2026-09-21T21:27:15.611Z",
       "url": "https://www.dreamworkhq.com/job/eb8f76ec-a17b-475d-a311-6c7efb2c3069?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -22246,7 +22306,7 @@
       "salaryMax": 58240,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-01T01:36:06.729Z",
+      "postedAt": "2026-11-30T17:29:06.649Z",
       "firstIndexedAt": "2026-09-19T11:08:12.035Z",
       "url": "https://www.dreamworkhq.com/job/10c8f852-8a8b-4811-8c81-dcc083b08d8a?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -22321,7 +22381,7 @@
       "salaryMax": 70720,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-01T01:32:40.232Z",
+      "postedAt": "2026-11-30T18:50:33.407Z",
       "firstIndexedAt": "2026-09-18T23:05:44.575Z",
       "url": "https://www.dreamworkhq.com/job/83b41b51-be09-4cba-a734-32eba5a2c633?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -22354,21 +22414,6 @@
       "postedAt": "2026-09-18T18:18:00.000Z",
       "firstIndexedAt": "2026-09-18T21:18:06.223Z",
       "url": "https://www.dreamworkhq.com/job/588fb666-0af7-444a-a862-06e8bb305d5c?utm_source=github&utm_campaign=gh-tech-internships"
-    },
-    {
-      "id": "37b64f75-449d-4df1-8f08-91472e89b6b9",
-      "title": "Intern Robotics Software Engineering",
-      "company": "Smithnephew",
-      "companyDomain": "smith-nephew.com",
-      "location": "US - Pittsburgh, PA",
-      "remoteType": "onsite",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryPeriod": null,
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-09T16:40:09.196Z",
-      "firstIndexedAt": "2026-09-18T17:16:43.372Z",
-      "url": "https://www.dreamworkhq.com/job/37b64f75-449d-4df1-8f08-91472e89b6b9?utm_source=github&utm_campaign=gh-tech-internships"
     },
     {
       "id": "cda1f91d-ba72-4220-b017-2bbd4ba46497",
@@ -22596,21 +22641,6 @@
       "url": "https://www.dreamworkhq.com/job/bc52a38d-589d-49c0-af48-4b3c4e4a9214?utm_source=github&utm_campaign=gh-tech-internships"
     },
     {
-      "id": "8ea428fa-e28c-41c6-bff9-85d3670e1bea",
-      "title": "Data Science Intern - Summer 2027",
-      "company": "Thehartford",
-      "companyDomain": "thehartford.com",
-      "location": "Hartford, CT; Charlotte, NC; Chicago, IL",
-      "remoteType": "hybrid",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryPeriod": null,
-      "aiRoleKind": "ai_first",
-      "postedAt": "2026-11-11T04:30:04.784Z",
-      "firstIndexedAt": "2026-09-17T18:12:47.502Z",
-      "url": "https://www.dreamworkhq.com/job/8ea428fa-e28c-41c6-bff9-85d3670e1bea?utm_source=github&utm_campaign=gh-tech-internships"
-    },
-    {
       "id": "d4095ac1-db9a-464d-831a-a6871a285446",
       "title": "Software Intern, Factory & Ops",
       "company": "Amperesand",
@@ -22744,36 +22774,6 @@
       "postedAt": "2026-11-21T04:10:25.875Z",
       "firstIndexedAt": "2026-09-17T07:49:03.871Z",
       "url": "https://www.dreamworkhq.com/job/e25378f9-8885-4a5b-a059-aa80992ac969?utm_source=github&utm_campaign=gh-tech-internships"
-    },
-    {
-      "id": "23dd2ab0-5aa6-41d2-8386-112293f6f0c4",
-      "title": "Co-op, Embedded Software Test Engineering: January - June 2027 (Onsite)",
-      "company": "Insulet",
-      "companyDomain": "insulet.com",
-      "location": "Acton, Massachusetts",
-      "remoteType": "onsite",
-      "salaryMin": 52000,
-      "salaryMax": 70720,
-      "salaryPeriod": "annual",
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-09-16T10:53:37.878Z",
-      "firstIndexedAt": "2026-09-17T04:38:49.063Z",
-      "url": "https://www.dreamworkhq.com/job/23dd2ab0-5aa6-41d2-8386-112293f6f0c4?utm_source=github&utm_campaign=gh-tech-internships"
-    },
-    {
-      "id": "abf4626c-e5c9-45bb-9959-e1e8c5394710",
-      "title": "Co-op, Systems Engineering - Design Verification: January - June 2027 (Onsite)",
-      "company": "Insulet",
-      "companyDomain": "insulet.com",
-      "location": "Acton, Massachusetts",
-      "remoteType": "onsite",
-      "salaryMin": 52000,
-      "salaryMax": 70720,
-      "salaryPeriod": "annual",
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-09-17T11:07:01.700Z",
-      "firstIndexedAt": "2026-09-17T04:38:49.063Z",
-      "url": "https://www.dreamworkhq.com/job/abf4626c-e5c9-45bb-9959-e1e8c5394710?utm_source=github&utm_campaign=gh-tech-internships"
     },
     {
       "id": "d09dd960-7101-4a22-afbc-1cb2820791f5",
@@ -22981,7 +22981,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-14T01:06:12.612Z",
+      "postedAt": "2026-11-14T01:22:35.215Z",
       "firstIndexedAt": "2026-09-16T03:53:13.508Z",
       "url": "https://www.dreamworkhq.com/job/13716d09-2efb-4165-9d65-0a24e6dfa674?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -23026,7 +23026,7 @@
       "salaryMax": 195520,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-25T20:33:26.728Z",
+      "postedAt": "2026-11-25T22:46:13.114Z",
       "firstIndexedAt": "2026-09-16T02:57:15.995Z",
       "url": "https://www.dreamworkhq.com/job/45304409-efc3-45a7-b410-a2cea406c97a?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -23086,7 +23086,7 @@
       "salaryMax": 79900,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-01T04:18:12.420Z",
+      "postedAt": "2026-11-30T19:45:37.790Z",
       "firstIndexedAt": "2026-09-15T22:16:37.176Z",
       "url": "https://www.dreamworkhq.com/job/3d549d18-0576-4269-8083-eaa8cd3b331a?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -23146,7 +23146,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-10T05:08:18.559Z",
+      "postedAt": "2026-12-09T20:14:49.295Z",
       "firstIndexedAt": "2026-09-15T18:51:12.336Z",
       "url": "https://www.dreamworkhq.com/job/1c0bbf62-5298-4475-8518-d6232575fbd1?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -23221,7 +23221,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-09T12:01:46.296Z",
+      "postedAt": "2026-12-10T04:54:38.022Z",
       "firstIndexedAt": "2026-09-15T12:49:12.290Z",
       "url": "https://www.dreamworkhq.com/job/4f01d3c4-fac8-4f04-9574-50ebac098873?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -23376,26 +23376,11 @@
       "url": "https://www.dreamworkhq.com/job/4c215e1a-7c56-4492-b50f-d8d078420956?utm_source=github&utm_campaign=gh-tech-internships"
     },
     {
-      "id": "8921df9a-b193-489c-8abf-cb850f4e1081",
-      "title": "Nearby AI Internship Program - Engineering Track",
-      "company": "Newsbreak",
-      "companyDomain": "newsbreak.com",
-      "location": "Mountain View, California, United States",
-      "remoteType": "hybrid",
-      "salaryMin": 30000,
-      "salaryMax": 70000,
-      "salaryPeriod": "annual",
-      "aiRoleKind": "ai_first",
-      "postedAt": "2026-09-11T22:37:28.000Z",
-      "firstIndexedAt": "2026-09-12T12:30:31.052Z",
-      "url": "https://www.dreamworkhq.com/job/8921df9a-b193-489c-8abf-cb850f4e1081?utm_source=github&utm_campaign=gh-tech-internships"
-    },
-    {
       "id": "30545202-9999-4f84-a3c1-781d4f7cacb3",
       "title": "QA/QC Field Engineer Intern-Summer 2027",
       "company": "Faithtechnologies",
       "companyDomain": "faithtechinc.com",
-      "location": "IN - Pittsboro",
+      "location": "IN - Pittsboro; Nationwide; TX - El Paso",
       "remoteType": "onsite",
       "salaryMin": null,
       "salaryMax": null,
@@ -23536,7 +23521,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-07T20:47:58.698Z",
+      "postedAt": "2026-12-07T14:33:52.952Z",
       "firstIndexedAt": "2026-09-12T00:53:12.051Z",
       "url": "https://www.dreamworkhq.com/job/7cbaac20-2e07-440e-b71e-f8f88395cec9?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -23611,7 +23596,7 @@
       "salaryMax": 54080,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-20T19:30:07.264Z",
+      "postedAt": "2026-11-20T12:26:38.428Z",
       "firstIndexedAt": "2026-09-11T18:52:17.291Z",
       "url": "https://www.dreamworkhq.com/job/1cd2e271-888f-4351-a8eb-7fe86f0863a4?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -23626,7 +23611,7 @@
       "salaryMax": 70720,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-30T13:14:18.980Z",
+      "postedAt": "2026-12-01T05:44:20.649Z",
       "firstIndexedAt": "2026-09-11T18:10:26.840Z",
       "url": "https://www.dreamworkhq.com/job/96a23dc3-7775-43e9-9912-b6d3800e073f?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -23776,7 +23761,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-24T19:39:56.639Z",
+      "postedAt": "2026-11-25T01:19:18.393Z",
       "firstIndexedAt": "2026-09-10T23:16:26.557Z",
       "url": "https://www.dreamworkhq.com/job/d9b0f86d-953b-4bfd-9b6d-9389f9a77608?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -23901,21 +23886,6 @@
       "url": "https://www.dreamworkhq.com/job/2d134f21-7c38-4749-adb4-c1e42429a771?utm_source=github&utm_campaign=gh-tech-internships"
     },
     {
-      "id": "441d7b37-29a9-4ace-81b0-7d6c6e64780c",
-      "title": "Product Management AI-Tool Intern (8 months/40hrs per week)",
-      "company": "Bosch",
-      "companyDomain": "bosch.com",
-      "location": "Farmington Hills, MI, United States",
-      "remoteType": "onsite",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryPeriod": null,
-      "aiRoleKind": "ai_explicit",
-      "postedAt": "2026-09-09T17:36:48.354Z",
-      "firstIndexedAt": "2026-09-10T01:32:11.036Z",
-      "url": "https://www.dreamworkhq.com/job/441d7b37-29a9-4ace-81b0-7d6c6e64780c?utm_source=github&utm_campaign=gh-tech-internships"
-    },
-    {
       "id": "fdef22cc-3c56-4625-bc8a-d5332a4f51a7",
       "title": "UX Designer Intern",
       "company": "External Career CBOE",
@@ -23926,54 +23896,9 @@
       "salaryMax": 87360,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-11T16:08:36.851Z",
+      "postedAt": "2026-12-11T20:32:46.559Z",
       "firstIndexedAt": "2026-09-10T00:51:09.679Z",
       "url": "https://www.dreamworkhq.com/job/fdef22cc-3c56-4625-bc8a-d5332a4f51a7?utm_source=github&utm_campaign=gh-tech-internships"
-    },
-    {
-      "id": "16a1d425-1d70-427c-8f3d-890002bdfa33",
-      "title": "University – Summer 27, Enterprise Cybersecurity Vulnerability Intern",
-      "company": "Booz Allen Hamilton",
-      "companyDomain": "boozallen.com",
-      "location": "McLean, VA",
-      "remoteType": "hybrid",
-      "salaryMin": 55200,
-      "salaryMax": 126000,
-      "salaryPeriod": "annual",
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-09-10T00:48:45.651Z",
-      "firstIndexedAt": "2026-09-10T00:29:43.195Z",
-      "url": "https://www.dreamworkhq.com/job/16a1d425-1d70-427c-8f3d-890002bdfa33?utm_source=github&utm_campaign=gh-tech-internships"
-    },
-    {
-      "id": "5a389946-d897-469a-8f53-f280a98689d6",
-      "title": "University – Summer 27, Enterprise Cybersecurity Data Loss Prevention Intern",
-      "company": "Booz Allen Hamilton",
-      "companyDomain": "boozallen.com",
-      "location": "McLean, VA",
-      "remoteType": "hybrid",
-      "salaryMin": 53000,
-      "salaryMax": 108000,
-      "salaryPeriod": "annual",
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-09-10T00:48:45.651Z",
-      "firstIndexedAt": "2026-09-10T00:29:43.195Z",
-      "url": "https://www.dreamworkhq.com/job/5a389946-d897-469a-8f53-f280a98689d6?utm_source=github&utm_campaign=gh-tech-internships"
-    },
-    {
-      "id": "720db502-590c-4159-ad3a-aa902b286dee",
-      "title": "University – Summer 27, Enterprise Cybersecurity IT Policy Intern",
-      "company": "Booz Allen Hamilton",
-      "companyDomain": "boozallen.com",
-      "location": "McLean, VA",
-      "remoteType": "hybrid",
-      "salaryMin": 53000,
-      "salaryMax": 108000,
-      "salaryPeriod": "annual",
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-09-10T00:48:45.651Z",
-      "firstIndexedAt": "2026-09-10T00:29:43.195Z",
-      "url": "https://www.dreamworkhq.com/job/720db502-590c-4159-ad3a-aa902b286dee?utm_source=github&utm_campaign=gh-tech-internships"
     },
     {
       "id": "d5c1dc28-4207-41f5-9639-eef7fffe2d34",
@@ -23986,7 +23911,7 @@
       "salaryMax": 108000,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-03T04:22:38.572Z",
+      "postedAt": "2026-12-03T02:07:32.323Z",
       "firstIndexedAt": "2026-09-10T00:29:43.195Z",
       "url": "https://www.dreamworkhq.com/job/d5c1dc28-4207-41f5-9639-eef7fffe2d34?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -24051,21 +23976,6 @@
       "url": "https://www.dreamworkhq.com/job/1af1177c-7c69-4445-8d42-5b6f7b8221da?utm_source=github&utm_campaign=gh-tech-internships"
     },
     {
-      "id": "1be13053-cc21-4ca8-bc17-442c0ad8a822",
-      "title": "Summer Associate Internship (Business Intelligence Analyst)",
-      "company": "Navy Federal Credit Union",
-      "companyDomain": "navyfederal.org",
-      "location": "Pensacola, FL, United States",
-      "remoteType": "hybrid",
-      "salaryMin": 54995,
-      "salaryMax": 97510,
-      "salaryPeriod": "annual",
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-09-09T14:47:43.000Z",
-      "firstIndexedAt": "2026-09-09T22:15:45.822Z",
-      "url": "https://www.dreamworkhq.com/job/1be13053-cc21-4ca8-bc17-442c0ad8a822?utm_source=github&utm_campaign=gh-tech-internships"
-    },
-    {
       "id": "35062553-6a43-4740-9996-99ba3d1e975d",
       "title": "Summer Associate Internship (Data Scientist)",
       "company": "Navy Federal Credit Union",
@@ -24079,6 +23989,21 @@
       "postedAt": "2026-09-09T20:10:18.000Z",
       "firstIndexedAt": "2026-09-09T22:15:45.822Z",
       "url": "https://www.dreamworkhq.com/job/35062553-6a43-4740-9996-99ba3d1e975d?utm_source=github&utm_campaign=gh-tech-internships"
+    },
+    {
+      "id": "82f6f6e5-5b52-4372-915a-b4e1223aaeea",
+      "title": "Summer Associate Internship (Business Intelligence Analyst)",
+      "company": "Navy Federal Credit Union",
+      "companyDomain": "navyfederal.org",
+      "location": "Pensacola, FL, United States",
+      "remoteType": "hybrid",
+      "salaryMin": 54995,
+      "salaryMax": 97510,
+      "salaryPeriod": "annual",
+      "aiRoleKind": "non_ai",
+      "postedAt": "2026-09-09T13:00:00.000Z",
+      "firstIndexedAt": "2026-09-09T22:15:45.822Z",
+      "url": "https://www.dreamworkhq.com/job/82f6f6e5-5b52-4372-915a-b4e1223aaeea?utm_source=github&utm_campaign=gh-tech-internships"
     },
     {
       "id": "a5988a0e-189d-40ef-b713-795cc2d70b39",
@@ -24244,21 +24169,6 @@
       "postedAt": "2026-09-09T00:00:00.000Z",
       "firstIndexedAt": "2026-09-09T21:18:38.862Z",
       "url": "https://www.dreamworkhq.com/job/fdea446e-e734-492f-ba44-a10242ac987b?utm_source=github&utm_campaign=gh-tech-internships"
-    },
-    {
-      "id": "66a894d3-9ee8-41d8-8d73-46791044cac1",
-      "title": "Landscape Architect Summer Intern - #3025",
-      "company": "Wadetrim",
-      "companyDomain": "wadetrim.com",
-      "location": "Detroit, MI",
-      "remoteType": "onsite",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryPeriod": null,
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-09-09T15:30:02.718Z",
-      "firstIndexedAt": "2026-09-09T20:01:04.551Z",
-      "url": "https://www.dreamworkhq.com/job/66a894d3-9ee8-41d8-8d73-46791044cac1?utm_source=github&utm_campaign=gh-tech-internships"
     },
     {
       "id": "3a306576-fd42-4d13-8c3d-e23ed72fb91e",
@@ -24456,21 +24366,6 @@
       "url": "https://www.dreamworkhq.com/job/a9fac02d-8ffa-48e7-97b0-1e5f02ee92e6?utm_source=github&utm_campaign=gh-tech-internships"
     },
     {
-      "id": "7699e726-284d-4dd0-9494-46b871d4331f",
-      "title": "Product Design Intern",
-      "company": "Coinbase",
-      "companyDomain": "coinbase.com",
-      "location": "Hybrid - San Francisco, CA",
-      "remoteType": "hybrid",
-      "salaryMin": 124800,
-      "salaryMax": 124800,
-      "salaryPeriod": "annual",
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-09-08T22:14:49.000Z",
-      "firstIndexedAt": "2026-09-08T22:15:40.278Z",
-      "url": "https://www.dreamworkhq.com/job/7699e726-284d-4dd0-9494-46b871d4331f?utm_source=github&utm_campaign=gh-tech-internships"
-    },
-    {
       "id": "3c207223-639d-44de-8cfc-4364c90a81b8",
       "title": "Associate Product Manager Intern",
       "company": "Coinbase",
@@ -24600,8 +24495,8 @@
       "salaryMin": null,
       "salaryMax": null,
       "salaryPeriod": null,
-      "aiRoleKind": "ai_enabled",
-      "postedAt": "2026-12-11T22:02:19.995Z",
+      "aiRoleKind": "non_ai",
+      "postedAt": "2026-12-11T23:50:01.583Z",
       "firstIndexedAt": "2026-09-07T10:34:42.067Z",
       "url": "https://www.dreamworkhq.com/job/2ac014fc-c7e8-4713-ad44-026e8910aae2?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -24766,7 +24661,7 @@
       "salaryMax": 83200,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-03T20:56:06.534Z",
+      "postedAt": "2026-12-03T14:41:14.226Z",
       "firstIndexedAt": "2026-09-04T18:31:12.974Z",
       "url": "https://www.dreamworkhq.com/job/f3b9e1b8-ba6a-43ea-a9cd-b8ef367ec91c?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -24826,7 +24721,7 @@
       "salaryMax": 89440,
       "salaryPeriod": "annual",
       "aiRoleKind": "ai_first",
-      "postedAt": "2024-12-12T18:01:23.538Z",
+      "postedAt": "2024-12-13T06:16:23.733Z",
       "firstIndexedAt": "2026-09-04T03:30:31.558Z",
       "url": "https://www.dreamworkhq.com/job/126b7406-1fd0-48f9-b0e7-11525c344dc8?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -24841,7 +24736,7 @@
       "salaryMax": 89440,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2024-12-12T18:01:23.637Z",
+      "postedAt": "2024-12-13T06:16:23.874Z",
       "firstIndexedAt": "2026-09-04T03:30:31.558Z",
       "url": "https://www.dreamworkhq.com/job/7c47f395-2616-4aa4-b77a-6d574dd7a94e?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -24856,7 +24751,7 @@
       "salaryMax": 89440,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2024-12-12T18:01:23.673Z",
+      "postedAt": "2024-12-13T06:16:23.915Z",
       "firstIndexedAt": "2026-09-04T03:30:31.558Z",
       "url": "https://www.dreamworkhq.com/job/84ce3343-6e11-4786-a64c-3df840de5e0a?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -24871,7 +24766,7 @@
       "salaryMax": 89440,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2024-12-12T18:01:22.980Z",
+      "postedAt": "2024-12-13T06:16:23.187Z",
       "firstIndexedAt": "2026-09-04T03:30:31.558Z",
       "url": "https://www.dreamworkhq.com/job/9b5fb654-82f4-46bd-92c1-22a7b4aa8323?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -24901,7 +24796,7 @@
       "salaryMax": 89440,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2024-12-12T18:01:23.424Z",
+      "postedAt": "2024-12-13T06:16:23.635Z",
       "firstIndexedAt": "2026-09-04T03:30:31.558Z",
       "url": "https://www.dreamworkhq.com/job/d1c35699-f8d7-4ebe-a612-eb615ba761e6?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -24916,7 +24811,7 @@
       "salaryMax": 89440,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2024-12-12T18:01:23.634Z",
+      "postedAt": "2024-12-13T06:16:23.874Z",
       "firstIndexedAt": "2026-09-04T03:30:31.558Z",
       "url": "https://www.dreamworkhq.com/job/e431e774-42ad-488b-ae3d-bc961f84ad8e?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -24946,24 +24841,9 @@
       "salaryMax": 89440,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2024-12-12T18:01:23.466Z",
+      "postedAt": "2024-12-13T06:16:23.680Z",
       "firstIndexedAt": "2026-09-04T03:30:31.558Z",
       "url": "https://www.dreamworkhq.com/job/70c96865-cd18-4a55-bf76-122ed57549d7?utm_source=github&utm_campaign=gh-tech-internships"
-    },
-    {
-      "id": "fa63b04c-81d9-49ac-b284-af8d776b66c9",
-      "title": "User Experience Design (UX) Intern",
-      "company": "Shure",
-      "companyDomain": "shure.com",
-      "location": "Niles, IL, US",
-      "remoteType": "hybrid",
-      "salaryMin": 47840,
-      "salaryMax": 89440,
-      "salaryPeriod": "annual",
-      "aiRoleKind": "non_ai",
-      "postedAt": "2024-12-08T21:31:23.707Z",
-      "firstIndexedAt": "2026-09-04T03:30:31.558Z",
-      "url": "https://www.dreamworkhq.com/job/fa63b04c-81d9-49ac-b284-af8d776b66c9?utm_source=github&utm_campaign=gh-tech-internships"
     },
     {
       "id": "53b0d21a-3b9a-47ca-9bf3-6dc8be889f74",
@@ -25171,7 +25051,7 @@
       "salaryMax": 93600,
       "salaryPeriod": "annual",
       "aiRoleKind": "ai_explicit",
-      "postedAt": "2026-12-04T01:17:56.200Z",
+      "postedAt": "2026-12-03T22:42:06.454Z",
       "firstIndexedAt": "2026-09-03T10:25:45.525Z",
       "url": "https://www.dreamworkhq.com/job/8c53519e-239f-4a8b-ac04-a4d508c35f98?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -25231,7 +25111,7 @@
       "salaryMax": 60070,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-11T01:15:53.292Z",
+      "postedAt": "2026-12-10T18:40:52.225Z",
       "firstIndexedAt": "2026-09-03T01:51:14.682Z",
       "url": "https://www.dreamworkhq.com/job/f873f97a-2b41-4510-91ee-d21bc5d84d13?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -25246,7 +25126,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-10T19:05:12.207Z",
+      "postedAt": "2026-12-10T23:40:30.106Z",
       "firstIndexedAt": "2026-09-03T01:37:07.787Z",
       "url": "https://www.dreamworkhq.com/job/2d2d73b2-f7fb-4af6-bda5-11daa81f4f0f?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -25309,21 +25189,6 @@
       "postedAt": "2026-10-29T09:08:32.530Z",
       "firstIndexedAt": "2026-09-02T16:08:35.817Z",
       "url": "https://www.dreamworkhq.com/job/184a5063-e009-4831-a1c2-5fbd8a3c0486?utm_source=github&utm_campaign=gh-tech-internships"
-    },
-    {
-      "id": "5f653dc9-97bc-40d7-80a3-866ed030719f",
-      "title": "University - 2027 Summer Games Software Developer Intern - Honolulu, HI",
-      "company": "Booz Allen Hamilton",
-      "companyDomain": "boozallen.com",
-      "location": "Honolulu, HI",
-      "remoteType": "hybrid",
-      "salaryMin": 52900,
-      "salaryMax": 108000,
-      "salaryPeriod": "annual",
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-08T02:35:03.334Z",
-      "firstIndexedAt": "2026-09-02T14:54:57.896Z",
-      "url": "https://www.dreamworkhq.com/job/5f653dc9-97bc-40d7-80a3-866ed030719f?utm_source=github&utm_campaign=gh-tech-internships"
     },
     {
       "id": "001a9814-5756-4314-adc6-67772a37d859",
@@ -25696,7 +25561,7 @@
       "salaryMax": 91900,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-08T04:18:12.420Z",
+      "postedAt": "2026-12-07T19:45:34.487Z",
       "firstIndexedAt": "2026-09-01T17:39:13.647Z",
       "url": "https://www.dreamworkhq.com/job/ce60c7ea-ef54-41e3-82c8-047735497a59?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -25951,7 +25816,7 @@
       "salaryMax": 72800,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-04T03:09:49.587Z",
+      "postedAt": "2026-12-04T01:04:46.000Z",
       "firstIndexedAt": "2026-08-28T20:40:14.082Z",
       "url": "https://www.dreamworkhq.com/job/39a2650e-ee53-40ca-8c06-0a106306f210?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -26046,6 +25911,21 @@
       "url": "https://www.dreamworkhq.com/job/57e483e3-4032-4ee3-b34d-4ae3b8256fbc?utm_source=github&utm_campaign=gh-tech-internships"
     },
     {
+      "id": "d921c16e-8d84-4c91-b94c-5a257e09c1ff",
+      "title": "University - 2027 Summer Games Software Developer Intern - Atlanta, GA",
+      "company": "Booz Allen Hamilton",
+      "companyDomain": "boozallen.com",
+      "location": "Atlanta, GA",
+      "remoteType": "hybrid",
+      "salaryMin": 52900,
+      "salaryMax": 108000,
+      "salaryPeriod": "annual",
+      "aiRoleKind": "non_ai",
+      "postedAt": "2026-12-11T02:07:32.322Z",
+      "firstIndexedAt": "2026-08-28T16:37:40.234Z",
+      "url": "https://www.dreamworkhq.com/job/d921c16e-8d84-4c91-b94c-5a257e09c1ff?utm_source=github&utm_campaign=gh-tech-internships"
+    },
+    {
       "id": "64cb3652-34d1-4b3f-91e0-54edf07776d5",
       "title": "Software Engineering Intern (US) - Summer 2027",
       "company": "Telus Digital",
@@ -26059,21 +25939,6 @@
       "postedAt": "2026-08-28T20:44:04.131Z",
       "firstIndexedAt": "2026-08-28T02:45:40.611Z",
       "url": "https://www.dreamworkhq.com/job/64cb3652-34d1-4b3f-91e0-54edf07776d5?utm_source=github&utm_campaign=gh-tech-internships"
-    },
-    {
-      "id": "3568f365-edbf-46b8-9fc2-3561cc6aad12",
-      "title": "Predictive Analytics Services Intern (Summer 2027)",
-      "company": "Vertiv",
-      "companyDomain": "vertiv.com",
-      "location": "Delaware, OH, United States",
-      "remoteType": null,
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryPeriod": null,
-      "aiRoleKind": "ai_explicit",
-      "postedAt": "2026-08-27T12:44:56.000Z",
-      "firstIndexedAt": "2026-08-27T19:02:31.052Z",
-      "url": "https://www.dreamworkhq.com/job/3568f365-edbf-46b8-9fc2-3561cc6aad12?utm_source=github&utm_campaign=gh-tech-internships"
     },
     {
       "id": "3a942054-62c4-43f2-95d1-8a75079611d4",
@@ -26290,13 +26155,13 @@
       "title": "GE Vernova GridOS Software Test Engineer - Intern - Summer 2027",
       "company": "GE Vernova",
       "companyDomain": "gevernova.com",
-      "location": "Atlanta",
+      "location": "Atlanta; Bellevue WA US",
       "remoteType": "onsite",
       "salaryMin": 52000,
       "salaryMax": 104000,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-10T22:42:38.649Z",
+      "postedAt": "2026-12-10T23:46:30.925Z",
       "firstIndexedAt": "2026-08-25T19:31:23.994Z",
       "url": "https://www.dreamworkhq.com/job/3bb075be-34b4-4761-9ebd-48e6fc42b774?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -26581,7 +26446,7 @@
       "salaryMax": 147680,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-25T20:33:26.727Z",
+      "postedAt": "2026-11-25T22:46:13.113Z",
       "firstIndexedAt": "2026-08-19T09:01:41.892Z",
       "url": "https://www.dreamworkhq.com/job/03ea113e-aedf-440a-9d50-80211a72ebc0?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -26596,7 +26461,7 @@
       "salaryMax": 147680,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-25T20:33:26.727Z",
+      "postedAt": "2026-11-25T22:46:13.113Z",
       "firstIndexedAt": "2026-08-19T09:01:41.892Z",
       "url": "https://www.dreamworkhq.com/job/0beb8285-495a-4ce3-b0db-6de40973fafd?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -26611,7 +26476,7 @@
       "salaryMax": 147680,
       "salaryPeriod": "annual",
       "aiRoleKind": "ai_explicit",
-      "postedAt": "2026-11-25T20:33:26.727Z",
+      "postedAt": "2026-11-25T22:46:13.113Z",
       "firstIndexedAt": "2026-08-19T09:01:41.892Z",
       "url": "https://www.dreamworkhq.com/job/391c7f37-5250-4c32-baea-7e99f4dc4834?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -26776,7 +26641,7 @@
       "salaryMax": 87360,
       "salaryPeriod": "annual",
       "aiRoleKind": "ai_first",
-      "postedAt": "2026-11-25T18:41:37.579Z",
+      "postedAt": "2026-11-25T21:57:16.384Z",
       "firstIndexedAt": "2026-08-14T19:15:23.887Z",
       "url": "https://www.dreamworkhq.com/job/4fe04bbe-7210-49f4-bf84-49644a2d5fec?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -26791,7 +26656,7 @@
       "salaryMax": 87360,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-25T18:41:39.007Z",
+      "postedAt": "2026-11-25T21:57:17.603Z",
       "firstIndexedAt": "2026-08-14T19:15:23.887Z",
       "url": "https://www.dreamworkhq.com/job/0438951a-cc60-4aae-9d60-4390d92ae4c2?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -26911,7 +26776,7 @@
       "salaryMax": 66560,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-07T02:25:04.688Z",
+      "postedAt": "2026-12-07T04:28:17.955Z",
       "firstIndexedAt": "2026-08-11T00:30:48.679Z",
       "url": "https://www.dreamworkhq.com/job/25303003-cb63-4bc1-bdc1-a47011af2059?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -27016,7 +26881,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-19T15:32:08.349Z",
+      "postedAt": "2026-11-19T22:42:59.472Z",
       "firstIndexedAt": "2026-08-09T10:30:19.034Z",
       "url": "https://www.dreamworkhq.com/job/dde7070b-b651-414c-b402-6638c0782195?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -27739,21 +27604,6 @@
       "postedAt": "2026-06-26T22:03:28.491Z",
       "firstIndexedAt": "2026-06-27T06:08:34.434Z",
       "url": "https://www.dreamworkhq.com/job/09a5e1b6-2535-4897-9874-281c221886cd?utm_source=github&utm_campaign=gh-tech-internships"
-    },
-    {
-      "id": "2689af66-5663-4ba4-96f8-a7f36e290b23",
-      "title": "AI/ML Intern - Radiation Oncology",
-      "company": "Mayo US",
-      "companyDomain": "design.mayoclinic.org",
-      "location": "Rochester, MN, United States",
-      "remoteType": null,
-      "salaryMin": 52000,
-      "salaryMax": 52000,
-      "salaryPeriod": "annual",
-      "aiRoleKind": null,
-      "postedAt": "2026-06-25T18:04:04.000Z",
-      "firstIndexedAt": "2026-06-26T06:17:24.249Z",
-      "url": "https://www.dreamworkhq.com/job/2689af66-5663-4ba4-96f8-a7f36e290b23?utm_source=github&utm_campaign=gh-tech-internships"
     },
     {
       "id": "68c051d2-e617-45d5-99fa-83c3c8d33f18",
