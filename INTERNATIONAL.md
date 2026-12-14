@@ -2,7 +2,7 @@
 
 [← US internships](README.md) · [Business internships](BUSINESS.md) · [Crypto internships](CRYPTO.md)
 
-**1549 country-located roles** across **70 countries** · **1 explicitly global remote** · Updated **2026-12-13**
+**1546 country-located roles** across **70 countries** · **1 explicitly global remote** · Updated **2026-12-14**
 
 This list is partial: 2 of its searches reached the public listings API's 1,000-row limit, so some open roles are missing.
 
@@ -11,32 +11,32 @@ This is the international view of the same verified-open internship corpus. Coun
 | Country | Open roles |
 | --- | ---: |
 | [Singapore](international/singapore.md) | 224 |
-| [Canada](international/canada.md) | 120 |
-| [India](international/india.md) | 116 |
-| [China](international/china.md) | 94 |
-| [United Kingdom](international/united-kingdom.md) | 84 |
-| [Netherlands](international/netherlands.md) | 60 |
+| [Canada](international/canada.md) | 117 |
+| [India](international/india.md) | 111 |
+| [China](international/china.md) | 95 |
+| [United Kingdom](international/united-kingdom.md) | 87 |
+| [France](international/france.md) | 59 |
 | [Germany](international/germany.md) | 59 |
-| [France](international/france.md) | 56 |
-| [Malaysia](international/malaysia.md) | 56 |
-| [Vietnam](international/vietnam.md) | 56 |
+| [Netherlands](international/netherlands.md) | 59 |
+| [Malaysia](international/malaysia.md) | 58 |
+| [Vietnam](international/vietnam.md) | 55 |
 | [Taiwan](international/taiwan.md) | 54 |
 | [Italy](international/italy.md) | 53 |
+| [Switzerland](international/switzerland.md) | 37 |
 | [Poland](international/poland.md) | 36 |
-| [Switzerland](international/switzerland.md) | 36 |
+| [Spain](international/spain.md) | 34 |
 | [Mexico](international/mexico.md) | 30 |
-| [Spain](international/spain.md) | 30 |
-| [Belgium](international/belgium.md) | 27 |
+| [Belgium](international/belgium.md) | 25 |
 | [Brazil](international/brazil.md) | 25 |
-| [Hong Kong SAR China](international/hong-kong-sar-china.md) | 21 |
+| [Australia](international/australia.md) | 21 |
 | [Thailand](international/thailand.md) | 21 |
-| [Australia](international/australia.md) | 20 |
 | [Czechia](international/czechia.md) | 19 |
+| [Hong Kong SAR China](international/hong-kong-sar-china.md) | 18 |
 | [Ireland](international/ireland.md) | 18 |
 | [Portugal](international/portugal.md) | 16 |
-| [Philippines](international/philippines.md) | 13 |
 | [Croatia](international/croatia.md) | 12 |
 | [Japan](international/japan.md) | 12 |
+| [Philippines](international/philippines.md) | 12 |
 | [Belarus](international/belarus.md) | 11 |
 | [Luxembourg](international/luxembourg.md) | 11 |
 | [Indonesia](international/indonesia.md) | 9 |
@@ -48,7 +48,6 @@ This is the international view of the same verified-open internship corpus. Coun
 | [Hungary](international/hungary.md) | 7 |
 | [Puerto Rico](international/puerto-rico.md) | 7 |
 | [Austria](international/austria.md) | 6 |
-| [Costa Rica](international/costa-rica.md) | 6 |
 | [Peru](international/peru.md) | 6 |
 | [Romania](international/romania.md) | 6 |
 | [New Zealand](international/new-zealand.md) | 5 |
@@ -56,6 +55,7 @@ This is the international view of the same verified-open internship corpus. Coun
 | [Türkiye](international/turkiye.md) | 5 |
 | [United Arab Emirates](international/united-arab-emirates.md) | 5 |
 | [Chile](international/chile.md) | 4 |
+| [Costa Rica](international/costa-rica.md) | 4 |
 | [Morocco](international/morocco.md) | 4 |
 | [Slovakia](international/slovakia.md) | 4 |
 | [Sri Lanka](international/sri-lanka.md) | 4 |
