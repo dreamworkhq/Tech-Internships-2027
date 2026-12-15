@@ -2,7 +2,7 @@
 
 [← International index](../INTERNATIONAL.md) · [US internships](../README.md) · [Business internships](../BUSINESS.md) · [Crypto internships](../CRYPTO.md)
 
-**12 currently open roles** · Updated **2026-12-14**
+**12 currently open roles** · Updated **2026-12-15**
 
 These roles are grouped by their posted work location. Check each listing for work authorization, visa, and relocation requirements.
 
@@ -31,6 +31,6 @@ These roles are grouped by their posted work location. Check each listing for wo
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
 | **[Infobip](https://www.dreamworkhq.com/c/infobip.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Data Science Intern](https://www.dreamworkhq.com/job/25d878de-1ed8-4a9d-8021-6a889a257045?utm_source=github&utm_campaign=gh-tech-internships) | Zagreb (Croatia) |  | 1mo |
-| **[Infobip](https://www.dreamworkhq.com/c/infobip.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Business Analytics Intern](https://www.dreamworkhq.com/job/ef6feef7-84b3-41c0-b137-bd9980f47553?utm_source=github&utm_campaign=gh-tech-internships) | Zagreb (Croatia) |  | 1mo |
+| **[Infobip](https://www.dreamworkhq.com/c/infobip.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Business Analytics Intern](https://www.dreamworkhq.com/job/ef6feef7-84b3-41c0-b137-bd9980f47553?utm_source=github&utm_campaign=gh-tech-internships) | Zagreb (Croatia); Vodnjan (Croatia) |  | 1mo |
 
 <!-- TABLE_END -->
