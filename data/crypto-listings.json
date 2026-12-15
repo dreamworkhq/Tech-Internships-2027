@@ -1,10 +1,26 @@
 {
-  "generatedAt": "2026-12-14T08:52:11.905Z",
+  "generatedAt": "2026-12-15T14:53:00.255Z",
   "source": "https://www.dreamworkhq.com",
   "list": "Tech-Internships-2027",
   "scope": "crypto",
-  "count": 60,
+  "count": 61,
   "listings": [
+    {
+      "id": "276f116e-7692-404c-8b8d-be6a3a2e0735",
+      "title": "Test Development Engineer Intern - Trading Engine",
+      "company": "Bybit",
+      "companyDomain": "bybit.com",
+      "location": "Hong Kong SAR",
+      "locationCountryCode": "HK",
+      "functionPrimary": "Engineering",
+      "remoteType": null,
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryPeriod": null,
+      "postedAt": "2026-12-15T06:44:06.000Z",
+      "firstIndexedAt": "2026-12-15T08:16:19.930Z",
+      "url": "https://www.dreamworkhq.com/job/276f116e-7692-404c-8b8d-be6a3a2e0735?utm_source=github&utm_campaign=gh-tech-internships"
+    },
     {
       "id": "a3fc6d3d-8437-4133-a98a-3977110f78c8",
       "title": "Software Intern Engineer for Crypto and Cross Domain Solutions",
@@ -71,7 +87,7 @@
     },
     {
       "id": "3728c38c-ef5d-483f-9e06-e858f9241fda",
-      "title": "Backend and AI Agent Development Intern / 后端及AI Agent 开发实习生",
+      "title": "Backend and AI Agent Development Intern",
       "company": "Bybit",
       "companyDomain": "bybit.com",
       "location": "Hong Kong SAR",
