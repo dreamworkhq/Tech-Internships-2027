@@ -2,7 +2,7 @@
 
 [← International index](../INTERNATIONAL.md) · [US internships](../README.md) · [Business internships](../BUSINESS.md) · [Crypto internships](../CRYPTO.md)
 
-**21 currently open roles** · Updated **2026-12-15**
+**21 currently open roles** · Updated **2026-12-16**
 
 These roles are grouped by their posted work location. Check each listing for work authorization, visa, and relocation requirements.
 
@@ -15,8 +15,9 @@ These roles are grouped by their posted work location. Check each listing for wo
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
+| **[Bosch](https://www.dreamworkhq.com/c/bosch.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Internship 2027, R&D Engineering Design, Power Solutions (PS-GH/ENG1-TH)](https://www.dreamworkhq.com/job/12cebf07-7baa-4196-92e3-a9354dfdbad4?utm_source=github&utm_campaign=gh-tech-internships) | Hemaraj Eastern Seaboard Industrial Estate,… |  | 0d |
 | **[Bosch](https://www.dreamworkhq.com/c/bosch.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Internship 2027,PS-GH/ENG5-TH Test & Software Engineer (R&D Engineering…](https://www.dreamworkhq.com/job/b0e20916-29b1-4a63-b797-434979fd8601?utm_source=github&utm_campaign=gh-tech-internships) | Hemaraj Eastern Seaboard Industrial Estate,… |  | 5d |
-| **[Sertis](https://www.dreamworkhq.com/c/sertiscorp.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Software Engineer Intern](https://www.dreamworkhq.com/job/cd2995d8-87ac-4829-b66c-6d666d5bd5ba?utm_source=github&utm_campaign=gh-tech-internships) | Bangkok, Bangkok Metropolis, Thailand |  | 10d |
+| **[Sertis](https://www.dreamworkhq.com/c/sertiscorp.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Software Engineer Intern](https://www.dreamworkhq.com/job/cd2995d8-87ac-4829-b66c-6d666d5bd5ba?utm_source=github&utm_campaign=gh-tech-internships) | Bangkok, Bangkok Metropolis, Thailand |  | 11d |
 | **[Agoda](https://www.dreamworkhq.com/c/agoda.com?utm_source=github&utm_campaign=gh-tech-internships)** | [\[Summer Internship 2027\] Full-stack Internship BKK](https://www.dreamworkhq.com/job/3dcabdcc-bc7d-4412-9a5f-0c7b5c328639?utm_source=github&utm_campaign=gh-tech-internships) | Bangkok based |  | 1mo |
 | **[Agoda](https://www.dreamworkhq.com/c/agoda.com?utm_source=github&utm_campaign=gh-tech-internships)** | [\[Summer Internship 2027\] Data Platform Intern, Devops](https://www.dreamworkhq.com/job/58737944-a2b0-4e2e-8861-7adfc478e840?utm_source=github&utm_campaign=gh-tech-internships) | Bangkok based |  | 1mo |
 | **[Agoda](https://www.dreamworkhq.com/c/agoda.com?utm_source=github&utm_campaign=gh-tech-internships)** | [\[Summer Internship 2027\] Supply Full-stack Internship BKK](https://www.dreamworkhq.com/job/78504a00-dccd-4673-b90b-ecc2f724c432?utm_source=github&utm_campaign=gh-tech-internships) | Bangkok based |  | 1mo |
@@ -27,7 +28,6 @@ These roles are grouped by their posted work location. Check each listing for wo
 | **[Agoda](https://www.dreamworkhq.com/c/agoda.com?utm_source=github&utm_campaign=gh-tech-internships)** | [\[Cooperative Internship 2027\] Data Internship BKK](https://www.dreamworkhq.com/job/b810c8f1-4b0f-485f-8f33-6f7c2035b999?utm_source=github&utm_campaign=gh-tech-internships) | Bangkok based |  | 1mo |
 | **[Agoda](https://www.dreamworkhq.com/c/agoda.com?utm_source=github&utm_campaign=gh-tech-internships)** | [\[Cooperative Internship 2027\] Data Platform Intern, Devops](https://www.dreamworkhq.com/job/d5a1f830-3864-4646-ae42-542f484a8cb0?utm_source=github&utm_campaign=gh-tech-internships) | Bangkok based |  | 1mo |
 | **[Accenture](https://www.dreamworkhq.com/c/accenture.com?utm_source=github&utm_campaign=gh-tech-internships)** | [\[IT One\] SAP HR-Payroll (Internship)](https://www.dreamworkhq.com/job/a22d3536-9c74-4e0b-87b4-11cc94de0169?utm_source=github&utm_campaign=gh-tech-internships) | Bangkok, Tipco Tower |  | 1mo |
-| **[Western Digital](https://www.dreamworkhq.com/c/westerndigital.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Intern - Technologist, Hardware Development Engineering (Studying Ph.D …](https://www.dreamworkhq.com/job/870f3af3-f847-491c-a62f-03ff510c9fce?utm_source=github&utm_campaign=gh-tech-internships) | BangPa-in, PHRA NAKHON SI AYUTTHAYA, Thaila… |  | 3mo |
 | **[Bosch](https://www.dreamworkhq.com/c/bosch.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Internship 2026, Product Quality Management, Power Solutions (PS/QMM1.1…](https://www.dreamworkhq.com/job/0ec3c237-ee71-4a68-93ea-0d2ebf251bf2?utm_source=github&utm_campaign=gh-tech-internships) | Hemaraj Eastern Seaboard Industrial Estate,… |  | 6mo |
 | **[Bosch](https://www.dreamworkhq.com/c/bosch.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Internship 2026, Product Quality Management, Power Solutions (PS/QMM1.2…](https://www.dreamworkhq.com/job/60e734b3-55ab-4b6e-9a8c-e4bd20443c1a?utm_source=github&utm_campaign=gh-tech-internships) | Hemaraj Eastern Seaboard Industrial Estate,… |  | 6mo |
 | **[Bosch](https://www.dreamworkhq.com/c/bosch.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Internship 2026, Data Analyst Engineer, Power Solutions (HmjP/TEF4)](https://www.dreamworkhq.com/job/8887900d-6e07-42fe-b06a-b6c403c289c7?utm_source=github&utm_campaign=gh-tech-internships) | Hemaraj Eastern Seaboard Industrial Estate,… |  | 6mo |

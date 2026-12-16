@@ -2,7 +2,7 @@
 
 [← International index](../INTERNATIONAL.md) · [US internships](../README.md) · [Business internships](../BUSINESS.md) · [Crypto internships](../CRYPTO.md)
 
-**9 currently open roles** · Updated **2026-12-15**
+**9 currently open roles** · Updated **2026-12-16**
 
 These roles are grouped by their posted work location. Check each listing for work authorization, visa, and relocation requirements.
 
@@ -14,7 +14,7 @@ These roles are grouped by their posted work location. Check each listing for wo
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **[Go To Group](https://www.dreamworkhq.com/c/gotocompany.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Data Scientist Intern - KYC](https://www.dreamworkhq.com/job/b64d8563-618d-4caa-b64a-3fd9773a33cf?utm_source=github&utm_campaign=gh-tech-internships) | Jakarta |  | 10d |
+| **[Go To Group](https://www.dreamworkhq.com/c/gotocompany.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Data Scientist Intern - KYC](https://www.dreamworkhq.com/job/b64d8563-618d-4caa-b64a-3fd9773a33cf?utm_source=github&utm_campaign=gh-tech-internships) | Jakarta |  | 11d |
 | **[Amazon](https://www.dreamworkhq.com/c/amazon.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Critical Infrastructure Engineer Intern, Fielding Engineering](https://www.dreamworkhq.com/job/ed7ffaa0-c10e-4112-bd75-1eae10e20596?utm_source=github&utm_campaign=gh-tech-internships) | ID, Jakarta |  | 15d |
 | **[Siloam Hospitals Group](https://www.dreamworkhq.com/c/siloamhospitals.com?utm_source=github&utm_campaign=gh-tech-internships)** | [\[Internship\] Graphic Designer](https://www.dreamworkhq.com/job/ae3c687c-51ff-43f1-af3a-2e3f1554e60d?utm_source=github&utm_campaign=gh-tech-internships) | Depok, West Java, Indonesia |  | 19d |
 | **[Carousell Group](https://www.dreamworkhq.com/c/carousell.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Product Management Intern](https://www.dreamworkhq.com/job/9670e2de-df7b-45ac-b5a1-22d3c422b06d?utm_source=github&utm_campaign=gh-tech-internships) | Remote (Kebonjeruk, Jakarta, Indonesia) |  | 19d |
