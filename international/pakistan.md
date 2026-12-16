@@ -14,6 +14,6 @@ These roles are grouped by their posted work location. Check each listing for wo
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **[ImagineArt](https://www.dreamworkhq.com/c/imagineart.ai?utm_source=github&utm_campaign=gh-tech-internships)** | [Product Intern](https://www.dreamworkhq.com/job/9ef08f89-2c11-4b94-aed7-bd96a81399b7?utm_source=github&utm_campaign=gh-tech-internships) | Islamabad |  | 14d |
+| **[ImagineArt](https://www.dreamworkhq.com/c/imagineart.ai?utm_source=github&utm_campaign=gh-tech-internships)** | [Product Intern](https://www.dreamworkhq.com/job/9ef08f89-2c11-4b94-aed7-bd96a81399b7?utm_source=github&utm_campaign=gh-tech-internships) | Islamabad |  | 15d |
 
 <!-- TABLE_END -->

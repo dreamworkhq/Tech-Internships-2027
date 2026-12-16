@@ -2,32 +2,34 @@
 
 [← International index](../INTERNATIONAL.md) · [US internships](../README.md) · [Business internships](../BUSINESS.md) · [Crypto internships](../CRYPTO.md)
 
-**38 currently open roles** · Updated **2026-12-16**
+**40 currently open roles** · Updated **2026-12-16**
 
 These roles are grouped by their posted work location. Check each listing for work authorization, visa, and relocation requirements.
 
-- [Engineering](#engineering-30) · 30 roles
+- [Engineering](#engineering-32) · 32 roles
 - [Data Science](#data-science-5) · 5 roles
 - [Other](#other-3) · 3 roles
 
 <!-- TABLE_START (auto-generated: do not edit by hand; edits are overwritten daily) -->
 
-### Engineering (30)
+### Engineering (32)
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
+| **[Hitachi](https://www.dreamworkhq.com/c/hitachi.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Internship - FPGA Developer](https://www.dreamworkhq.com/job/9b5ea5d4-6512-403b-a585-f42d383b44c6?utm_source=github&utm_campaign=gh-tech-internships) | Krakow, Lesser Poland, Poland (Hybrid) |  | 0d |
+| **[Motorola Solutions](https://www.dreamworkhq.com/c/motorolasolutions.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Intern Frontend Developer](https://www.dreamworkhq.com/job/49197f8c-eb2d-4e47-923a-d2db886cfa1c?utm_source=github&utm_campaign=gh-tech-internships) | Krakow, Poland |  | 0d |
 | **[Snowflake](https://www.dreamworkhq.com/c/snowflake.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Applied AI Intern - Warsaw 2027](https://www.dreamworkhq.com/job/858ed7e3-c281-42dc-ab7e-e8cc03a74eee?utm_source=github&utm_campaign=gh-tech-internships) | PL-Warsaw-Lixa C |  | 0d |
-| **[Intel](https://www.dreamworkhq.com/c/intel.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Software Engineering Intern](https://www.dreamworkhq.com/job/0d0c844f-8d32-48c6-9ad0-66ff60460c58?utm_source=github&utm_campaign=gh-tech-internships) | Poland, Gdansk (Hybrid) |  | 0d |
-| **[Motorola Solutions](https://www.dreamworkhq.com/c/motorolasolutions.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Intern Software Developer (React/JS)](https://www.dreamworkhq.com/job/b4238e47-3ae0-4834-a25d-ef1dd3feec3b?utm_source=github&utm_campaign=gh-tech-internships) | Krakow, Poland |  | 1d |
+| **[Intel](https://www.dreamworkhq.com/c/intel.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Software Engineering Intern](https://www.dreamworkhq.com/job/0d0c844f-8d32-48c6-9ad0-66ff60460c58?utm_source=github&utm_campaign=gh-tech-internships) | Poland, Gdansk (Hybrid) |  | 1d |
+| **[Motorola Solutions](https://www.dreamworkhq.com/c/motorolasolutions.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Intern Software Developer (React/JS)](https://www.dreamworkhq.com/job/b4238e47-3ae0-4834-a25d-ef1dd3feec3b?utm_source=github&utm_campaign=gh-tech-internships) | Krakow, Poland |  | 2d |
 | **[Asana](https://www.dreamworkhq.com/c/asana.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Software Engineer Intern](https://www.dreamworkhq.com/job/163e538c-da53-42da-8f60-27991f328f8f?utm_source=github&utm_campaign=gh-tech-internships) | Warsaw (Hybrid) | $59K | 5d |
-| **[Nvidia](https://www.dreamworkhq.com/c/nvidia.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Deep Learning Algorithm Engineering Intern - 2027](https://www.dreamworkhq.com/job/2a3d1e16-4404-4bea-b716-5e4d2a415735?utm_source=github&utm_campaign=gh-tech-internships) | Poland, Warsaw; Poland, Remote | $34K–$59K | 5d |
-| **[Aptiv](https://www.dreamworkhq.com/c/aptiv.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Engineering Intern - Product Engineering](https://www.dreamworkhq.com/job/cb1da44a-82c0-4ce4-9114-e3e98a5d87e5?utm_source=github&utm_campaign=gh-tech-internships) | Krakow, Poland |  | 8d |
-| **[Accenture](https://www.dreamworkhq.com/c/accenture.com?utm_source=github&utm_campaign=gh-tech-internships)** | [KMP Developer Internship Program (She/He/They)](https://www.dreamworkhq.com/job/04f75e7c-3be9-4232-bd78-f69afe238ee5?utm_source=github&utm_campaign=gh-tech-internships) | Warsaw (Hybrid) |  | 12d |
-| **[Graphcore](https://www.dreamworkhq.com/c/graphcore.ai?utm_source=github&utm_campaign=gh-tech-internships)** | [Cloud Software Engineering Intern](https://www.dreamworkhq.com/job/d7e84145-4d7f-4ae8-9d6c-8674427fe391?utm_source=github&utm_campaign=gh-tech-internships) | Gdańsk, Pomeranian Voivodeship, Poland | $29K | 13d |
-| **[Accenture](https://www.dreamworkhq.com/c/accenture.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Software Engineer (C++) Internship Program (She/He/They)](https://www.dreamworkhq.com/job/b50ecbf7-6a69-4ef8-99d3-36a5a11ac52b?utm_source=github&utm_campaign=gh-tech-internships) | Warsaw (Hybrid) |  | 15d |
-| **[Intel](https://www.dreamworkhq.com/c/intel.com?utm_source=github&utm_campaign=gh-tech-internships)** | [System Software Engineering Intern](https://www.dreamworkhq.com/job/074974fc-f0d3-47c9-8ab0-2da3da4a6835?utm_source=github&utm_campaign=gh-tech-internships) | Poland, Gdansk (Hybrid) |  | 20d |
-| **[Accenture](https://www.dreamworkhq.com/c/accenture.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Software Testing Internship Program (She/He/They)](https://www.dreamworkhq.com/job/a7a1d1e7-c281-4008-aeab-08d99dca5b85?utm_source=github&utm_campaign=gh-tech-internships) | Lodz (Hybrid) |  | 25d |
-| **[Intel](https://www.dreamworkhq.com/c/intel.com?utm_source=github&utm_campaign=gh-tech-internships)** | [AI Software Development Intern](https://www.dreamworkhq.com/job/8cafbb7e-d1e3-4563-ba82-dddfd4ee00e9?utm_source=github&utm_campaign=gh-tech-internships) | Poland, Gdansk (Hybrid) |  | 27d |
+| **[Nvidia](https://www.dreamworkhq.com/c/nvidia.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Deep Learning Algorithm Engineering Intern - 2027](https://www.dreamworkhq.com/job/2a3d1e16-4404-4bea-b716-5e4d2a415735?utm_source=github&utm_campaign=gh-tech-internships) | Poland, Warsaw; Poland, Remote | $34K–$59K | 6d |
+| **[Aptiv](https://www.dreamworkhq.com/c/aptiv.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Engineering Intern - Product Engineering](https://www.dreamworkhq.com/job/cb1da44a-82c0-4ce4-9114-e3e98a5d87e5?utm_source=github&utm_campaign=gh-tech-internships) | Krakow, Poland |  | 9d |
+| **[Accenture](https://www.dreamworkhq.com/c/accenture.com?utm_source=github&utm_campaign=gh-tech-internships)** | [KMP Developer Internship Program (She/He/They)](https://www.dreamworkhq.com/job/04f75e7c-3be9-4232-bd78-f69afe238ee5?utm_source=github&utm_campaign=gh-tech-internships) | Warsaw (Hybrid) |  | 13d |
+| **[Graphcore](https://www.dreamworkhq.com/c/graphcore.ai?utm_source=github&utm_campaign=gh-tech-internships)** | [Cloud Software Engineering Intern](https://www.dreamworkhq.com/job/d7e84145-4d7f-4ae8-9d6c-8674427fe391?utm_source=github&utm_campaign=gh-tech-internships) | Gdańsk, Pomeranian Voivodeship, Poland | $29K | 14d |
+| **[Accenture](https://www.dreamworkhq.com/c/accenture.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Software Engineer (C++) Internship Program (She/He/They)](https://www.dreamworkhq.com/job/b50ecbf7-6a69-4ef8-99d3-36a5a11ac52b?utm_source=github&utm_campaign=gh-tech-internships) | Warsaw (Hybrid) |  | 16d |
+| **[Intel](https://www.dreamworkhq.com/c/intel.com?utm_source=github&utm_campaign=gh-tech-internships)** | [System Software Engineering Intern](https://www.dreamworkhq.com/job/074974fc-f0d3-47c9-8ab0-2da3da4a6835?utm_source=github&utm_campaign=gh-tech-internships) | Poland, Gdansk (Hybrid) |  | 21d |
+| **[Accenture](https://www.dreamworkhq.com/c/accenture.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Software Testing Internship Program (She/He/They)](https://www.dreamworkhq.com/job/a7a1d1e7-c281-4008-aeab-08d99dca5b85?utm_source=github&utm_campaign=gh-tech-internships) | Lodz (Hybrid) |  | 26d |
+| **[Intel](https://www.dreamworkhq.com/c/intel.com?utm_source=github&utm_campaign=gh-tech-internships)** | [AI Software Development Intern](https://www.dreamworkhq.com/job/8cafbb7e-d1e3-4563-ba82-dddfd4ee00e9?utm_source=github&utm_campaign=gh-tech-internships) | Poland, Gdansk (Hybrid) |  | 28d |
 | **[Visa](https://www.dreamworkhq.com/c/visa.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Software Engineer Intern](https://www.dreamworkhq.com/job/bb6a6d5c-ee41-4316-a04c-69b64431afa6?utm_source=github&utm_campaign=gh-tech-internships) | PL - Warsaw, Poland (Hybrid) | $31K | 28d |
 | **[Snowflake](https://www.dreamworkhq.com/c/snowflake.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Software Engineering Intern – Developer Platform (Warsaw, Summer 2027)](https://www.dreamworkhq.com/job/811da574-5d29-4bb4-ac4e-f90d833d8097?utm_source=github&utm_campaign=gh-tech-internships) | PL-Warsaw-Lixa C |  | 1mo |
 | **[Snowflake](https://www.dreamworkhq.com/c/snowflake.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Software Engineering Intern – Data Ingestion & Platform Infrastructure …](https://www.dreamworkhq.com/job/f94fbe2a-d22e-4195-b4f8-3d212aac91d8?utm_source=github&utm_campaign=gh-tech-internships) | PL-Warsaw-Lixa C |  | 1mo |
@@ -52,16 +54,16 @@ These roles are grouped by their posted work location. Check each listing for wo
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
 | **[Euroclear](https://www.dreamworkhq.com/c/euroclear.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Internship - AI and Automation in Internal Audit](https://www.dreamworkhq.com/job/bde5e25f-5d4e-4b67-af6a-ea417548cc48?utm_source=github&utm_campaign=gh-tech-internships) | Poland (Hybrid) |  | 7d |
-| **[Accenture](https://www.dreamworkhq.com/c/accenture.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Data & AI Internship Program (She/He/They)](https://www.dreamworkhq.com/job/53762b4d-3ffc-43e5-99ad-7550c2b084f6?utm_source=github&utm_campaign=gh-tech-internships) | Warsaw |  | 12d |
-| **[Accenture](https://www.dreamworkhq.com/c/accenture.com?utm_source=github&utm_campaign=gh-tech-internships)** | [BI Internship Program (She/He/They)](https://www.dreamworkhq.com/job/108b0491-42ad-4b0e-8405-81ff8dc2c078?utm_source=github&utm_campaign=gh-tech-internships) | Warsaw (Hybrid) |  | 14d |
-| **[Beiersdorf](https://www.dreamworkhq.com/c/beiersdorf.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Intern - Analytics Department](https://www.dreamworkhq.com/job/5d3c4c4a-1e56-4dcf-8fb7-2bb9e50c06b8?utm_source=github&utm_campaign=gh-tech-internships) | Poznan, Poland |  | 19d |
+| **[Accenture](https://www.dreamworkhq.com/c/accenture.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Data & AI Internship Program (She/He/They)](https://www.dreamworkhq.com/job/53762b4d-3ffc-43e5-99ad-7550c2b084f6?utm_source=github&utm_campaign=gh-tech-internships) | Warsaw |  | 13d |
+| **[Accenture](https://www.dreamworkhq.com/c/accenture.com?utm_source=github&utm_campaign=gh-tech-internships)** | [BI Internship Program (She/He/They)](https://www.dreamworkhq.com/job/108b0491-42ad-4b0e-8405-81ff8dc2c078?utm_source=github&utm_campaign=gh-tech-internships) | Warsaw (Hybrid) |  | 15d |
+| **[Beiersdorf](https://www.dreamworkhq.com/c/beiersdorf.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Intern - Analytics Department](https://www.dreamworkhq.com/job/5d3c4c4a-1e56-4dcf-8fb7-2bb9e50c06b8?utm_source=github&utm_campaign=gh-tech-internships) | Poznan, Poland |  | 20d |
 | **[Google](https://www.dreamworkhq.com/c/google.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Data Science PhD Intern, 2027](https://www.dreamworkhq.com/job/b8169f8d-ac92-43aa-8afd-01e51880e1f1?utm_source=github&utm_campaign=gh-tech-internships) | Warsaw, Poland | $48K | 3mo |
 
 ### Other (3)
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **[Aerospace](https://www.dreamworkhq.com/c/aerospace.org?utm_source=github&utm_campaign=gh-tech-internships)** | [Masters Intern - Product Security Assurance Tester m/f/d](https://www.dreamworkhq.com/job/dd1c8b17-a255-44e0-a8f6-783e20348388?utm_source=github&utm_campaign=gh-tech-internships) | Krakow, Malopolskie, Poland (Hybrid) |  | 26d |
+| **[Aerospace](https://www.dreamworkhq.com/c/aerospace.org?utm_source=github&utm_campaign=gh-tech-internships)** | [Masters Intern - Product Security Assurance Tester m/f/d](https://www.dreamworkhq.com/job/dd1c8b17-a255-44e0-a8f6-783e20348388?utm_source=github&utm_campaign=gh-tech-internships) | Krakow, Malopolskie, Poland (Hybrid) |  | 27d |
 | **[Amazon](https://www.dreamworkhq.com/c/amazon.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Product Manager Intern - Poland](https://www.dreamworkhq.com/job/d5fdd603-a985-4062-b830-6bf14c2f53b9?utm_source=github&utm_campaign=gh-tech-internships) | PL, Warsaw |  | 1mo |
 | **[Masterborn 2](https://www.dreamworkhq.com/c/masterborn.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Intern Product Owner - Join our Product Squad!](https://www.dreamworkhq.com/job/c6605801-14a0-410c-b71d-4a405de9295d?utm_source=github&utm_campaign=gh-tech-internships) | Remote |  | 3mo |
 

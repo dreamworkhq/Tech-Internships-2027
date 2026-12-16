@@ -26,7 +26,7 @@ These roles are grouped by their posted work location. Check each listing for wo
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **[Zoyi](https://www.dreamworkhq.com/c/channeltalk.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Security Engineer Intern](https://www.dreamworkhq.com/job/d94e2de8-6dc5-4185-b479-ccf566987ea0?utm_source=github&utm_campaign=gh-tech-internships) | Gangnam District, Seoul | $35K | 21d |
+| **[Zoyi](https://www.dreamworkhq.com/c/channeltalk.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Security Engineer Intern](https://www.dreamworkhq.com/job/d94e2de8-6dc5-4185-b479-ccf566987ea0?utm_source=github&utm_campaign=gh-tech-internships) | Gangnam District, Seoul | $35K | 22d |
 | **[Sendbird](https://www.dreamworkhq.com/c/delight.ai?utm_source=github&utm_campaign=gh-tech-internships)** | [Forward Deployed Product Manager, Intern](https://www.dreamworkhq.com/job/d9772481-695b-4989-a5f1-dbe37b353f98?utm_source=github&utm_campaign=gh-tech-internships) | Seoul, South Korea |  | 6mo |
 
 <!-- TABLE_END -->

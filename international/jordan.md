@@ -14,6 +14,6 @@ These roles are grouped by their posted work location. Check each listing for wo
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **[Amazon](https://www.dreamworkhq.com/c/amazon.com?utm_source=github&utm_campaign=gh-tech-internships)** | [2027 Software Dev Engineer Intern - Amman, Jordan](https://www.dreamworkhq.com/job/29f4111e-7330-4919-913f-bf2528410a17?utm_source=github&utm_campaign=gh-tech-internships) | JO, Amman |  | 0d |
+| **[Amazon](https://www.dreamworkhq.com/c/amazon.com?utm_source=github&utm_campaign=gh-tech-internships)** | [2027 Software Dev Engineer Intern - Amman, Jordan](https://www.dreamworkhq.com/job/29f4111e-7330-4919-913f-bf2528410a17?utm_source=github&utm_campaign=gh-tech-internships) | JO, Amman |  | 1d |
 
 <!-- TABLE_END -->
