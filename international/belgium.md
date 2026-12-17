@@ -2,7 +2,7 @@
 
 [← International index](../INTERNATIONAL.md) · [US internships](../README.md) · [Business internships](../BUSINESS.md) · [Crypto internships](../CRYPTO.md)
 
-**21 currently open roles** · Updated **2026-12-16**
+**21 currently open roles** · Updated **2026-12-17**
 
 These roles are grouped by their posted work location. Check each listing for work authorization, visa, and relocation requirements.
 
@@ -16,7 +16,7 @@ These roles are grouped by their posted work location. Check each listing for wo
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **[Accenture](https://www.dreamworkhq.com/c/accenture.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Internship - Intelligent Infrastructure Services](https://www.dreamworkhq.com/job/17c348c8-8f35-4634-8928-a591572eb0d3?utm_source=github&utm_campaign=gh-tech-internships) | Brussels |  | 8d |
+| **[Accenture](https://www.dreamworkhq.com/c/accenture.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Internship - Intelligent Infrastructure Services](https://www.dreamworkhq.com/job/17c348c8-8f35-4634-8928-a591572eb0d3?utm_source=github&utm_campaign=gh-tech-internships) | Brussels |  | 9d |
 | **[Keysight](https://www.dreamworkhq.com/c/keysight.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Digital ASIC Design & DSP Internship](https://www.dreamworkhq.com/job/cdf3a2ad-34a1-49cd-93d2-6496ce97cc65?utm_source=github&utm_campaign=gh-tech-internships) | Leuven, Leuven, Belgium |  | 28d |
 | **[Keysight](https://www.dreamworkhq.com/c/keysight.com?utm_source=github&utm_campaign=gh-tech-internships)** | [R&D Software Engineer C++/Python Internship](https://www.dreamworkhq.com/job/a47c3be4-0309-4724-8779-cbe3e2bf5612?utm_source=github&utm_campaign=gh-tech-internships) | Gent, West Vlaanderen, Belgium |  | 29d |
 | **[SQLI1](https://www.dreamworkhq.com/c/sqli.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Software Testing & QA Internship](https://www.dreamworkhq.com/job/690f4534-09ad-4354-82a5-bdf103a4a3ee?utm_source=github&utm_campaign=gh-tech-internships) | Diepenbeek, Vlaanderen, Belgium |  | 1mo |
@@ -33,7 +33,7 @@ These roles are grouped by their posted work location. Check each listing for wo
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **[Ogilvyuk](https://www.dreamworkhq.com/c/ogilvy.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Intelligence Internship Opportunity](https://www.dreamworkhq.com/job/e16c3f9d-c514-45bf-b325-dbdb452073d3?utm_source=github&utm_campaign=gh-tech-internships) | Brussels, Belgium |  | 20d |
+| **[Ogilvyuk](https://www.dreamworkhq.com/c/ogilvy.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Intelligence Internship Opportunity](https://www.dreamworkhq.com/job/e16c3f9d-c514-45bf-b325-dbdb452073d3?utm_source=github&utm_campaign=gh-tech-internships) | Brussels, Belgium |  | 21d |
 | **[Sanofi](https://www.dreamworkhq.com/c/sanofi.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Data Visualization & Process Tooling Intern](https://www.dreamworkhq.com/job/f836a92e-3c39-4b57-9175-5e4fe44fc519?utm_source=github&utm_campaign=gh-tech-internships) | Gent |  | 22d |
 | **[Jj](https://www.dreamworkhq.com/c/jnj.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Internship - Integrated Data Analytics and Reporting](https://www.dreamworkhq.com/job/c307e854-4bdf-4a63-9332-c5925d11474b?utm_source=github&utm_campaign=gh-tech-internships) | Beerse, Antwerp, Belgium (Hybrid) |  | 1mo |
 | **[Match Group](https://www.dreamworkhq.com/c/mtch.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Data Science Internship](https://www.dreamworkhq.com/job/eac74fc3-d419-4b8a-bb1d-648f55f8bcb0?utm_source=github&utm_campaign=gh-tech-internships) | Ghent, Belgium (Hybrid) |  | 1mo |
@@ -44,7 +44,7 @@ These roles are grouped by their posted work location. Check each listing for wo
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **[ICSGBLCOR](https://www.dreamworkhq.com/c/ing.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Design & Research - Internship](https://www.dreamworkhq.com/job/29e79b19-10ec-48ef-a8d6-01674393bf75?utm_source=github&utm_campaign=gh-tech-internships) | Bruxelles Avenue Marnix (ING) (Hybrid) |  | 7d |
+| **[ICSGBLCOR](https://www.dreamworkhq.com/c/ing.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Design & Research - Internship](https://www.dreamworkhq.com/job/29e79b19-10ec-48ef-a8d6-01674393bf75?utm_source=github&utm_campaign=gh-tech-internships) | Bruxelles Avenue Marnix (ING) (Hybrid) |  | 8d |
 | **[Match Group](https://www.dreamworkhq.com/c/mtch.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Product Design Internship](https://www.dreamworkhq.com/job/ef705ef5-43cf-4d72-a9e4-46c67863baea?utm_source=github&utm_campaign=gh-tech-internships) | Ghent, Belgium |  | 1mo |
 | **[Match Group](https://www.dreamworkhq.com/c/mtch.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Product Internship](https://www.dreamworkhq.com/job/64c0e771-d785-41be-9474-7312e26212f2?utm_source=github&utm_campaign=gh-tech-internships) | Ghent, Belgium |  | 1mo |
 
