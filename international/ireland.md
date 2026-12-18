@@ -2,7 +2,7 @@
 
 [← International index](../INTERNATIONAL.md) · [US internships](../README.md) · [Business internships](../BUSINESS.md) · [Crypto internships](../CRYPTO.md)
 
-**18 currently open roles** · Updated **2026-12-17**
+**18 currently open roles** · Updated **2026-12-18**
 
 These roles are grouped by their posted work location. Check each listing for work authorization, visa, and relocation requirements.
 
@@ -15,10 +15,10 @@ These roles are grouped by their posted work location. Check each listing for wo
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **[eBay](https://www.dreamworkhq.com/c/ebay.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Intern SWE, Cloud DB & Storage](https://www.dreamworkhq.com/job/09ab2b5a-6ee9-4439-ba9e-f75c30300c22?utm_source=github&utm_campaign=gh-tech-internships) | Dublin (Hybrid) |  | 1d |
-| **[The Citco Group Limited](https://www.dreamworkhq.com/c/citco.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Fullstack Python Intern](https://www.dreamworkhq.com/job/56f97cf8-80af-4999-b006-e5954d64f232?utm_source=github&utm_campaign=gh-tech-internships) | Dublin, Co. Dublin, Ireland |  | 1d |
-| **[Intel](https://www.dreamworkhq.com/c/intel.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Software Solutions Eng Intern](https://www.dreamworkhq.com/job/a1b6d6b5-5968-40b5-a535-2305dea32cd1?utm_source=github&utm_campaign=gh-tech-internships) | Ireland, Leixlip | $40K | 14d |
-| **[Globalizationpartners](https://www.dreamworkhq.com/c/globalizationpartners.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Software Engineering Intern (6-Month Placement: January – June 2027)](https://www.dreamworkhq.com/job/408e60f4-07a6-4d39-afe0-46aa56ee221d?utm_source=github&utm_campaign=gh-tech-internships) | Remote (Ireland (Remote-First)) |  | 22d |
+| **[eBay](https://www.dreamworkhq.com/c/ebay.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Intern SWE, Cloud DB & Storage](https://www.dreamworkhq.com/job/09ab2b5a-6ee9-4439-ba9e-f75c30300c22?utm_source=github&utm_campaign=gh-tech-internships) | Dublin (Hybrid) |  | 2d |
+| **[The Citco Group Limited](https://www.dreamworkhq.com/c/citco.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Fullstack Python Intern](https://www.dreamworkhq.com/job/56f97cf8-80af-4999-b006-e5954d64f232?utm_source=github&utm_campaign=gh-tech-internships) | Dublin, Co. Dublin, Ireland |  | 2d |
+| **[Intel](https://www.dreamworkhq.com/c/intel.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Software Solutions Eng Intern](https://www.dreamworkhq.com/job/a1b6d6b5-5968-40b5-a535-2305dea32cd1?utm_source=github&utm_campaign=gh-tech-internships) | Ireland, Leixlip | $40K | 15d |
+| **[Globalizationpartners](https://www.dreamworkhq.com/c/globalizationpartners.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Software Engineering Intern (6-Month Placement: January – June 2027)](https://www.dreamworkhq.com/job/408e60f4-07a6-4d39-afe0-46aa56ee221d?utm_source=github&utm_campaign=gh-tech-internships) | Remote (Ireland (Remote-First)) |  | 23d |
 | **[Apple](https://www.dreamworkhq.com/c/apple.com?utm_source=github&utm_campaign=gh-tech-internships)** | [QA Automation Test Engineering Intern - Dublin, Ireland](https://www.dreamworkhq.com/job/d8ff7525-9d2b-4581-86d6-e44bf837a7b9?utm_source=github&utm_campaign=gh-tech-internships) | Dublin (Hybrid) |  | 1mo |
 | **[MongoDB](https://www.dreamworkhq.com/c/mongodb.com?utm_source=github&utm_campaign=gh-tech-internships)** | [2027 - Summer Software Engineer Intern, Dublin](https://www.dreamworkhq.com/job/61480caa-e06b-45d3-bb27-8020c12358e8?utm_source=github&utm_campaign=gh-tech-internships) | Dublin (Hybrid) |  | 1mo |
 | **[Amazon](https://www.dreamworkhq.com/c/amazon.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Data Center Infra Engineer - 2027 Internship, Logistics Team](https://www.dreamworkhq.com/job/a81a61be-a517-42d3-81e1-c102cd22486d?utm_source=github&utm_campaign=gh-tech-internships) | IE, D, Dublin |  | 2mo |
@@ -34,7 +34,7 @@ These roles are grouped by their posted work location. Check each listing for wo
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
 | **[Global Campus](https://www.dreamworkhq.com/c/globalcampus.sdsu.edu?utm_source=github&utm_campaign=gh-tech-internships)** | [2027 Cyber (Tech Consulting) Summer Internship- Cork](https://www.dreamworkhq.com/job/532921b2-cac1-4fdf-a4db-4f0c23e0923b?utm_source=github&utm_campaign=gh-tech-internships) | Cork |  | 16d |
-| **[Amazon](https://www.dreamworkhq.com/c/amazon.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Sr. Product Mgr - Tech Intern (Dublin)](https://www.dreamworkhq.com/job/9d58261c-244f-492f-b074-1704e1a53109?utm_source=github&utm_campaign=gh-tech-internships) | IE, D, Dublin |  | 29d |
+| **[Amazon](https://www.dreamworkhq.com/c/amazon.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Sr. Product Mgr - Tech Intern (Dublin)](https://www.dreamworkhq.com/job/9d58261c-244f-492f-b074-1704e1a53109?utm_source=github&utm_campaign=gh-tech-internships) | IE, D, Dublin |  | 1mo |
 | **[Logitech](https://www.dreamworkhq.com/c/logitech.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Data Science Intern (12-months contract)](https://www.dreamworkhq.com/job/acd54550-8713-4881-a9b1-499fe69f63bd?utm_source=github&utm_campaign=gh-tech-internships) | Cork, Ireland (Hybrid) |  | 1mo |
 | **[Honeywell](https://www.dreamworkhq.com/c/honeywell.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Intern Masters AI (m/f/d)](https://www.dreamworkhq.com/job/3eb5ba9d-9e09-4bdc-9b42-61a86cf20b88?utm_source=github&utm_campaign=gh-tech-internships) | Dublin, Co. Dublin, Ireland |  | 1mo |
 | **[Amazon](https://www.dreamworkhq.com/c/amazon.com?utm_source=github&utm_campaign=gh-tech-internships)** | [(Physical) Security Specialist Intern - 2027 Internship, DUB West](https://www.dreamworkhq.com/job/cfe3bac9-3bc3-48a4-853f-a8c556c8becc?utm_source=github&utm_campaign=gh-tech-internships) | IE, Dublin |  | 2mo |

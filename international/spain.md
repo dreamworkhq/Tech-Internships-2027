@@ -2,28 +2,29 @@
 
 [← International index](../INTERNATIONAL.md) · [US internships](../README.md) · [Business internships](../BUSINESS.md) · [Crypto internships](../CRYPTO.md)
 
-**36 currently open roles** · Updated **2026-12-17**
+**38 currently open roles** · Updated **2026-12-18**
 
 These roles are grouped by their posted work location. Check each listing for work authorization, visa, and relocation requirements.
 
-- [Engineering](#engineering-26) · 26 roles
+- [Engineering](#engineering-28) · 28 roles
 - [Data Science](#data-science-7) · 7 roles
 - [Other](#other-3) · 3 roles
 
 <!-- TABLE_START (auto-generated: do not edit by hand; edits are overwritten daily) -->
 
-### Engineering (26)
+### Engineering (28)
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **[Flircareers](https://www.dreamworkhq.com/c/flir.com?utm_source=github&utm_campaign=gh-tech-internships)** | [CAD Design Engineer Intern](https://www.dreamworkhq.com/job/20fe1eff-293b-40c0-9cef-e51474703f33?utm_source=github&utm_campaign=gh-tech-internships) | Spain- Sevilla (TDY) (Hybrid) |  | 0d |
-| **[Geotab](https://www.dreamworkhq.com/c/geotab.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Solutions Engineering Intern - Madrid](https://www.dreamworkhq.com/job/8cce5e3e-3456-4fc0-90af-14c918b7f014?utm_source=github&utm_campaign=gh-tech-internships) | Madrid, Spain - Spain (Hybrid) |  | 1d |
-| **[Dow Jones](https://www.dreamworkhq.com/c/dowjones.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Spring 2027 Internship Program - Machine Learning Engineer Intern](https://www.dreamworkhq.com/job/17790478-16ee-428c-800a-3197b1064e60?utm_source=github&utm_campaign=gh-tech-internships) | Spain - Barcelona | $23K | 6d |
-| **[Dow Jones](https://www.dreamworkhq.com/c/dowjones.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Spring 2027 Internship Program - Software Engineering Intern](https://www.dreamworkhq.com/job/65b099e4-de17-4650-848a-6301bc9d4dc4?utm_source=github&utm_campaign=gh-tech-internships) | Spain - Barcelona | $23K | 6d |
-| **[Celonis](https://www.dreamworkhq.com/c/celonis.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Intern AI & Management Consulting (Agentic Customer Journey)](https://www.dreamworkhq.com/job/01fc72f0-1b85-4ab8-8666-fa7a8bf75d88?utm_source=github&utm_campaign=gh-tech-internships) | Madrid, Spain (Hybrid) |  | 14d |
-| **[Esri](https://www.dreamworkhq.com/c/esri.com?utm_source=github&utm_campaign=gh-tech-internships)** | [R&D Internship – Developer Technology](https://www.dreamworkhq.com/job/4651e75d-2998-45e3-ad4e-65113e8eeb39?utm_source=github&utm_campaign=gh-tech-internships) | Barcelona, ES |  | 15d |
-| **[Keysight](https://www.dreamworkhq.com/c/keysight.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Software Engineering Intern – Computer Science R&D](https://www.dreamworkhq.com/job/8956820b-84b8-4635-a0cb-1be6d9b2651a?utm_source=github&utm_campaign=gh-tech-internships) | Malaga, Malaga, Spain |  | 21d |
-| **[Analog Devices](https://www.dreamworkhq.com/c/analog.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Digital Design Engineering​ Intern](https://www.dreamworkhq.com/job/995e4c21-8017-40c6-86b3-8b0e874bed10?utm_source=github&utm_campaign=gh-tech-internships) | Spain, Valencia, Cortes Valencianas |  | 27d |
+| **[Akamai Technologies](https://www.dreamworkhq.com/c/akamai.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Intern - Software Engineering Operations](https://www.dreamworkhq.com/job/0df6bfb5-e055-453e-812a-93e7317b2ba7?utm_source=github&utm_campaign=gh-tech-internships) | Remote (Spain) |  | 0d |
+| **[Flircareers](https://www.dreamworkhq.com/c/flir.com?utm_source=github&utm_campaign=gh-tech-internships)** | [CAD Design Engineer Intern](https://www.dreamworkhq.com/job/20fe1eff-293b-40c0-9cef-e51474703f33?utm_source=github&utm_campaign=gh-tech-internships) | Spain- Sevilla (TDY) (Hybrid) |  | 1d |
+| **[Geotab](https://www.dreamworkhq.com/c/geotab.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Solutions Engineering Intern - Madrid](https://www.dreamworkhq.com/job/8cce5e3e-3456-4fc0-90af-14c918b7f014?utm_source=github&utm_campaign=gh-tech-internships) | Madrid, Spain - Spain (Hybrid) |  | 2d |
+| **[Dow Jones](https://www.dreamworkhq.com/c/dowjones.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Spring 2027 Internship Program - Machine Learning Engineer Intern](https://www.dreamworkhq.com/job/17790478-16ee-428c-800a-3197b1064e60?utm_source=github&utm_campaign=gh-tech-internships) | Spain - Barcelona | $23K | 7d |
+| **[Dow Jones](https://www.dreamworkhq.com/c/dowjones.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Spring 2027 Internship Program - Software Engineering Intern](https://www.dreamworkhq.com/job/65b099e4-de17-4650-848a-6301bc9d4dc4?utm_source=github&utm_campaign=gh-tech-internships) | Spain - Barcelona | $23K | 7d |
+| **[Celonis](https://www.dreamworkhq.com/c/celonis.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Intern AI & Management Consulting (Agentic Customer Journey)](https://www.dreamworkhq.com/job/01fc72f0-1b85-4ab8-8666-fa7a8bf75d88?utm_source=github&utm_campaign=gh-tech-internships) | Madrid, Spain (Hybrid) |  | 15d |
+| **[Esri](https://www.dreamworkhq.com/c/esri.com?utm_source=github&utm_campaign=gh-tech-internships)** | [R&D Internship – Developer Technology](https://www.dreamworkhq.com/job/4651e75d-2998-45e3-ad4e-65113e8eeb39?utm_source=github&utm_campaign=gh-tech-internships) | Barcelona, ES |  | 16d |
+| **[Keysight](https://www.dreamworkhq.com/c/keysight.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Software Engineering Intern – Computer Science R&D](https://www.dreamworkhq.com/job/8956820b-84b8-4635-a0cb-1be6d9b2651a?utm_source=github&utm_campaign=gh-tech-internships) | Malaga, Malaga, Spain |  | 22d |
+| **[Analog Devices](https://www.dreamworkhq.com/c/analog.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Digital Design Engineering​ Intern](https://www.dreamworkhq.com/job/995e4c21-8017-40c6-86b3-8b0e874bed10?utm_source=github&utm_campaign=gh-tech-internships) | Spain, Valencia, Cortes Valencianas |  | 28d |
 | **[Airbus](https://www.dreamworkhq.com/c/airbus.com?utm_source=github&utm_campaign=gh-tech-internships)** | [#Discover I 2027 Aircrafts In-Service & Components Data Management Inte…](https://www.dreamworkhq.com/job/870576f8-69c5-49ec-bd1d-b3e6b7b9b019?utm_source=github&utm_campaign=gh-tech-internships) | Sevilla Area |  | 1mo |
 | **[Analog Devices](https://www.dreamworkhq.com/c/analog.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Software Quality Assurance (SQA) Intern](https://www.dreamworkhq.com/job/19ae5a02-12ca-496f-aa7a-d17063dc19c1?utm_source=github&utm_campaign=gh-tech-internships) | Spain, Valencia, Cortes Valencianas |  | 1mo |
 | **[Analog Devices](https://www.dreamworkhq.com/c/analog.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Product Applications Intern](https://www.dreamworkhq.com/job/8d98597c-facc-4201-8639-d1e2de177c6b?utm_source=github&utm_campaign=gh-tech-internships) | Spain, Valencia, Cortes Valencianas |  | 1mo |
@@ -35,6 +36,7 @@ These roles are grouped by their posted work location. Check each listing for wo
 | **[Valeo](https://www.dreamworkhq.com/c/valeo.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Product Technical Engineer Internship](https://www.dreamworkhq.com/job/699ab36e-f203-49bf-9945-dfbd12a12316?utm_source=github&utm_campaign=gh-tech-internships) | Martos |  | 1mo |
 | **[Nexthink](https://www.dreamworkhq.com/c/nexthink.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Software Engineer (Intern)](https://www.dreamworkhq.com/job/272822d4-5a0d-4c33-a00f-69aa3e8f3ebd?utm_source=github&utm_campaign=gh-tech-internships) | Madrid, MD, Spain (Hybrid) |  | 1mo |
 | **[Zurich Insurance](https://www.dreamworkhq.com/c/zurich.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Big Data Developer Intern](https://www.dreamworkhq.com/job/1ee3b607-9168-4fdf-9e43-97379e9567f2?utm_source=github&utm_campaign=gh-tech-internships) | Spain |  | 1mo |
+| **[Nexthink](https://www.dreamworkhq.com/c/nexthink.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Java Software Engineer (Intern)](https://www.dreamworkhq.com/job/a2c5a49b-3fb1-4efa-b8a8-4a15571d7de5?utm_source=github&utm_campaign=gh-tech-internships) | Madrid, MD, Spain (Hybrid) |  | 1mo |
 | **[Nestlé](https://www.dreamworkhq.com/c/nestlehealthscience.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Spain Youth \| Internship IT - February/March 2027](https://www.dreamworkhq.com/job/6a8dfe43-f46d-4fac-a48c-3b63debdfdf7?utm_source=github&utm_campaign=gh-tech-internships) | Spain |  | 1mo |
 | **[Bitpanda](https://www.dreamworkhq.com/c/bitpanda.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Intern, Data Engineering](https://www.dreamworkhq.com/job/35510775-6a7c-4fb0-9897-b665b695b683?utm_source=github&utm_campaign=gh-tech-internships) | Barcelona, Spain (Hybrid) |  | 2mo |
 | **[Amazon](https://www.dreamworkhq.com/c/amazon.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Data Center Technician - 2027 Internship](https://www.dreamworkhq.com/job/364207c3-6d3d-4123-af0e-be894f7911df?utm_source=github&utm_campaign=gh-tech-internships) | ES, Zaragoza |  | 2mo |
@@ -47,20 +49,20 @@ These roles are grouped by their posted work location. Check each listing for wo
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **[Myhrabc](https://www.dreamworkhq.com/c/cencora.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Intern, Strategy and Business Development](https://www.dreamworkhq.com/job/5de95702-e5a9-41d1-a118-5cf5c5315825?utm_source=github&utm_campaign=gh-tech-internships) | Madrid, Spain |  | 6d |
-| **[Airbus](https://www.dreamworkhq.com/c/airbus.com?utm_source=github&utm_campaign=gh-tech-internships)** | [#Discover I 2027-2028 Data Analytics for SA Internship](https://www.dreamworkhq.com/job/0d153b24-8c8a-47e0-b1d8-740b530d517c?utm_source=github&utm_campaign=gh-tech-internships) | Getafe Area |  | 16d |
-| **[Morningstar](https://www.dreamworkhq.com/c/morningstar.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Data Analyst Intern - French speaker](https://www.dreamworkhq.com/job/79bcd9ec-eb5f-484d-a1cc-b10b8713eeee?utm_source=github&utm_campaign=gh-tech-internships) | Madrid (Hybrid) |  | 23d |
+| **[Myhrabc](https://www.dreamworkhq.com/c/cencora.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Intern, Strategy and Business Development](https://www.dreamworkhq.com/job/5de95702-e5a9-41d1-a118-5cf5c5315825?utm_source=github&utm_campaign=gh-tech-internships) | Madrid, Spain |  | 7d |
+| **[Airbus](https://www.dreamworkhq.com/c/airbus.com?utm_source=github&utm_campaign=gh-tech-internships)** | [#Discover I 2027-2028 Data Analytics for SA Internship](https://www.dreamworkhq.com/job/0d153b24-8c8a-47e0-b1d8-740b530d517c?utm_source=github&utm_campaign=gh-tech-internships) | Getafe Area |  | 17d |
+| **[Morningstar](https://www.dreamworkhq.com/c/morningstar.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Data Analyst Intern - French speaker](https://www.dreamworkhq.com/job/79bcd9ec-eb5f-484d-a1cc-b10b8713eeee?utm_source=github&utm_campaign=gh-tech-internships) | Madrid (Hybrid) |  | 24d |
 | **[HP Inc.](https://www.dreamworkhq.com/c/hpwolf.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Data & AI Intern - Intelligent Operations](https://www.dreamworkhq.com/job/765207c5-e04d-42fd-8a8a-bf2fc6dd8b01?utm_source=github&utm_campaign=gh-tech-internships) | Sant Cugat del Valles, Barcelona, Spain |  | 1mo |
 | **[HP Inc.](https://www.dreamworkhq.com/c/hpwolf.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Data Science Intern](https://www.dreamworkhq.com/job/4f9e2d83-6536-44e5-af6a-aa40dd9b4e6e?utm_source=github&utm_campaign=gh-tech-internships) | Sant Cugat del Valles, Barcelona, Spain |  | 1mo |
-| **[Amazon](https://www.dreamworkhq.com/c/amazon.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Business Intelligence Intern Spain](https://www.dreamworkhq.com/job/663b1913-53d4-434b-8e4d-ae1bcdc1e2c4?utm_source=github&utm_campaign=gh-tech-internships) | ES, Madrid |  | 1mo |
+| **[Amazon](https://www.dreamworkhq.com/c/amazon.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Business Intelligence Intern Spain](https://www.dreamworkhq.com/job/663b1913-53d4-434b-8e4d-ae1bcdc1e2c4?utm_source=github&utm_campaign=gh-tech-internships) | ES, Madrid |  | 2mo |
 | **[Papernest](https://www.dreamworkhq.com/c/papernest.co.uk?utm_source=github&utm_campaign=gh-tech-internships)** | [Data Analyst Intern – English Speaking – BCN](https://www.dreamworkhq.com/job/21301e04-8850-4001-bbe5-787afd89e3c6?utm_source=github&utm_campaign=gh-tech-internships) | Remote (Barcelona) |  | 2mo |
 
 ### Other (3)
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **[Applus IDIADA](https://www.dreamworkhq.com/c/idiada.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Internship - Cybersecurity](https://www.dreamworkhq.com/job/7c536344-717a-483a-aa7e-40441544f79f?utm_source=github&utm_campaign=gh-tech-internships) | Tarragona, CT, Spain (Hybrid) |  | 15d |
-| **[Axpo Group](https://www.dreamworkhq.com/c/axpo.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Cybersecurity Engineer Intern (f/m/d)](https://www.dreamworkhq.com/job/7638e48c-94e6-44e2-977d-738fa6aca426?utm_source=github&utm_campaign=gh-tech-internships) | Madrid, Spain |  | 1mo |
+| **[Applus IDIADA](https://www.dreamworkhq.com/c/idiada.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Internship - Cybersecurity](https://www.dreamworkhq.com/job/7c536344-717a-483a-aa7e-40441544f79f?utm_source=github&utm_campaign=gh-tech-internships) | Tarragona, CT, Spain (Hybrid) |  | 16d |
+| **[Social Point](https://www.dreamworkhq.com/c/socialpoint.com?utm_source=github&utm_campaign=gh-tech-internships)** | [AI Artist Intern (UI)](https://www.dreamworkhq.com/job/a3f1f217-31e2-483c-bada-2029098a2e96?utm_source=github&utm_campaign=gh-tech-internships) | Barcelona, Spain (Hybrid) |  | 22d |
 | **[Zynga](https://www.dreamworkhq.com/c/zynga.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Product Manager Intern - Socialpoint](https://www.dreamworkhq.com/job/02769b73-0ea7-4197-a851-5eebda61e946?utm_source=github&utm_campaign=gh-tech-internships) | Barcelona, Spain (Hybrid) |  | 2mo |
 
 <!-- TABLE_END -->
