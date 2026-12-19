@@ -2,7 +2,7 @@
 
 [← International index](../INTERNATIONAL.md) · [US internships](../README.md) · [Business internships](../BUSINESS.md) · [Crypto internships](../CRYPTO.md)
 
-**21 currently open roles** · Updated **2026-12-18**
+**21 currently open roles** · Updated **2026-12-19**
 
 These roles are grouped by their posted work location. Check each listing for work authorization, visa, and relocation requirements.
 
@@ -15,8 +15,8 @@ These roles are grouped by their posted work location. Check each listing for wo
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **[Signify](https://www.dreamworkhq.com/c/signify.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Software Development Internship](https://www.dreamworkhq.com/job/a078fb49-02de-49ef-a042-ee5930a57ca2?utm_source=github&utm_campaign=gh-tech-internships) | Sydney NSW |  | 5d |
-| **[Colliers](https://www.dreamworkhq.com/c/colliers.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Colliers Engineering & Design Graduate & Internship WA 2026](https://www.dreamworkhq.com/job/291dca5a-00de-430e-b1ab-6d6de8e61e8f?utm_source=github&utm_campaign=gh-tech-internships) | Perth, WA, Australia |  | 13d |
+| **[Signify](https://www.dreamworkhq.com/c/signify.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Software Development Internship](https://www.dreamworkhq.com/job/a078fb49-02de-49ef-a042-ee5930a57ca2?utm_source=github&utm_campaign=gh-tech-internships) | Sydney NSW |  | 6d |
+| **[Colliers](https://www.dreamworkhq.com/c/colliers.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Colliers Engineering & Design Graduate & Internship WA 2026](https://www.dreamworkhq.com/job/291dca5a-00de-430e-b1ab-6d6de8e61e8f?utm_source=github&utm_campaign=gh-tech-internships) | Perth, WA, Australia |  | 14d |
 | **[TikTok](https://www.dreamworkhq.com/c/tiktok.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Frontend Engineer Intern (TikTok LIVE) 2027 Start](https://www.dreamworkhq.com/job/355aecc1-95d9-4c50-878c-2abbb6793221?utm_source=github&utm_campaign=gh-tech-internships) | Sydney NSW |  | 1mo |
 | **[TikTok](https://www.dreamworkhq.com/c/tiktok.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Algorithm Engineer Intern (TikTok Live Revenue) 2027 Start](https://www.dreamworkhq.com/job/b182a99a-7d54-4736-b867-cfd799b848df?utm_source=github&utm_campaign=gh-tech-internships) | Sydney NSW |  | 1mo |
 | **[TikTok](https://www.dreamworkhq.com/c/tiktok.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Backend Engineer Intern (TikTok LIVE) 2027 Start](https://www.dreamworkhq.com/job/c98753bd-46fe-433e-b34d-42808b219e9e?utm_source=github&utm_campaign=gh-tech-internships) | Sydney NSW |  | 1mo |
@@ -38,8 +38,8 @@ These roles are grouped by their posted work location. Check each listing for wo
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **[WTW](https://www.dreamworkhq.com/c/media.wtwco.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Risk & Analytics Intern](https://www.dreamworkhq.com/job/370643c5-8ede-4e72-b774-bc4ab63f2750?utm_source=github&utm_campaign=gh-tech-internships) | SYDNEY, NSW, Australia |  | 3d |
-| **[PayPal](https://www.dreamworkhq.com/c/paypal.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Cybersecurity Risk Intern](https://www.dreamworkhq.com/job/6289efcd-b992-48e8-81c7-4248975e2562?utm_source=github&utm_campaign=gh-tech-internships) | Sydney, New South Wales, Australia (Hybrid) |  | 10d |
+| **[WTW](https://www.dreamworkhq.com/c/media.wtwco.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Risk & Analytics Intern](https://www.dreamworkhq.com/job/370643c5-8ede-4e72-b774-bc4ab63f2750?utm_source=github&utm_campaign=gh-tech-internships) | SYDNEY, NSW, Australia |  | 4d |
+| **[PayPal](https://www.dreamworkhq.com/c/paypal.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Cybersecurity Risk Intern](https://www.dreamworkhq.com/job/6289efcd-b992-48e8-81c7-4248975e2562?utm_source=github&utm_campaign=gh-tech-internships) | Sydney, New South Wales, Australia (Hybrid) |  | 11d |
 | **[TikTok](https://www.dreamworkhq.com/c/tiktok.com?utm_source=github&utm_campaign=gh-tech-internships)** | [AI Product Manager Intern (TikTok Live-Revenue) 2027 Start](https://www.dreamworkhq.com/job/e1176522-3e21-4357-80fb-c8fb61e6d7de?utm_source=github&utm_campaign=gh-tech-internships) | Sydney NSW |  | 1mo |
 
 <!-- TABLE_END -->
