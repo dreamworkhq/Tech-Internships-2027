@@ -2,7 +2,7 @@
 
 [← International index](../INTERNATIONAL.md) · [US internships](../README.md) · [Business internships](../BUSINESS.md) · [Crypto internships](../CRYPTO.md)
 
-**1 currently open roles** · Updated **2026-12-19**
+**1 currently open roles** · Updated **2026-12-20**
 
 These roles are grouped by their posted work location. Check each listing for work authorization, visa, and relocation requirements.
 
@@ -14,6 +14,6 @@ These roles are grouped by their posted work location. Check each listing for wo
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **[Securitas](https://www.dreamworkhq.com/c/securitas.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Intern utlysning: Heltid kveld/natt hos Meta](https://www.dreamworkhq.com/job/3aef7285-b460-47cc-ae56-e4afc0e96cc8?utm_source=github&utm_campaign=gh-tech-internships) | Oslo, Oslo, Norway |  | 23d |
+| **[Securitas](https://www.dreamworkhq.com/c/securitas.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Intern utlysning: Heltid kveld/natt hos Meta](https://www.dreamworkhq.com/job/3aef7285-b460-47cc-ae56-e4afc0e96cc8?utm_source=github&utm_campaign=gh-tech-internships) | Oslo, Oslo, Norway |  | 24d |
 
 <!-- TABLE_END -->
