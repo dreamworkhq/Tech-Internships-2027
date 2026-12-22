@@ -2,7 +2,7 @@
 
 [← International index](../INTERNATIONAL.md) · [US internships](../README.md) · [Business internships](../BUSINESS.md) · [Crypto internships](../CRYPTO.md)
 
-**31 currently open roles** · Updated **2026-12-21**
+**31 currently open roles** · Updated **2026-12-22**
 
 These roles are grouped by their posted work location. Check each listing for work authorization, visa, and relocation requirements.
 
@@ -16,12 +16,12 @@ These roles are grouped by their posted work location. Check each listing for wo
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **[FORVIA HELLA](https://www.dreamworkhq.com/c/forvia-hella.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Electronics & Automation Intern](https://www.dreamworkhq.com/job/056d4da1-7e2d-48c0-90c2-a2588cd05908?utm_source=github&utm_campaign=gh-tech-internships) | HAM Tlaquepaque |  | 2d |
-| **[FORVIA HELLA](https://www.dreamworkhq.com/c/forvia-hella.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Software Engineering Intern – Automotive Radar Testing & Automation](https://www.dreamworkhq.com/job/81a643a1-1836-4c67-ad37-58de2ee80b23?utm_source=github&utm_campaign=gh-tech-internships) | HAM Tlaquepaque |  | 2d |
-| **[FORVIA HELLA](https://www.dreamworkhq.com/c/forvia-hella.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Engineering Intern – Automotive Radar Testing & Lab Automation](https://www.dreamworkhq.com/job/934836e1-c8e5-4d41-8eb2-1acd41a0c3f5?utm_source=github&utm_campaign=gh-tech-internships) | HAM Tlaquepaque |  | 2d |
-| **[Oracle](https://www.dreamworkhq.com/c/oracle.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Intern Software Engineer](https://www.dreamworkhq.com/job/b87c5674-2f9c-4035-b252-1646076f35bf?utm_source=github&utm_campaign=gh-tech-internships) | ZAPOPAN, JALISCO, Mexico |  | 17d |
-| **[Clarios](https://www.dreamworkhq.com/c/clarios.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Intern - Engineering AI](https://www.dreamworkhq.com/job/9fc13ee4-3727-47af-8da2-6e1ab1932912?utm_source=github&utm_campaign=gh-tech-internships) | Mexico, Nuevo León, San Pedro Garza Garcia (Hybrid) |  | 17d |
-| **[Micron](https://www.dreamworkhq.com/c/micron.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Design Engineer - HBM Layout INTERN](https://www.dreamworkhq.com/job/51201c43-0227-4bbf-af3b-582d6bdff3fe?utm_source=github&utm_campaign=gh-tech-internships) | Jalisco, Mexico |  | 20d |
+| **[FORVIA HELLA](https://www.dreamworkhq.com/c/forvia-hella.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Electronics & Automation Intern](https://www.dreamworkhq.com/job/056d4da1-7e2d-48c0-90c2-a2588cd05908?utm_source=github&utm_campaign=gh-tech-internships) | HAM Tlaquepaque |  | 3d |
+| **[FORVIA HELLA](https://www.dreamworkhq.com/c/forvia-hella.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Software Engineering Intern – Automotive Radar Testing & Automation](https://www.dreamworkhq.com/job/81a643a1-1836-4c67-ad37-58de2ee80b23?utm_source=github&utm_campaign=gh-tech-internships) | HAM Tlaquepaque |  | 3d |
+| **[FORVIA HELLA](https://www.dreamworkhq.com/c/forvia-hella.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Engineering Intern – Automotive Radar Testing & Lab Automation](https://www.dreamworkhq.com/job/934836e1-c8e5-4d41-8eb2-1acd41a0c3f5?utm_source=github&utm_campaign=gh-tech-internships) | HAM Tlaquepaque |  | 3d |
+| **[Oracle](https://www.dreamworkhq.com/c/oracle.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Intern Software Engineer](https://www.dreamworkhq.com/job/b87c5674-2f9c-4035-b252-1646076f35bf?utm_source=github&utm_campaign=gh-tech-internships) | ZAPOPAN, JALISCO, Mexico |  | 18d |
+| **[Clarios](https://www.dreamworkhq.com/c/clarios.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Intern - Engineering AI](https://www.dreamworkhq.com/job/9fc13ee4-3727-47af-8da2-6e1ab1932912?utm_source=github&utm_campaign=gh-tech-internships) | Mexico, Nuevo León, San Pedro Garza Garcia (Hybrid) |  | 18d |
+| **[Micron](https://www.dreamworkhq.com/c/micron.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Design Engineer - HBM Layout INTERN](https://www.dreamworkhq.com/job/51201c43-0227-4bbf-af3b-582d6bdff3fe?utm_source=github&utm_campaign=gh-tech-internships) | Jalisco, Mexico |  | 21d |
 | **[Honeywell](https://www.dreamworkhq.com/c/honeywell.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Intern (Bachelors) Automation Engineer](https://www.dreamworkhq.com/job/11572a33-1f81-4031-935b-8be25e26c528?utm_source=github&utm_campaign=gh-tech-internships) | Juarez, CHH, Mexico (Hybrid) |  | 1mo |
 | **[Honeywell](https://www.dreamworkhq.com/c/honeywell.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Automation Engineering Intern](https://www.dreamworkhq.com/job/48c13ae1-1ce8-4bf3-80aa-afa1d4b0957c?utm_source=github&utm_campaign=gh-tech-internships) | Juarez, CHH, Mexico |  | 1mo |
 | **[Thales](https://www.dreamworkhq.com/c/thales.com?utm_source=github&utm_campaign=gh-tech-internships)** | [AI Intern - Business Efficiency - Mobile Connectivity Solutions](https://www.dreamworkhq.com/job/3ecf423b-2eac-434e-91d9-3fdd43a825d1?utm_source=github&utm_campaign=gh-tech-internships) | Mexico City (Hybrid) |  | 2mo |
@@ -43,9 +43,9 @@ These roles are grouped by their posted work location. Check each listing for wo
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **[GE Aerospace](https://www.dreamworkhq.com/c/geaerospace.com?utm_source=github&utm_campaign=gh-tech-internships)** | [R5041604 Data Science and AI Digital Technology Intern](https://www.dreamworkhq.com/job/4b219a0a-8d86-482c-972b-b292a5851c6b?utm_source=github&utm_campaign=gh-tech-internships) | Queretaro |  | 5d |
+| **[GE Aerospace](https://www.dreamworkhq.com/c/geaerospace.com?utm_source=github&utm_campaign=gh-tech-internships)** | [R5041604 Data Science and AI Digital Technology Intern](https://www.dreamworkhq.com/job/4b219a0a-8d86-482c-972b-b292a5851c6b?utm_source=github&utm_campaign=gh-tech-internships) | Queretaro |  | 6d |
 | **[Amazon](https://www.dreamworkhq.com/c/amazon.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Business Intel Eng Intern](https://www.dreamworkhq.com/job/1a268d14-bc8d-4505-b681-a5b87b7395b7?utm_source=github&utm_campaign=gh-tech-internships) | MX, NLE, Apodaca |  | 17d |
-| **[1000](https://www.dreamworkhq.com/c/1000company.com.br?utm_source=github&utm_campaign=gh-tech-internships)** | [Data Specialist Intern - Interlomas´ General Offices](https://www.dreamworkhq.com/job/cc91fafe-f9e7-4242-80f6-6763f3dc6b17?utm_source=github&utm_campaign=gh-tech-internships) | MEXICO CITY GENERAL OFFICE |  | 27d |
+| **[1000](https://www.dreamworkhq.com/c/1000company.com.br?utm_source=github&utm_campaign=gh-tech-internships)** | [Data Specialist Intern - Interlomas´ General Offices](https://www.dreamworkhq.com/job/cc91fafe-f9e7-4242-80f6-6763f3dc6b17?utm_source=github&utm_campaign=gh-tech-internships) | MEXICO CITY GENERAL OFFICE |  | 28d |
 | **[1000](https://www.dreamworkhq.com/c/1000company.com.br?utm_source=github&utm_campaign=gh-tech-internships)** | [Business Intelligence & Data Analysis Internship - Interlomas](https://www.dreamworkhq.com/job/26d2f422-2c6c-40fc-b0b3-5dfe3753ea26?utm_source=github&utm_campaign=gh-tech-internships) | MEXICO CITY GENERAL OFFICE |  | 4mo |
 | **[Ingredion](https://www.dreamworkhq.com/c/ingredion.com?utm_source=github&utm_campaign=gh-tech-internships)** | [SCH Data Analytics Intern](https://www.dreamworkhq.com/job/65fe33fc-b62f-4bbd-8475-9519cc390667?utm_source=github&utm_campaign=gh-tech-internships) | Guadalajara, JAL |  | 7mo |
 
