@@ -2,7 +2,7 @@
 
 [← International index](../INTERNATIONAL.md) · [US internships](../README.md) · [Business internships](../BUSINESS.md) · [Crypto internships](../CRYPTO.md)
 
-**11 currently open roles** · Updated **2026-12-23**
+**11 currently open roles** · Updated **2026-12-24**
 
 These roles are grouped by their posted work location. Check each listing for work authorization, visa, and relocation requirements.
 
@@ -15,11 +15,11 @@ These roles are grouped by their posted work location. Check each listing for wo
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **[RedBull](https://www.dreamworkhq.com/c/redbull.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Internship AI Product Engineering](https://www.dreamworkhq.com/job/da5c2906-ad89-48c3-8e2d-d469a77336cf?utm_source=github&utm_campaign=gh-tech-internships) | Elsbethen, Salzburg, Austria |  | 1d |
-| **[GEHC External Site](https://www.dreamworkhq.com/c/gehc.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Internship Software Engineer - Testautomatisierung (2 months)](https://www.dreamworkhq.com/job/c12515a7-e4ce-49d5-90df-ac1f89fb1480?utm_source=github&utm_campaign=gh-tech-internships) | Zipf |  | 6d |
-| **[GEHC External Site](https://www.dreamworkhq.com/c/gehc.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Internship Software Engineer (2 months)](https://www.dreamworkhq.com/job/c9e31f95-c7b2-4ff3-97b2-19405b339d07?utm_source=github&utm_campaign=gh-tech-internships) | Zipf |  | 6d |
-| **[fiskaly](https://www.dreamworkhq.com/c/fiskaly.com?utm_source=github&utm_campaign=gh-tech-internships)** | [AI Engineering Intern, Summer 2027](https://www.dreamworkhq.com/job/763d8229-e8b5-446f-8401-4d2fa6ec6998?utm_source=github&utm_campaign=gh-tech-internships) | Vienna, Vienna, Austria |  | 6d |
-| **[Novartis](https://www.dreamworkhq.com/c/novartis.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Intern – Digital Solutions & Data Stewardship in Drug Product Developme…](https://www.dreamworkhq.com/job/2b54d41f-593e-4a37-9eea-0bdeb2621047?utm_source=github&utm_campaign=gh-tech-internships) | Schaftenau (Hybrid) |  | 7d |
+| **[RedBull](https://www.dreamworkhq.com/c/redbull.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Internship AI Product Engineering](https://www.dreamworkhq.com/job/da5c2906-ad89-48c3-8e2d-d469a77336cf?utm_source=github&utm_campaign=gh-tech-internships) | Elsbethen, Salzburg, Austria |  | 2d |
+| **[GEHC External Site](https://www.dreamworkhq.com/c/gehc.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Internship Software Engineer - Testautomatisierung (2 months)](https://www.dreamworkhq.com/job/c12515a7-e4ce-49d5-90df-ac1f89fb1480?utm_source=github&utm_campaign=gh-tech-internships) | Zipf |  | 7d |
+| **[GEHC External Site](https://www.dreamworkhq.com/c/gehc.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Internship Software Engineer (2 months)](https://www.dreamworkhq.com/job/c9e31f95-c7b2-4ff3-97b2-19405b339d07?utm_source=github&utm_campaign=gh-tech-internships) | Zipf |  | 7d |
+| **[fiskaly](https://www.dreamworkhq.com/c/fiskaly.com?utm_source=github&utm_campaign=gh-tech-internships)** | [AI Engineering Intern, Summer 2027](https://www.dreamworkhq.com/job/763d8229-e8b5-446f-8401-4d2fa6ec6998?utm_source=github&utm_campaign=gh-tech-internships) | Vienna, Vienna, Austria |  | 7d |
+| **[Novartis](https://www.dreamworkhq.com/c/novartis.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Intern – Digital Solutions & Data Stewardship in Drug Product Developme…](https://www.dreamworkhq.com/job/2b54d41f-593e-4a37-9eea-0bdeb2621047?utm_source=github&utm_campaign=gh-tech-internships) | Schaftenau (Hybrid) |  | 8d |
 | **[Apple](https://www.dreamworkhq.com/c/apple.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Cellular RF Receiver Silicon Validation Engineering Intern](https://www.dreamworkhq.com/job/640cd99d-4795-4e54-b144-d4c3d18a26ab?utm_source=github&utm_campaign=gh-tech-internships) | Linz | $34K–$51K | 1mo |
 | **[Bitmovin](https://www.dreamworkhq.com/c/bitmovin.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Software Engineer Intern - Summer 2027 (AI & Beyond Incubator)](https://www.dreamworkhq.com/job/b9bb3070-f067-47af-b9d0-30fb49330d3a?utm_source=github&utm_campaign=gh-tech-internships) | Vienna; Klagenfurt; Berlin |  | 1mo |
 
@@ -27,9 +27,9 @@ These roles are grouped by their posted work location. Check each listing for wo
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **[OMICRON](https://www.dreamworkhq.com/c/omicronenergy.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Internship – Training Development in Protection Fundamentals, 20–30% (f…](https://www.dreamworkhq.com/job/c17b47d6-e91a-4983-8a3a-c6b809b3cfae?utm_source=github&utm_campaign=gh-tech-internships) | Remote (Graz, Austria) |  | 0d |
-| **[DOCO1](https://www.dreamworkhq.com/c/doco.at?utm_source=github&utm_campaign=gh-tech-internships)** | [Industrial Design Intern](https://www.dreamworkhq.com/job/e997bcea-028d-40b4-8376-1958ba94dcc8?utm_source=github&utm_campaign=gh-tech-internships) | Vienna, Vienna, Austria | $28K | 8d |
-| **[RedBull](https://www.dreamworkhq.com/c/redbull.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Internship AI Product](https://www.dreamworkhq.com/job/32229905-995d-4494-bf34-b463a06093e0?utm_source=github&utm_campaign=gh-tech-internships) | Elsbethen, Salzburg, Austria |  | 24d |
+| **[OMICRON](https://www.dreamworkhq.com/c/omicronenergy.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Internship – Training Development in Protection Fundamentals, 20–30% (f…](https://www.dreamworkhq.com/job/c17b47d6-e91a-4983-8a3a-c6b809b3cfae?utm_source=github&utm_campaign=gh-tech-internships) | Remote (Graz, Austria) |  | 1d |
+| **[DOCO1](https://www.dreamworkhq.com/c/doco.at?utm_source=github&utm_campaign=gh-tech-internships)** | [Industrial Design Intern](https://www.dreamworkhq.com/job/e997bcea-028d-40b4-8376-1958ba94dcc8?utm_source=github&utm_campaign=gh-tech-internships) | Vienna, Vienna, Austria | $28K | 9d |
+| **[RedBull](https://www.dreamworkhq.com/c/redbull.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Internship AI Product](https://www.dreamworkhq.com/job/32229905-995d-4494-bf34-b463a06093e0?utm_source=github&utm_campaign=gh-tech-internships) | Elsbethen, Salzburg, Austria |  | 25d |
 | **[Bitmovin](https://www.dreamworkhq.com/c/bitmovin.com?utm_source=github&utm_campaign=gh-tech-internships)** | [AI Intern - Product, Business & Marketing - Summer 2027 (AI & Beyond In…](https://www.dreamworkhq.com/job/b79cf89a-8390-48c3-a3be-98955fc94a43?utm_source=github&utm_campaign=gh-tech-internships) | Vienna; Klagenfurt; Berlin |  | 1mo |
 
 <!-- TABLE_END -->

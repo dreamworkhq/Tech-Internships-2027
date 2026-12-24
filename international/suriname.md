@@ -2,7 +2,7 @@
 
 [← International index](../INTERNATIONAL.md) · [US internships](../README.md) · [Business internships](../BUSINESS.md) · [Crypto internships](../CRYPTO.md)
 
-**2 currently open roles** · Updated **2026-12-23**
+**2 currently open roles** · Updated **2026-12-24**
 
 These roles are grouped by their posted work location. Check each listing for work authorization, visa, and relocation requirements.
 
@@ -14,7 +14,7 @@ These roles are grouped by their posted work location. Check each listing for wo
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **[Rosebelgoldmines](https://www.dreamworkhq.com/c/rosebelgoldmines.sr?utm_source=github&utm_campaign=gh-tech-internships)** | [RGM Internship Program 2026 - Bachelor Students in Mine Technology or I…](https://www.dreamworkhq.com/job/f2c6aa5f-c4cb-4526-a401-57841c75ffdf?utm_source=github&utm_campaign=gh-tech-internships) | Rosebel Gold Mines Site, Brokopondo, Surina… |  | 0d |
+| **[Rosebelgoldmines](https://www.dreamworkhq.com/c/rosebelgoldmines.sr?utm_source=github&utm_campaign=gh-tech-internships)** | [RGM Internship Program 2026 - Bachelor Students in Mine Technology or I…](https://www.dreamworkhq.com/job/f2c6aa5f-c4cb-4526-a401-57841c75ffdf?utm_source=github&utm_campaign=gh-tech-internships) | Rosebel Gold Mines Site, Brokopondo, Surina… |  | 1d |
 | **[Rosebelgoldmines](https://www.dreamworkhq.com/c/rosebelgoldmines.sr?utm_source=github&utm_campaign=gh-tech-internships)** | [RGM Internship Program 2026 - Bachelor Students in Infrastructure & Civ…](https://www.dreamworkhq.com/job/17c93549-a51c-412a-81b6-23704e32087f?utm_source=github&utm_campaign=gh-tech-internships) | Rosebel Gold Mines Site, Brokopondo, Surina… |  | 4mo |
 
 <!-- TABLE_END -->

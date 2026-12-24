@@ -2,20 +2,19 @@
 
 [← International index](../INTERNATIONAL.md) · [US internships](../README.md) · [Business internships](../BUSINESS.md) · [Crypto internships](../CRYPTO.md)
 
-**3 currently open roles** · Updated **2026-12-23**
+**2 currently open roles** · Updated **2026-12-24**
 
 These roles are grouped by their posted work location. Check each listing for work authorization, visa, and relocation requirements.
 
-- [Other](#other-3) · 3 roles
+- [Other](#other-2) · 2 roles
 
 <!-- TABLE_START (auto-generated: do not edit by hand; edits are overwritten daily) -->
 
-### Other (3)
+### Other (2)
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **[Uber](https://www.dreamworkhq.com/c/uber.com?utm_source=github&utm_campaign=gh-tech-internships)** | [2027 Software Engineering Internship, Chile](https://www.dreamworkhq.com/job/4ef04987-2a79-4fb1-bcf7-ffc9fc613967?utm_source=github&utm_campaign=gh-tech-internships) | Santiago, Chile (Hybrid) |  | 19d |
-| **[Toku](https://www.dreamworkhq.com/c/toku.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Software Engineer Intern](https://www.dreamworkhq.com/job/7772a37f-8723-4aea-a801-64e7c59e39ef?utm_source=github&utm_campaign=gh-tech-internships) | Chile (Hybrid) |  | 1mo |
+| **[Uber](https://www.dreamworkhq.com/c/uber.com?utm_source=github&utm_campaign=gh-tech-internships)** | [2027 Software Engineering Internship, Chile](https://www.dreamworkhq.com/job/4ef04987-2a79-4fb1-bcf7-ffc9fc613967?utm_source=github&utm_campaign=gh-tech-internships) | Santiago, Chile (Hybrid) |  | 20d |
 | **[NielsenIQ](https://www.dreamworkhq.com/c/nielseniq.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Intern](https://www.dreamworkhq.com/job/1866afe7-1f0b-4bad-956f-9881e87f8335?utm_source=github&utm_campaign=gh-tech-internships) | Santiago, RM, Chile (Hybrid) |  | 1mo |
 
 <!-- TABLE_END -->

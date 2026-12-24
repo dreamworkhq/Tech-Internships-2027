@@ -2,7 +2,7 @@
 
 [← International index](../INTERNATIONAL.md) · [US internships](../README.md) · [Business internships](../BUSINESS.md) · [Crypto internships](../CRYPTO.md)
 
-**19 currently open roles** · Updated **2026-12-23**
+**19 currently open roles** · Updated **2026-12-24**
 
 These roles are grouped by their posted work location. Check each listing for work authorization, visa, and relocation requirements.
 
@@ -15,8 +15,8 @@ These roles are grouped by their posted work location. Check each listing for wo
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **[Bybit](https://www.dreamworkhq.com/c/bybit.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Backend and AI Agent Development Intern](https://www.dreamworkhq.com/job/3728c38c-ef5d-483f-9e06-e858f9241fda?utm_source=github&utm_campaign=gh-tech-internships) | Hong Kong SAR |  | 16d |
-| **[QIMA](https://www.dreamworkhq.com/c/qima.com?utm_source=github&utm_campaign=gh-tech-internships)** | [AI Engineer - Internship (F/M)](https://www.dreamworkhq.com/job/6be5098b-ceb0-47c9-87eb-c557c4c97a28?utm_source=github&utm_campaign=gh-tech-internships) | Hong Kong, , Hong Kong |  | 25d |
+| **[Bybit](https://www.dreamworkhq.com/c/bybit.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Backend and AI Agent Development Intern](https://www.dreamworkhq.com/job/3728c38c-ef5d-483f-9e06-e858f9241fda?utm_source=github&utm_campaign=gh-tech-internships) | Hong Kong SAR |  | 17d |
+| **[QIMA](https://www.dreamworkhq.com/c/qima.com?utm_source=github&utm_campaign=gh-tech-internships)** | [AI Engineer - Internship (F/M)](https://www.dreamworkhq.com/job/6be5098b-ceb0-47c9-87eb-c557c4c97a28?utm_source=github&utm_campaign=gh-tech-internships) | Hong Kong, , Hong Kong |  | 26d |
 | **[Schonfeld](https://www.dreamworkhq.com/c/schonfeld.com?utm_source=github&utm_campaign=gh-tech-internships)** | [2027 Software Engineering Intern](https://www.dreamworkhq.com/job/5ce79779-04ec-4d7a-a76d-e614b1f4e9a3?utm_source=github&utm_campaign=gh-tech-internships) | Hong Kong, Hong Kong |  | 1mo |
 | **[Foresea Technologies](https://www.dreamworkhq.com/c/ovrsea.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Internship - AI Ops Builder & Automation](https://www.dreamworkhq.com/job/be3e02f0-1fbd-4fb3-b32c-a867c00a37eb?utm_source=github&utm_campaign=gh-tech-internships) | Hong Kong SAR |  | 2mo |
 | **[Schonfeld](https://www.dreamworkhq.com/c/schonfeld.com?utm_source=github&utm_campaign=gh-tech-internships)** | [2027 Quantitative C++ Developer Intern](https://www.dreamworkhq.com/job/582fe0ab-55d5-455b-acf2-7928742b25ed?utm_source=github&utm_campaign=gh-tech-internships) | Hong Kong, Hong Kong |  | 2mo |
@@ -32,10 +32,10 @@ These roles are grouped by their posted work location. Check each listing for wo
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **[AIA](https://www.dreamworkhq.com/c/aia.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Internal Audit Data Analytics, Intern](https://www.dreamworkhq.com/job/74def6eb-c65b-459e-ac50-02e2a1a3f912?utm_source=github&utm_campaign=gh-tech-internships) | Hong Kong, HK-AIA Hong Kong & Macau |  | 0d |
-| **[Intactfc](https://www.dreamworkhq.com/c/intactfc.com?utm_source=github&utm_campaign=gh-tech-internships)** | [AI Developer - Internship/Co-op (Winter)](https://www.dreamworkhq.com/job/878727c6-e5ef-4753-8246-8555473bc195?utm_source=github&utm_campaign=gh-tech-internships) | Hong Kong Science Park, HK (Hybrid) |  | 21d |
-| **[Intactfc](https://www.dreamworkhq.com/c/intactfc.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Data Scientist - Internship/Co-op (Winter)](https://www.dreamworkhq.com/job/90f53b3d-deda-4b84-a822-f9215074cc18?utm_source=github&utm_campaign=gh-tech-internships) | Hong Kong Science Park, HK (Hybrid) |  | 21d |
-| **[AIA](https://www.dreamworkhq.com/c/aia.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Digital Platform, Intern](https://www.dreamworkhq.com/job/ac9377d1-26ec-40a3-abfe-2fcac7ea2aad?utm_source=github&utm_campaign=gh-tech-internships) | Hong Kong, HK-AIA Hong Kong & Macau |  | 22d |
+| **[AIA](https://www.dreamworkhq.com/c/aia.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Internal Audit Data Analytics, Intern](https://www.dreamworkhq.com/job/74def6eb-c65b-459e-ac50-02e2a1a3f912?utm_source=github&utm_campaign=gh-tech-internships) | Hong Kong, HK-AIA Hong Kong & Macau |  | 1d |
+| **[Intactfc](https://www.dreamworkhq.com/c/intactfc.com?utm_source=github&utm_campaign=gh-tech-internships)** | [AI Developer - Internship/Co-op (Winter)](https://www.dreamworkhq.com/job/878727c6-e5ef-4753-8246-8555473bc195?utm_source=github&utm_campaign=gh-tech-internships) | Hong Kong Science Park, HK (Hybrid) |  | 22d |
+| **[Intactfc](https://www.dreamworkhq.com/c/intactfc.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Data Scientist - Internship/Co-op (Winter)](https://www.dreamworkhq.com/job/90f53b3d-deda-4b84-a822-f9215074cc18?utm_source=github&utm_campaign=gh-tech-internships) | Hong Kong Science Park, HK (Hybrid) |  | 22d |
+| **[AIA](https://www.dreamworkhq.com/c/aia.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Digital Platform, Intern](https://www.dreamworkhq.com/job/ac9377d1-26ec-40a3-abfe-2fcac7ea2aad?utm_source=github&utm_campaign=gh-tech-internships) | Hong Kong, HK-AIA Hong Kong & Macau |  | 23d |
 | **[BASF](https://www.dreamworkhq.com/c/basf.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Intern, Data Analytics, Dispersions & Resins](https://www.dreamworkhq.com/job/653ed623-d350-40bc-9b03-0a34b578165d?utm_source=github&utm_campaign=gh-tech-internships) | Hong Kong |  | 2mo |
 | **[Quberesearchandtechnologies](https://www.dreamworkhq.com/c/qube.com?utm_source=github&utm_campaign=gh-tech-internships)** | [2027 - Internship, Security Engineer](https://www.dreamworkhq.com/job/bcc18fa8-e1bc-4b8b-80b8-1253e2460e59?utm_source=github&utm_campaign=gh-tech-internships) | Hong Kong |  | 3mo |
 | **[Lalamove](https://www.dreamworkhq.com/c/lalamove.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Information Security Specialist (Part time Internship)](https://www.dreamworkhq.com/job/932a8c02-7b9d-47f6-9323-69ee0f8d5b00?utm_source=github&utm_campaign=gh-tech-internships) | Hong Kong SAR |  | 5mo |

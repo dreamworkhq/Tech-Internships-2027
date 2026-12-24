@@ -2,26 +2,28 @@
 
 [← International index](../INTERNATIONAL.md) · [US internships](../README.md) · [Business internships](../BUSINESS.md) · [Crypto internships](../CRYPTO.md)
 
-**21 currently open roles** · Updated **2026-12-23**
+**23 currently open roles** · Updated **2026-12-24**
 
 These roles are grouped by their posted work location. Check each listing for work authorization, visa, and relocation requirements.
 
-- [Engineering](#engineering-15) · 15 roles
+- [Engineering](#engineering-17) · 17 roles
 - [Other](#other-6) · 6 roles
 
 <!-- TABLE_START (auto-generated: do not edit by hand; edits are overwritten daily) -->
 
-### Engineering (15)
+### Engineering (17)
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **[Pronto](https://www.dreamworkhq.com/c/pronto.ai?utm_source=github&utm_campaign=gh-tech-internships)** | [Robotics & Autonomous Systems Intern - AHS Operations & Diagnostics](https://www.dreamworkhq.com/job/0edc23ed-7784-474b-a932-20770c2ffb2d?utm_source=github&utm_campaign=gh-tech-internships) | Nova Lima, Brazil |  | 11d |
-| **[Pronto](https://www.dreamworkhq.com/c/pronto.ai?utm_source=github&utm_campaign=gh-tech-internships)** | [Mechanical Engineering & Technical Documentation Intern - Hardware Syst…](https://www.dreamworkhq.com/job/eb032f39-80ad-4a89-9682-ffb1f5de5a95?utm_source=github&utm_campaign=gh-tech-internships) | Nova Lima, Brazil |  | 11d |
-| **[Cssmerge](https://www.dreamworkhq.com/c/cssmerge.app?utm_source=github&utm_campaign=gh-tech-internships)** | [Robotics & Autonomous Systems Intern - AHS Operations & Diagnostics](https://www.dreamworkhq.com/job/b7916f7b-ce27-48f8-b9aa-d56f1c787967?utm_source=github&utm_campaign=gh-tech-internships) | Nova Lima, BRA |  | 11d |
-| **[Cssmerge](https://www.dreamworkhq.com/c/cssmerge.app?utm_source=github&utm_campaign=gh-tech-internships)** | [Mechanical Engineering & Technical Documentation Intern - Hardware Syst…](https://www.dreamworkhq.com/job/aa0d1c83-0376-4160-906d-42c9aa3de9a9?utm_source=github&utm_campaign=gh-tech-internships) | Nova Lima, Brazil |  | 11d |
-| **[DocuSign](https://www.dreamworkhq.com/c/docusign.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Intern - Cloud Platform Engineer](https://www.dreamworkhq.com/job/cec921fa-cb93-46ce-9117-edd1086bfc7b?utm_source=github&utm_campaign=gh-tech-internships) | Sao Paulo, São Paulo, Brazil (Hybrid) |  | 12d |
-| **[DocuSign](https://www.dreamworkhq.com/c/docusign.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Intern - Cloud Platform Engineer](https://www.dreamworkhq.com/job/4b0fcd03-f7f8-4adf-aff8-7192326dfe73?utm_source=github&utm_campaign=gh-tech-internships) | Sao Paulo, SP, BR (Hybrid) |  | 12d |
-| **[Red Hat](https://www.dreamworkhq.com/c/redhat.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Cloud Services Intern](https://www.dreamworkhq.com/job/b61ccbbc-b7a4-421d-bdef-4f483a88bfd2?utm_source=github&utm_campaign=gh-tech-internships) | Brasilia - MSO |  | 22d |
+| **[Komatsu](https://www.dreamworkhq.com/c/komatsu.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Software Engineer Intern MTS BR](https://www.dreamworkhq.com/job/378559ad-c031-472a-b026-c8d999749c04?utm_source=github&utm_campaign=gh-tech-internships) | — |  | 0d |
+| **[Komatsu](https://www.dreamworkhq.com/c/komatsu.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Hardware Technician Intern](https://www.dreamworkhq.com/job/eb9ff754-8839-49cd-b3a5-009968645bb0?utm_source=github&utm_campaign=gh-tech-internships) | — |  | 0d |
+| **[Pronto](https://www.dreamworkhq.com/c/pronto.ai?utm_source=github&utm_campaign=gh-tech-internships)** | [Robotics & Autonomous Systems Intern - AHS Operations & Diagnostics](https://www.dreamworkhq.com/job/0edc23ed-7784-474b-a932-20770c2ffb2d?utm_source=github&utm_campaign=gh-tech-internships) | Nova Lima, Brazil |  | 12d |
+| **[Pronto](https://www.dreamworkhq.com/c/pronto.ai?utm_source=github&utm_campaign=gh-tech-internships)** | [Mechanical Engineering & Technical Documentation Intern - Hardware Syst…](https://www.dreamworkhq.com/job/eb032f39-80ad-4a89-9682-ffb1f5de5a95?utm_source=github&utm_campaign=gh-tech-internships) | Nova Lima, Brazil |  | 12d |
+| **[Cssmerge](https://www.dreamworkhq.com/c/cssmerge.app?utm_source=github&utm_campaign=gh-tech-internships)** | [Robotics & Autonomous Systems Intern - AHS Operations & Diagnostics](https://www.dreamworkhq.com/job/b7916f7b-ce27-48f8-b9aa-d56f1c787967?utm_source=github&utm_campaign=gh-tech-internships) | Nova Lima, BRA |  | 12d |
+| **[Cssmerge](https://www.dreamworkhq.com/c/cssmerge.app?utm_source=github&utm_campaign=gh-tech-internships)** | [Mechanical Engineering & Technical Documentation Intern - Hardware Syst…](https://www.dreamworkhq.com/job/aa0d1c83-0376-4160-906d-42c9aa3de9a9?utm_source=github&utm_campaign=gh-tech-internships) | Nova Lima, Brazil |  | 12d |
+| **[DocuSign](https://www.dreamworkhq.com/c/docusign.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Intern - Cloud Platform Engineer](https://www.dreamworkhq.com/job/cec921fa-cb93-46ce-9117-edd1086bfc7b?utm_source=github&utm_campaign=gh-tech-internships) | Sao Paulo, São Paulo, Brazil (Hybrid) |  | 13d |
+| **[DocuSign](https://www.dreamworkhq.com/c/docusign.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Intern - Cloud Platform Engineer](https://www.dreamworkhq.com/job/4b0fcd03-f7f8-4adf-aff8-7192326dfe73?utm_source=github&utm_campaign=gh-tech-internships) | Sao Paulo, SP, BR (Hybrid) |  | 13d |
+| **[Red Hat](https://www.dreamworkhq.com/c/redhat.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Cloud Services Intern](https://www.dreamworkhq.com/job/b61ccbbc-b7a4-421d-bdef-4f483a88bfd2?utm_source=github&utm_campaign=gh-tech-internships) | Brasilia - MSO |  | 23d |
 | **[Red Hat](https://www.dreamworkhq.com/c/redhat.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Cloud Services Intern](https://www.dreamworkhq.com/job/838b0c20-ddef-40f9-81ca-ac29c4eecea1?utm_source=github&utm_campaign=gh-tech-internships) | Sao Paulo |  | 1mo |
 | **[Brex](https://www.dreamworkhq.com/c/brex.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Software Engineer, Internship - 2027](https://www.dreamworkhq.com/job/7c788b69-82ce-462e-9f64-38eca1b6ea80?utm_source=github&utm_campaign=gh-tech-internships) | São Paulo, São Paulo, Brazil (Hybrid) |  | 1mo |
 | **[Amazon](https://www.dreamworkhq.com/c/amazon.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Software Development Engineer Intern, Amazon University Talent Acquisit…](https://www.dreamworkhq.com/job/5fdfd0a4-79d7-4b11-a6d6-1962ba8f8e95?utm_source=github&utm_campaign=gh-tech-internships) | BR, SP, Sao Paulo |  | 1mo |
@@ -35,7 +37,7 @@ These roles are grouped by their posted work location. Check each listing for wo
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **[Enter](https://www.dreamworkhq.com/c/enter.tech?utm_source=github&utm_campaign=gh-tech-internships)** | [Product Intern](https://www.dreamworkhq.com/job/20bb9cae-ba0d-40e7-bfa6-2ff3c902f773?utm_source=github&utm_campaign=gh-tech-internships) | São Paulo |  | 27d |
+| **[Enter](https://www.dreamworkhq.com/c/enter.tech?utm_source=github&utm_campaign=gh-tech-internships)** | [Product Intern](https://www.dreamworkhq.com/job/20bb9cae-ba0d-40e7-bfa6-2ff3c902f773?utm_source=github&utm_campaign=gh-tech-internships) | São Paulo |  | 28d |
 | **[Shifttechnology](https://www.dreamworkhq.com/c/shift-technology.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Data Science internship (english speaker)](https://www.dreamworkhq.com/job/b721950a-e4f3-4245-9eaf-85789b546ef1?utm_source=github&utm_campaign=gh-tech-internships) | Brazil - Sao Paulo (Hybrid) |  | 1mo |
 | **[Sezzle](https://www.dreamworkhq.com/c/sezzle.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Graphic Design Intern](https://www.dreamworkhq.com/job/7cc0856d-6b3b-474a-988f-64c47cfe1e53?utm_source=github&utm_campaign=gh-tech-internships) | Remote (Brazil) |  | 1mo |
 | **[Amazon](https://www.dreamworkhq.com/c/amazon.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Amazon Intern Program 2027 \| Business & Product Management](https://www.dreamworkhq.com/job/0680169f-0c67-45a1-8fd4-8fc05fe0a3f9?utm_source=github&utm_campaign=gh-tech-internships) | BR, SP, Sao Paulo |  | 1mo |
