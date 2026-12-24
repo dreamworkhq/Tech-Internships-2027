@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-23T23:53:59.266Z",
+  "generatedAt": "2026-12-24T23:52:43.478Z",
   "source": "https://www.dreamworkhq.com",
   "list": "Tech-Internships-2027",
   "scope": "crypto",
-  "count": 62,
+  "count": 61,
   "listings": [
     {
       "id": "75b04c5e-ba22-4b85-a340-d5e542ffba74",
@@ -534,22 +534,6 @@
       "url": "https://www.dreamworkhq.com/job/aeb47da8-34db-4b7f-9959-5a1dab9d0c9f?utm_source=github&utm_campaign=gh-tech-internships"
     },
     {
-      "id": "b29fdf7d-5e9d-4963-b354-e40331ecb054",
-      "title": "Binance Accelerator Program - TradFI Business Development",
-      "company": "Binance",
-      "companyDomain": "binance.com",
-      "location": "Hong Kong; Malaysia; United Arab Emirates",
-      "locationCountryCode": "AE",
-      "functionPrimary": "Sales",
-      "remoteType": "remote",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryPeriod": null,
-      "postedAt": "2026-10-14T06:41:18.000Z",
-      "firstIndexedAt": "2026-11-25T23:16:27.406Z",
-      "url": "https://www.dreamworkhq.com/job/b29fdf7d-5e9d-4963-b354-e40331ecb054?utm_source=github&utm_campaign=gh-tech-internships"
-    },
-    {
       "id": "c6120b11-1f90-4b09-9046-52cf9a1c1118",
       "title": "Binance Accelerator Program - Social & Content",
       "company": "Binance",
@@ -612,22 +596,6 @@
       "postedAt": "2026-11-23T21:31:25.000Z",
       "firstIndexedAt": "2026-11-25T00:31:35.467Z",
       "url": "https://www.dreamworkhq.com/job/f208a482-8e56-4021-a518-f6e0d9972abc?utm_source=github&utm_campaign=gh-tech-internships"
-    },
-    {
-      "id": "910f0abe-5b8b-481a-91e8-2211baa449f7",
-      "title": "Software Test Engineering Intern - Space and Embedded Crypto",
-      "company": "General Dynamics Mission Systems",
-      "companyDomain": "gdmissionsystems.com",
-      "location": "Scottsdale, AZ, US",
-      "locationCountryCode": "US",
-      "functionPrimary": "Engineering",
-      "remoteType": "hybrid",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryPeriod": null,
-      "postedAt": "2026-11-19T05:00:00.000Z",
-      "firstIndexedAt": "2026-11-20T01:33:30.041Z",
-      "url": "https://www.dreamworkhq.com/job/910f0abe-5b8b-481a-91e8-2211baa449f7?utm_source=github&utm_campaign=gh-tech-internships"
     },
     {
       "id": "d3f8ebfc-5978-4d79-9d18-21135a10223a",
@@ -724,6 +692,22 @@
       "postedAt": "2026-12-06T00:42:30.444Z",
       "firstIndexedAt": "2026-10-30T06:30:18.650Z",
       "url": "https://www.dreamworkhq.com/job/f98f7355-b869-4574-b3fb-6a330de84d3d?utm_source=github&utm_campaign=gh-tech-internships"
+    },
+    {
+      "id": "acda97e4-5b22-4fee-bf8b-6e082f082b88",
+      "title": "Software Test Engineering Intern - Space and Embedded Crypto",
+      "company": "General Dynamics Mission Systems",
+      "companyDomain": "gdmissionsystems.com",
+      "location": "Scottsdale, AZ, US",
+      "locationCountryCode": "US",
+      "functionPrimary": "Engineering",
+      "remoteType": "hybrid",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryPeriod": null,
+      "postedAt": "2026-10-26T04:00:00.000Z",
+      "firstIndexedAt": "2026-10-26T20:01:22.364Z",
+      "url": "https://www.dreamworkhq.com/job/acda97e4-5b22-4fee-bf8b-6e082f082b88?utm_source=github&utm_campaign=gh-tech-internships"
     },
     {
       "id": "feeff579-bbb7-4bd8-a71b-e1f3ef6cbf5a",
