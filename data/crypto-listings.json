@@ -1,10 +1,26 @@
 {
-  "generatedAt": "2026-12-24T23:52:43.478Z",
+  "generatedAt": "2026-12-25T23:52:50.836Z",
   "source": "https://www.dreamworkhq.com",
   "list": "Tech-Internships-2027",
   "scope": "crypto",
-  "count": 61,
+  "count": 60,
   "listings": [
+    {
+      "id": "610424f6-c66e-49ed-97ed-d98bbad48f7c",
+      "title": "Backend Engineering Intern - Golang/Java",
+      "company": "Bybit",
+      "companyDomain": "bybit.com",
+      "location": "Hong Kong SAR; Kuala Lumpur, Malaysia",
+      "locationCountryCode": "MY",
+      "functionPrimary": "Engineering",
+      "remoteType": "onsite",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryPeriod": null,
+      "postedAt": "2026-12-25T08:37:00.000Z",
+      "firstIndexedAt": "2026-12-25T10:32:54.270Z",
+      "url": "https://www.dreamworkhq.com/job/610424f6-c66e-49ed-97ed-d98bbad48f7c?utm_source=github&utm_campaign=gh-tech-internships"
+    },
     {
       "id": "75b04c5e-ba22-4b85-a340-d5e542ffba74",
       "title": "Database Reliability Engineer Intern",
@@ -742,22 +758,6 @@
       "url": "https://www.dreamworkhq.com/job/ca751caf-e781-43f4-9405-3765fe37c462?utm_source=github&utm_campaign=gh-tech-internships"
     },
     {
-      "id": "3bd3233a-009b-420c-bbb0-9c895bc5ad40",
-      "title": "Software Engineer - Intern (Frontend)",
-      "company": "Merklescience",
-      "companyDomain": "merklescience.com",
-      "location": "Bangalore",
-      "locationCountryCode": "IN",
-      "functionPrimary": "Engineering",
-      "remoteType": null,
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryPeriod": null,
-      "postedAt": "2026-09-28T18:34:13.631Z",
-      "firstIndexedAt": "2026-09-29T17:31:18.767Z",
-      "url": "https://www.dreamworkhq.com/job/3bd3233a-009b-420c-bbb0-9c895bc5ad40?utm_source=github&utm_campaign=gh-tech-internships"
-    },
-    {
       "id": "ff69b4f8-747f-40bc-a219-22db71a69a8d",
       "title": "Crypto Partnership Intern (Summer 2027)",
       "company": "Robinhood",
@@ -772,22 +772,6 @@
       "postedAt": "2026-09-14T12:00:09.000Z",
       "firstIndexedAt": "2026-09-15T10:45:16.780Z",
       "url": "https://www.dreamworkhq.com/job/ff69b4f8-747f-40bc-a219-22db71a69a8d?utm_source=github&utm_campaign=gh-tech-internships"
-    },
-    {
-      "id": "55340783-b58b-401e-93d7-fcf4d31b5436",
-      "title": "Software Engineer(Intern)- Backend",
-      "company": "Merklescience",
-      "companyDomain": "merklescience.com",
-      "location": "Bangalore",
-      "locationCountryCode": "IN",
-      "functionPrimary": "Engineering",
-      "remoteType": "hybrid",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryPeriod": null,
-      "postedAt": "2026-08-07T09:18:19.022Z",
-      "firstIndexedAt": "2026-08-09T18:45:22.659Z",
-      "url": "https://www.dreamworkhq.com/job/55340783-b58b-401e-93d7-fcf4d31b5436?utm_source=github&utm_campaign=gh-tech-internships"
     },
     {
       "id": "a2be243f-2753-455f-aa0e-e1174655ae71",
