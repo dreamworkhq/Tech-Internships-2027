@@ -2,7 +2,7 @@
 
 [← International index](../INTERNATIONAL.md) · [US internships](../README.md) · [Business internships](../BUSINESS.md) · [Crypto internships](../CRYPTO.md)
 
-**2 currently open roles** · Updated **2026-12-24**
+**2 currently open roles** · Updated **2026-12-25**
 
 These roles are grouped by their posted work location. Check each listing for work authorization, visa, and relocation requirements.
 
@@ -14,7 +14,7 @@ These roles are grouped by their posted work location. Check each listing for wo
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **[Uber](https://www.dreamworkhq.com/c/uber.com?utm_source=github&utm_campaign=gh-tech-internships)** | [2027 Software Engineering Internship, Chile](https://www.dreamworkhq.com/job/4ef04987-2a79-4fb1-bcf7-ffc9fc613967?utm_source=github&utm_campaign=gh-tech-internships) | Santiago, Chile (Hybrid) |  | 20d |
+| **[Uber](https://www.dreamworkhq.com/c/uber.com?utm_source=github&utm_campaign=gh-tech-internships)** | [2027 Software Engineering Internship, Chile](https://www.dreamworkhq.com/job/4ef04987-2a79-4fb1-bcf7-ffc9fc613967?utm_source=github&utm_campaign=gh-tech-internships) | Santiago, Chile (Hybrid) |  | 21d |
 | **[NielsenIQ](https://www.dreamworkhq.com/c/nielseniq.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Intern](https://www.dreamworkhq.com/job/1866afe7-1f0b-4bad-956f-9881e87f8335?utm_source=github&utm_campaign=gh-tech-internships) | Santiago, RM, Chile (Hybrid) |  | 1mo |
 
 <!-- TABLE_END -->

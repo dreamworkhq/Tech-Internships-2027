@@ -1,84 +1,500 @@
 {
-  "generatedAt": "2026-12-24T20:10:59.395Z",
+  "generatedAt": "2026-12-25T19:57:59.925Z",
   "source": "https://www.dreamworkhq.com",
   "list": "Tech-Internships-2027",
   "scope": "international",
-  "count": 1536,
+  "count": 1513,
   "partial": true,
   "countryCounts": {
     "AE": 8,
     "AL": 1,
     "AR": 6,
-    "AT": 11,
+    "AT": 12,
     "AU": 3,
     "AZ": 1,
     "BE": 19,
     "BG": 2,
     "BR": 23,
-    "BY": 9,
-    "CA": 136,
-    "CH": 28,
+    "BY": 10,
+    "CA": 133,
+    "CH": 24,
     "CL": 2,
-    "CN": 70,
+    "CN": 69,
     "CO": 3,
-    "CR": 6,
-    "CZ": 7,
-    "DE": 52,
+    "CR": 5,
+    "CZ": 6,
+    "DE": 47,
     "DK": 2,
     "EE": 1,
     "EG": 3,
     "ES": 34,
     "FI": 4,
-    "FR": 59,
-    "GB": 100,
+    "FR": 60,
+    "GB": 99,
     "GR": 2,
     "GT": 1,
-    "HK": 19,
-    "HR": 2,
-    "HU": 6,
+    "HK": 17,
+    "HR": 1,
+    "HU": 7,
     "ID": 15,
     "IE": 16,
-    "IL": 11,
-    "IN": 77,
+    "IL": 10,
+    "IN": 71,
     "IS": 1,
-    "IT": 49,
+    "IT": 52,
     "JP": 22,
     "KH": 1,
     "KR": 7,
     "LK": 5,
     "LT": 2,
-    "LU": 13,
+    "LU": 12,
     "LV": 2,
     "MA": 5,
-    "MX": 32,
-    "MY": 71,
-    "NL": 63,
+    "MX": 29,
+    "MY": 74,
+    "NL": 62,
     "NO": 4,
     "NZ": 2,
     "PE": 5,
-    "PH": 14,
+    "PH": 13,
     "PK": 1,
-    "PL": 48,
+    "PL": 46,
     "PR": 7,
-    "PT": 17,
+    "PT": 16,
     "QA": 1,
     "RO": 6,
     "RS": 5,
     "RU": 1,
     "SA": 7,
     "SE": 6,
-    "SG": 249,
+    "SG": 258,
     "SK": 3,
     "SR": 2,
     "TH": 41,
     "TR": 5,
     "TW": 46,
-    "UA": 6,
-    "VN": 44,
+    "UA": 5,
+    "VN": 38,
     "ZA": 3
   },
   "globalRemoteCount": 1,
   "listings": [
+    {
+      "id": "6ab54598-a3fe-4638-9892-fb1ef670df3e",
+      "title": "AI Engineering Intern",
+      "company": "Clera",
+      "companyDomain": "clera.ai",
+      "location": "Munich",
+      "locationCountryCode": "DE",
+      "remoteType": "onsite",
+      "globalRemote": false,
+      "postedAt": "2026-12-25T17:19:29.042Z",
+      "firstIndexedAt": "2026-12-25T18:15:41.770Z",
+      "url": "https://www.dreamworkhq.com/job/6ab54598-a3fe-4638-9892-fb1ef670df3e?utm_source=github&utm_campaign=gh-tech-internships"
+    },
+    {
+      "id": "4fe30072-c667-4fc1-b580-4bc70ca2f11e",
+      "title": "Business Analyst Intern",
+      "company": "Amazon",
+      "companyDomain": "amazon.com",
+      "location": "CN, 31, Shanghai",
+      "locationCountryCode": "CN",
+      "remoteType": null,
+      "globalRemote": false,
+      "postedAt": "2026-12-25T00:00:00.000Z",
+      "firstIndexedAt": "2026-12-25T13:02:54.828Z",
+      "url": "https://www.dreamworkhq.com/job/4fe30072-c667-4fc1-b580-4bc70ca2f11e?utm_source=github&utm_campaign=gh-tech-internships"
+    },
+    {
+      "id": "610424f6-c66e-49ed-97ed-d98bbad48f7c",
+      "title": "Backend Engineering Intern - Golang/Java",
+      "company": "Bybit",
+      "companyDomain": "bybit.com",
+      "location": "Hong Kong SAR; Kuala Lumpur, Malaysia",
+      "locationCountryCode": "MY",
+      "remoteType": "onsite",
+      "globalRemote": false,
+      "postedAt": "2026-12-25T08:37:00.000Z",
+      "firstIndexedAt": "2026-12-25T10:32:54.270Z",
+      "url": "https://www.dreamworkhq.com/job/610424f6-c66e-49ed-97ed-d98bbad48f7c?utm_source=github&utm_campaign=gh-tech-internships"
+    },
+    {
+      "id": "ec1b79f6-87b8-4010-bc68-35bc2ea52b1a",
+      "title": "AI & Automation Intern",
+      "company": "Stolt-Nielsen",
+      "companyDomain": "stolt-nielsen.com",
+      "location": "Rotterdam, Netherlands",
+      "locationCountryCode": "NL",
+      "remoteType": "hybrid",
+      "globalRemote": false,
+      "postedAt": "2026-12-21T14:33:22.000Z",
+      "firstIndexedAt": "2026-12-25T10:17:02.474Z",
+      "url": "https://www.dreamworkhq.com/job/ec1b79f6-87b8-4010-bc68-35bc2ea52b1a?utm_source=github&utm_campaign=gh-tech-internships"
+    },
+    {
+      "id": "33389f51-e4a8-4390-823a-eb66a0a0c537",
+      "title": "Intern - Tech & AI Automation",
+      "company": "Jll",
+      "companyDomain": "jll.com",
+      "location": "Gurugram, HR",
+      "locationCountryCode": "IN",
+      "remoteType": "onsite",
+      "globalRemote": false,
+      "postedAt": "2026-12-25T17:45:53.581Z",
+      "firstIndexedAt": "2026-12-25T08:54:48.507Z",
+      "url": "https://www.dreamworkhq.com/job/33389f51-e4a8-4390-823a-eb66a0a0c537?utm_source=github&utm_campaign=gh-tech-internships"
+    },
+    {
+      "id": "581273d0-7b51-4d82-8796-0f7fc9aeb56f",
+      "title": "Intern-IT",
+      "company": "Universal Electronics",
+      "companyDomain": "universalelectronics.com",
+      "location": "Bangalore, India",
+      "locationCountryCode": "IN",
+      "remoteType": null,
+      "globalRemote": false,
+      "postedAt": "2026-12-24T03:33:09.000Z",
+      "firstIndexedAt": "2026-12-25T02:38:46.314Z",
+      "url": "https://www.dreamworkhq.com/job/581273d0-7b51-4d82-8796-0f7fc9aeb56f?utm_source=github&utm_campaign=gh-tech-internships"
+    },
+    {
+      "id": "b986bbb1-71e2-4e73-bb40-e49fb1634382",
+      "title": "PhD Intern - Thermal System Design Engineer",
+      "company": "GE Aerospace",
+      "companyDomain": "geaerospace.com",
+      "location": "Bengaluru",
+      "locationCountryCode": "IN",
+      "remoteType": "onsite",
+      "globalRemote": false,
+      "postedAt": "2026-12-24T16:46:00.000Z",
+      "firstIndexedAt": "2026-12-25T02:31:45.788Z",
+      "url": "https://www.dreamworkhq.com/job/b986bbb1-71e2-4e73-bb40-e49fb1634382?utm_source=github&utm_campaign=gh-tech-internships"
+    },
+    {
+      "id": "3230a49e-b507-44cf-9496-93c5533de7b2",
+      "title": "Internship Design Engineering",
+      "company": "Manometric",
+      "companyDomain": "manometric.nl",
+      "location": "Den Haag, Zuid-Holland, Netherlands",
+      "locationCountryCode": "NL",
+      "remoteType": "onsite",
+      "globalRemote": false,
+      "postedAt": "2021-07-30T10:33:47.000Z",
+      "firstIndexedAt": "2026-12-25T01:15:27.805Z",
+      "url": "https://www.dreamworkhq.com/job/3230a49e-b507-44cf-9496-93c5533de7b2?utm_source=github&utm_campaign=gh-tech-internships"
+    },
+    {
+      "id": "717b9afa-3a91-4000-9eaa-c432e3fb7917",
+      "title": "Stage - IEC Data & Performance Intern (F/H)",
+      "company": "Worldline",
+      "companyDomain": "worldline.com",
+      "location": "Courbevoie - La Défense - 92, Ile-De-France, France",
+      "locationCountryCode": "FR",
+      "remoteType": "onsite",
+      "globalRemote": false,
+      "postedAt": "2026-12-07T00:00:00.000Z",
+      "firstIndexedAt": "2026-12-25T01:15:21.901Z",
+      "url": "https://www.dreamworkhq.com/job/717b9afa-3a91-4000-9eaa-c432e3fb7917?utm_source=github&utm_campaign=gh-tech-internships"
+    },
+    {
+      "id": "ca221fbd-b350-4e9e-92c1-392d740c3a2a",
+      "title": "Software Developer Intern",
+      "company": "The NETS Group",
+      "companyDomain": "nets.com.sg",
+      "location": "JKG Tower, Malaysia",
+      "locationCountryCode": "MY",
+      "remoteType": "onsite",
+      "globalRemote": false,
+      "postedAt": "2026-09-07T00:00:00.000Z",
+      "firstIndexedAt": "2026-12-25T01:15:11.265Z",
+      "url": "https://www.dreamworkhq.com/job/ca221fbd-b350-4e9e-92c1-392d740c3a2a?utm_source=github&utm_campaign=gh-tech-internships"
+    },
+    {
+      "id": "d55a737b-329f-48b7-acb5-c8131770ef7a",
+      "title": "Software Tester Intern",
+      "company": "The NETS Group",
+      "companyDomain": "nets.com.sg",
+      "location": "JKG Tower, Malaysia",
+      "locationCountryCode": "MY",
+      "remoteType": "onsite",
+      "globalRemote": false,
+      "postedAt": "2026-09-24T00:00:00.000Z",
+      "firstIndexedAt": "2026-12-25T01:15:11.265Z",
+      "url": "https://www.dreamworkhq.com/job/d55a737b-329f-48b7-acb5-c8131770ef7a?utm_source=github&utm_campaign=gh-tech-internships"
+    },
+    {
+      "id": "4698ddcc-0502-42e4-affe-fdcd92502e84",
+      "title": "Software Tester Intern",
+      "company": "The NETS Group",
+      "companyDomain": "nets.com.sg",
+      "location": "Ubix, Singapore",
+      "locationCountryCode": "SG",
+      "remoteType": "onsite",
+      "globalRemote": false,
+      "postedAt": "2026-08-26T00:00:00.000Z",
+      "firstIndexedAt": "2026-12-25T01:15:11.265Z",
+      "url": "https://www.dreamworkhq.com/job/4698ddcc-0502-42e4-affe-fdcd92502e84?utm_source=github&utm_campaign=gh-tech-internships"
+    },
+    {
+      "id": "87e452ad-7b77-4b09-8f39-5d46303d6328",
+      "title": "Merchant Business (Product) Intern",
+      "company": "The NETS Group",
+      "companyDomain": "nets.com.sg",
+      "location": "Braddell, Singapore",
+      "locationCountryCode": "SG",
+      "remoteType": "onsite",
+      "globalRemote": false,
+      "postedAt": "2026-07-08T00:00:00.000Z",
+      "firstIndexedAt": "2026-12-25T01:15:11.265Z",
+      "url": "https://www.dreamworkhq.com/job/87e452ad-7b77-4b09-8f39-5d46303d6328?utm_source=github&utm_campaign=gh-tech-internships"
+    },
+    {
+      "id": "a1096812-2a12-48f6-ae73-04817c79ca42",
+      "title": "Software Developer Intern",
+      "company": "The NETS Group",
+      "companyDomain": "nets.com.sg",
+      "location": "Braddell, Singapore",
+      "locationCountryCode": "SG",
+      "remoteType": "onsite",
+      "globalRemote": false,
+      "postedAt": "2026-09-22T00:00:00.000Z",
+      "firstIndexedAt": "2026-12-25T01:15:11.265Z",
+      "url": "https://www.dreamworkhq.com/job/a1096812-2a12-48f6-ae73-04817c79ca42?utm_source=github&utm_campaign=gh-tech-internships"
+    },
+    {
+      "id": "eb916851-7bc1-4f02-ad1e-6338e3415bf7",
+      "title": "Security Engineering Intern",
+      "company": "The NETS Group",
+      "companyDomain": "nets.com.sg",
+      "location": "Braddell, Singapore",
+      "locationCountryCode": "SG",
+      "remoteType": "onsite",
+      "globalRemote": false,
+      "postedAt": "2026-10-26T00:00:00.000Z",
+      "firstIndexedAt": "2026-12-25T01:15:11.265Z",
+      "url": "https://www.dreamworkhq.com/job/eb916851-7bc1-4f02-ad1e-6338e3415bf7?utm_source=github&utm_campaign=gh-tech-internships"
+    },
+    {
+      "id": "407eca7c-4572-41c8-a558-871c48eda879",
+      "title": "Business Platform intern",
+      "company": "The NETS Group",
+      "companyDomain": "nets.com.sg",
+      "location": "Braddell, Singapore",
+      "locationCountryCode": "SG",
+      "remoteType": "onsite",
+      "globalRemote": false,
+      "postedAt": "2026-11-06T00:00:00.000Z",
+      "firstIndexedAt": "2026-12-25T01:15:09.084Z",
+      "url": "https://www.dreamworkhq.com/job/407eca7c-4572-41c8-a558-871c48eda879?utm_source=github&utm_campaign=gh-tech-internships"
+    },
+    {
+      "id": "8771267c-7ded-4286-888b-85e38857e564",
+      "title": "IT Engineer Intern, IT enablement",
+      "company": "The NETS Group",
+      "companyDomain": "nets.com.sg",
+      "location": "Braddell, Singapore",
+      "locationCountryCode": "SG",
+      "remoteType": "hybrid",
+      "globalRemote": false,
+      "postedAt": "2026-09-21T00:00:00.000Z",
+      "firstIndexedAt": "2026-12-25T01:15:09.084Z",
+      "url": "https://www.dreamworkhq.com/job/8771267c-7ded-4286-888b-85e38857e564?utm_source=github&utm_campaign=gh-tech-internships"
+    },
+    {
+      "id": "a6a0aae9-6fb1-4b0c-9ed8-8f9928c279e8",
+      "title": "Intern - Business Platform (NETS App)",
+      "company": "The NETS Group",
+      "companyDomain": "nets.com.sg",
+      "location": "Braddell, Singapore",
+      "locationCountryCode": "SG",
+      "remoteType": "onsite",
+      "globalRemote": false,
+      "postedAt": "2026-12-07T00:00:00.000Z",
+      "firstIndexedAt": "2026-12-25T01:15:09.084Z",
+      "url": "https://www.dreamworkhq.com/job/a6a0aae9-6fb1-4b0c-9ed8-8f9928c279e8?utm_source=github&utm_campaign=gh-tech-internships"
+    },
+    {
+      "id": "ac28135e-8408-486f-9ccf-c131410f17bf",
+      "title": "IT Security Intern",
+      "company": "The NETS Group",
+      "companyDomain": "nets.com.sg",
+      "location": "Braddell, Singapore",
+      "locationCountryCode": "SG",
+      "remoteType": "onsite",
+      "globalRemote": false,
+      "postedAt": "2026-09-01T00:00:00.000Z",
+      "firstIndexedAt": "2026-12-25T01:15:09.084Z",
+      "url": "https://www.dreamworkhq.com/job/ac28135e-8408-486f-9ccf-c131410f17bf?utm_source=github&utm_campaign=gh-tech-internships"
+    },
+    {
+      "id": "b681458e-1840-443c-8f33-884e9e107f54",
+      "title": "IT Enablement Engineer Intern",
+      "company": "The NETS Group",
+      "companyDomain": "nets.com.sg",
+      "location": "Braddell, Singapore",
+      "locationCountryCode": "SG",
+      "remoteType": "hybrid",
+      "globalRemote": false,
+      "postedAt": "2026-10-08T00:00:00.000Z",
+      "firstIndexedAt": "2026-12-25T01:15:09.084Z",
+      "url": "https://www.dreamworkhq.com/job/b681458e-1840-443c-8f33-884e9e107f54?utm_source=github&utm_campaign=gh-tech-internships"
+    },
+    {
+      "id": "d433c9a0-c193-47d0-8acb-f21d6c2b15ae",
+      "title": "Intern, Merchant Business",
+      "company": "The NETS Group",
+      "companyDomain": "nets.com.sg",
+      "location": "Braddell, Singapore",
+      "locationCountryCode": "SG",
+      "remoteType": "onsite",
+      "globalRemote": false,
+      "postedAt": "2026-11-24T00:00:00.000Z",
+      "firstIndexedAt": "2026-12-25T01:15:09.084Z",
+      "url": "https://www.dreamworkhq.com/job/d433c9a0-c193-47d0-8acb-f21d6c2b15ae?utm_source=github&utm_campaign=gh-tech-internships"
+    },
+    {
+      "id": "e9a25153-5340-4d1f-aa18-26c70038936e",
+      "title": "Cybersecurity Intern",
+      "company": "The NETS Group",
+      "companyDomain": "nets.com.sg",
+      "location": "Braddell, Singapore",
+      "locationCountryCode": "SG",
+      "remoteType": "onsite",
+      "globalRemote": false,
+      "postedAt": "2026-10-02T00:00:00.000Z",
+      "firstIndexedAt": "2026-12-25T01:15:09.084Z",
+      "url": "https://www.dreamworkhq.com/job/e9a25153-5340-4d1f-aa18-26c70038936e?utm_source=github&utm_campaign=gh-tech-internships"
+    },
+    {
+      "id": "40250856-6677-4be6-b2d5-16355d7ac935",
+      "title": "Internship Software Developer",
+      "company": "Agfa-Gevaert NV",
+      "companyDomain": "agfa.com",
+      "location": "Wien, Austria",
+      "locationCountryCode": "AT",
+      "remoteType": null,
+      "globalRemote": false,
+      "postedAt": null,
+      "firstIndexedAt": "2026-12-25T01:15:08.413Z",
+      "url": "https://www.dreamworkhq.com/job/40250856-6677-4be6-b2d5-16355d7ac935?utm_source=github&utm_campaign=gh-tech-internships"
+    },
+    {
+      "id": "d4130974-6f20-41e3-8ad7-d88b1a5e98ea",
+      "title": "Front-End (VueJS) Developer Intern",
+      "company": "Butopêa",
+      "companyDomain": "butopea.com",
+      "location": "Budapest, , Hungary",
+      "locationCountryCode": "HU",
+      "remoteType": "onsite",
+      "globalRemote": false,
+      "postedAt": "2026-04-08T15:23:38.879Z",
+      "firstIndexedAt": "2026-12-25T01:15:07.365Z",
+      "url": "https://www.dreamworkhq.com/job/d4130974-6f20-41e3-8ad7-d88b1a5e98ea?utm_source=github&utm_campaign=gh-tech-internships"
+    },
+    {
+      "id": "48f8de03-28c1-4de3-be8b-5fbeb792fd07",
+      "title": "WeLab Bank - Intern, Bancassurance",
+      "company": "WeLab",
+      "companyDomain": "welab.co",
+      "location": "Quarry Bay, Hong Kong",
+      "locationCountryCode": "HK",
+      "remoteType": "onsite",
+      "globalRemote": false,
+      "postedAt": "2026-12-09T00:00:00.000Z",
+      "firstIndexedAt": "2026-12-25T01:03:14.758Z",
+      "url": "https://www.dreamworkhq.com/job/48f8de03-28c1-4de3-be8b-5fbeb792fd07?utm_source=github&utm_campaign=gh-tech-internships"
+    },
+    {
+      "id": "d88fb1bd-b510-44ac-b01c-4ed5237e98cb",
+      "title": "Internship - ETL Developer",
+      "company": "ATA IT",
+      "companyDomain": "ata-it-th.com",
+      "location": "Sathorn, Bangkok, Thailand",
+      "locationCountryCode": "TH",
+      "remoteType": "hybrid",
+      "globalRemote": false,
+      "postedAt": "2025-09-30T00:00:00.000Z",
+      "firstIndexedAt": "2026-12-25T01:00:50.869Z",
+      "url": "https://www.dreamworkhq.com/job/d88fb1bd-b510-44ac-b01c-4ed5237e98cb?utm_source=github&utm_campaign=gh-tech-internships"
+    },
+    {
+      "id": "bc5ea4a2-8635-447b-976e-22f44675ba01",
+      "title": "Software Engineer Intern - Digital Assurance Team",
+      "company": "KPMG",
+      "companyDomain": "kpmg.com",
+      "location": null,
+      "locationCountryCode": "IT",
+      "remoteType": "hybrid",
+      "globalRemote": false,
+      "postedAt": null,
+      "firstIndexedAt": "2026-12-25T00:47:09.628Z",
+      "url": "https://www.dreamworkhq.com/job/bc5ea4a2-8635-447b-976e-22f44675ba01?utm_source=github&utm_campaign=gh-tech-internships"
+    },
+    {
+      "id": "3362e043-419a-48bb-8e0d-9b47597eca45",
+      "title": "Junior Consultant (Intern) | Microsoft Business Applications, Low Code & AI",
+      "company": "KPMG",
+      "companyDomain": "kpmg.com",
+      "location": null,
+      "locationCountryCode": "IT",
+      "remoteType": "hybrid",
+      "globalRemote": false,
+      "postedAt": null,
+      "firstIndexedAt": "2026-12-25T00:47:05.730Z",
+      "url": "https://www.dreamworkhq.com/job/3362e043-419a-48bb-8e0d-9b47597eca45?utm_source=github&utm_campaign=gh-tech-internships"
+    },
+    {
+      "id": "ab895d8c-005f-422e-9041-0fbe51256a1d",
+      "title": "Junior Consultant SAP BTP Data & Analytics (Intern)",
+      "company": "KPMG",
+      "companyDomain": "kpmg.com",
+      "location": null,
+      "locationCountryCode": "IT",
+      "remoteType": "hybrid",
+      "globalRemote": false,
+      "postedAt": null,
+      "firstIndexedAt": "2026-12-25T00:47:05.730Z",
+      "url": "https://www.dreamworkhq.com/job/ab895d8c-005f-422e-9041-0fbe51256a1d?utm_source=github&utm_campaign=gh-tech-internships"
+    },
+    {
+      "id": "84c3e140-7fff-476e-b124-d4fae6886cb7",
+      "title": "Software Developer Co-op",
+      "company": "Encepta",
+      "companyDomain": "encepta.net",
+      "location": "Burnaby, British Columbia, Canada",
+      "locationCountryCode": "CA",
+      "remoteType": "hybrid",
+      "globalRemote": false,
+      "postedAt": "2026-12-22T00:00:00.000Z",
+      "firstIndexedAt": "2026-12-25T00:46:25.801Z",
+      "url": "https://www.dreamworkhq.com/job/84c3e140-7fff-476e-b124-d4fae6886cb7?utm_source=github&utm_campaign=gh-tech-internships"
+    },
+    {
+      "id": "e512c9b1-4178-408f-beab-2e5909802a0c",
+      "title": "Data Architecture Co-op",
+      "company": "Encepta",
+      "companyDomain": "encepta.net",
+      "location": "Burnaby, British Columbia, Canada",
+      "locationCountryCode": "CA",
+      "remoteType": "hybrid",
+      "globalRemote": false,
+      "postedAt": "2026-12-24T00:00:00.000Z",
+      "firstIndexedAt": "2026-12-25T00:46:25.801Z",
+      "url": "https://www.dreamworkhq.com/job/e512c9b1-4178-408f-beab-2e5909802a0c?utm_source=github&utm_campaign=gh-tech-internships"
+    },
+    {
+      "id": "74c39d6c-f52b-4494-9e6e-39db33cf1478",
+      "title": "Product Manager Technical (PMT) Intern - Summer 2027",
+      "company": "Amazon",
+      "companyDomain": "amazon.com",
+      "location": "CA, BC, Vancouver",
+      "locationCountryCode": "CA",
+      "remoteType": "onsite",
+      "globalRemote": false,
+      "postedAt": "2026-12-24T00:00:00.000Z",
+      "firstIndexedAt": "2026-12-24T21:02:49.427Z",
+      "url": "https://www.dreamworkhq.com/job/74c39d6c-f52b-4494-9e6e-39db33cf1478?utm_source=github&utm_campaign=gh-tech-internships"
+    },
     {
       "id": "43942a7c-91d0-4a7c-a248-240c46d0b10c",
       "title": "Coffee Machine Innovation Intern",
@@ -218,7 +634,7 @@
       "locationCountryCode": "DE",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-23T13:09:44.866Z",
+      "postedAt": "2026-12-24T01:27:35.506Z",
       "firstIndexedAt": "2026-12-24T09:23:46.833Z",
       "url": "https://www.dreamworkhq.com/job/02dc8491-45fb-419c-944e-8411b90f7474?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -296,7 +712,7 @@
       "locationCountryCode": "CA",
       "remoteType": "hybrid",
       "globalRemote": false,
-      "postedAt": "2026-12-23T08:34:21.385Z",
+      "postedAt": "2026-12-23T20:50:13.280Z",
       "firstIndexedAt": "2026-12-24T03:23:17.253Z",
       "url": "https://www.dreamworkhq.com/job/6bdeecf4-3000-4f12-8db9-53be3efc3f08?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -353,19 +769,6 @@
       "url": "https://www.dreamworkhq.com/job/62504298-9f75-4d7a-b764-4323db9ead42?utm_source=github&utm_campaign=gh-tech-internships"
     },
     {
-      "id": "2a9ddc7f-d23a-4412-8b51-d6caa8388940",
-      "title": "Data Architecture Co-op",
-      "company": "Encepta",
-      "companyDomain": "encepta.com",
-      "location": "Burnaby, British Columbia, V5C 6A8, Canada",
-      "locationCountryCode": "CA",
-      "remoteType": null,
-      "globalRemote": false,
-      "postedAt": "2026-12-23T07:24:38.000Z",
-      "firstIndexedAt": "2026-12-24T02:32:33.700Z",
-      "url": "https://www.dreamworkhq.com/job/2a9ddc7f-d23a-4412-8b51-d6caa8388940?utm_source=github&utm_campaign=gh-tech-internships"
-    },
-    {
       "id": "13e00332-a89a-4e05-ad9f-d91115eae68a",
       "title": "App UI Creative Intern",
       "company": "Broadway",
@@ -377,32 +780,6 @@
       "postedAt": "2026-12-23T16:46:23.000Z",
       "firstIndexedAt": "2026-12-24T02:32:27.303Z",
       "url": "https://www.dreamworkhq.com/job/13e00332-a89a-4e05-ad9f-d91115eae68a?utm_source=github&utm_campaign=gh-tech-internships"
-    },
-    {
-      "id": "f5a9edd8-7275-404f-a5d7-a2277cb4d9e2",
-      "title": "IT Intern",
-      "company": "Johnson Controls",
-      "companyDomain": "adtsecurity.com.ar",
-      "location": "Bengaluru-Karnataka-India",
-      "locationCountryCode": "IN",
-      "remoteType": "onsite",
-      "globalRemote": false,
-      "postedAt": "2026-12-23T11:45:03.000Z",
-      "firstIndexedAt": "2026-12-24T02:32:05.234Z",
-      "url": "https://www.dreamworkhq.com/job/f5a9edd8-7275-404f-a5d7-a2277cb4d9e2?utm_source=github&utm_campaign=gh-tech-internships"
-    },
-    {
-      "id": "4ae5a8e0-ba47-4db0-b2b5-c9ce8af58a1f",
-      "title": "Software Developer Co-op",
-      "company": "Encepta",
-      "companyDomain": "encepta.com",
-      "location": "Burnaby, British Columbia, V5C 6A8, Canada",
-      "locationCountryCode": "CA",
-      "remoteType": null,
-      "globalRemote": false,
-      "postedAt": "2026-12-23T08:05:11.000Z",
-      "firstIndexedAt": "2026-12-24T02:31:52.668Z",
-      "url": "https://www.dreamworkhq.com/job/4ae5a8e0-ba47-4db0-b2b5-c9ce8af58a1f?utm_source=github&utm_campaign=gh-tech-internships"
     },
     {
       "id": "8e03fd56-8680-4fdf-a6da-dbcc181f96fb",
@@ -634,22 +1011,9 @@
       "locationCountryCode": "NL",
       "remoteType": "hybrid",
       "globalRemote": false,
-      "postedAt": "2026-12-23T13:11:47.692Z",
+      "postedAt": "2026-12-23T16:35:16.397Z",
       "firstIndexedAt": "2026-12-23T19:37:35.134Z",
       "url": "https://www.dreamworkhq.com/job/c5cf1180-2cad-4c23-b68c-83b6e28e8d4a?utm_source=github&utm_campaign=gh-tech-internships"
-    },
-    {
-      "id": "cd67ef72-d86f-4bde-b71b-a06ac6846032",
-      "title": "PhD Intern - Thermal System Design Engineer",
-      "company": "GE Aerospace",
-      "companyDomain": "geaerospace.com",
-      "location": "Bengaluru",
-      "locationCountryCode": "IN",
-      "remoteType": "onsite",
-      "globalRemote": false,
-      "postedAt": "2026-12-23T13:25:07.305Z",
-      "firstIndexedAt": "2026-12-23T17:50:41.220Z",
-      "url": "https://www.dreamworkhq.com/job/cd67ef72-d86f-4bde-b71b-a06ac6846032?utm_source=github&utm_campaign=gh-tech-internships"
     },
     {
       "id": "96ddbe27-a3fa-48c4-93d7-2e3db27c0759",
@@ -660,7 +1024,7 @@
       "locationCountryCode": "PL",
       "remoteType": "hybrid",
       "globalRemote": false,
-      "postedAt": "2026-12-23T19:10:59.939Z",
+      "postedAt": "2026-12-23T08:55:58.328Z",
       "firstIndexedAt": "2026-12-23T17:46:27.431Z",
       "url": "https://www.dreamworkhq.com/job/96ddbe27-a3fa-48c4-93d7-2e3db27c0759?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -712,7 +1076,7 @@
       "locationCountryCode": "PL",
       "remoteType": "hybrid",
       "globalRemote": false,
-      "postedAt": "2026-12-23T19:10:59.938Z",
+      "postedAt": "2026-12-23T08:55:58.328Z",
       "firstIndexedAt": "2026-12-23T15:27:40.768Z",
       "url": "https://www.dreamworkhq.com/job/5b6ce6ff-2075-4342-a49a-10d72a52cb63?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -777,7 +1141,7 @@
       "locationCountryCode": "IE",
       "remoteType": "hybrid",
       "globalRemote": false,
-      "postedAt": "2026-12-23T18:15:36.236Z",
+      "postedAt": "2026-12-23T09:42:43.341Z",
       "firstIndexedAt": "2026-12-23T12:18:41.815Z",
       "url": "https://www.dreamworkhq.com/job/0f001558-73e8-4a56-a73b-60f16997f378?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -790,7 +1154,7 @@
       "locationCountryCode": "SA",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-23T15:02:29.993Z",
+      "postedAt": "2026-12-23T16:22:45.848Z",
       "firstIndexedAt": "2026-12-23T12:13:53.463Z",
       "url": "https://www.dreamworkhq.com/job/86750274-db75-48e1-8dee-84b69082d4f6?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -803,7 +1167,7 @@
       "locationCountryCode": "MY",
       "remoteType": null,
       "globalRemote": false,
-      "postedAt": "2026-12-23T08:21:10.294Z",
+      "postedAt": "2026-12-23T20:42:54.567Z",
       "firstIndexedAt": "2026-12-23T10:59:22.337Z",
       "url": "https://www.dreamworkhq.com/job/fbcc11cd-65a3-4ef9-b9d4-c5921e6690f6?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -816,7 +1180,7 @@
       "locationCountryCode": "SG",
       "remoteType": "remote",
       "globalRemote": false,
-      "postedAt": "2026-12-22T17:19:16.922Z",
+      "postedAt": "2026-12-22T08:36:05.667Z",
       "firstIndexedAt": "2026-12-23T09:37:52.481Z",
       "url": "https://www.dreamworkhq.com/job/8e25f09b-7263-46b7-a824-ed1f6d02c469?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -829,7 +1193,7 @@
       "locationCountryCode": "SG",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-22T17:19:16.922Z",
+      "postedAt": "2026-12-22T08:36:05.667Z",
       "firstIndexedAt": "2026-12-23T09:37:52.481Z",
       "url": "https://www.dreamworkhq.com/job/e33a7465-e032-4dc0-a7ff-1b7ebcd867fd?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -959,7 +1323,7 @@
       "locationCountryCode": "HK",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-23T16:50:39.674Z",
+      "postedAt": "2026-12-24T05:12:39.467Z",
       "firstIndexedAt": "2026-12-23T03:08:15.935Z",
       "url": "https://www.dreamworkhq.com/job/74def6eb-c65b-459e-ac50-02e2a1a3f912?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -1050,7 +1414,7 @@
       "locationCountryCode": "MX",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-21T13:25:07.305Z",
+      "postedAt": "2026-12-21T16:03:45.184Z",
       "firstIndexedAt": "2026-12-23T02:23:14.188Z",
       "url": "https://www.dreamworkhq.com/job/33b2d2a4-b2f3-45dd-bc71-8014714dbc8a?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -1076,7 +1440,7 @@
       "locationCountryCode": "MX",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-22T14:43:07.147Z",
+      "postedAt": "2026-12-22T17:00:39.394Z",
       "firstIndexedAt": "2026-12-23T02:07:20.023Z",
       "url": "https://www.dreamworkhq.com/job/da3ab773-919a-4f77-9dba-b13148eb093e?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -1089,7 +1453,7 @@
       "locationCountryCode": "JP",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-21T19:50:32.707Z",
+      "postedAt": "2026-12-21T10:42:59.520Z",
       "firstIndexedAt": "2026-12-23T01:52:22.346Z",
       "url": "https://www.dreamworkhq.com/job/20046c53-c03f-4b09-809b-eff933e542e4?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -1102,7 +1466,7 @@
       "locationCountryCode": "ID",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-21T19:50:32.707Z",
+      "postedAt": "2026-12-21T10:42:59.520Z",
       "firstIndexedAt": "2026-12-23T01:52:22.346Z",
       "url": "https://www.dreamworkhq.com/job/37b9aa8b-5738-45a4-9cd3-3eef721a4c5e?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -1115,7 +1479,7 @@
       "locationCountryCode": "JP",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-21T19:50:32.707Z",
+      "postedAt": "2026-12-21T10:42:59.520Z",
       "firstIndexedAt": "2026-12-23T01:52:22.346Z",
       "url": "https://www.dreamworkhq.com/job/4c691072-ac43-40c2-a1b9-7ee1befcb5e1?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -1128,7 +1492,7 @@
       "locationCountryCode": "ID",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-21T19:50:32.707Z",
+      "postedAt": "2026-12-21T10:42:59.520Z",
       "firstIndexedAt": "2026-12-23T01:52:22.346Z",
       "url": "https://www.dreamworkhq.com/job/654eed48-bf19-4770-a994-884b0c07fe61?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -1141,7 +1505,7 @@
       "locationCountryCode": "ID",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-21T19:50:32.707Z",
+      "postedAt": "2026-12-21T10:42:59.520Z",
       "firstIndexedAt": "2026-12-23T01:52:22.346Z",
       "url": "https://www.dreamworkhq.com/job/74551951-8ce2-4c9b-bed6-14c76cccf1a8?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -1154,7 +1518,7 @@
       "locationCountryCode": "JP",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-21T19:50:32.707Z",
+      "postedAt": "2026-12-21T10:42:59.520Z",
       "firstIndexedAt": "2026-12-23T01:52:22.346Z",
       "url": "https://www.dreamworkhq.com/job/779e8eab-834b-4e7b-9e31-b0ab3c0f9a25?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -1167,7 +1531,7 @@
       "locationCountryCode": "JP",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-21T19:50:32.707Z",
+      "postedAt": "2026-12-21T10:42:59.520Z",
       "firstIndexedAt": "2026-12-23T01:52:22.346Z",
       "url": "https://www.dreamworkhq.com/job/7af2e64f-7bd3-4d7f-8aa9-adcfc1c5bff9?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -1180,7 +1544,7 @@
       "locationCountryCode": "ID",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-21T19:50:32.707Z",
+      "postedAt": "2026-12-21T10:42:59.520Z",
       "firstIndexedAt": "2026-12-23T01:52:22.346Z",
       "url": "https://www.dreamworkhq.com/job/970f98b1-e6c4-4479-8ba6-936fd3fcb8c1?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -1193,7 +1557,7 @@
       "locationCountryCode": "MY",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-21T19:50:32.707Z",
+      "postedAt": "2026-12-21T10:42:59.520Z",
       "firstIndexedAt": "2026-12-23T01:52:22.346Z",
       "url": "https://www.dreamworkhq.com/job/16b96177-b290-43b3-b27e-b37dc0538983?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -1206,7 +1570,7 @@
       "locationCountryCode": "MY",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-21T19:50:32.707Z",
+      "postedAt": "2026-12-21T10:42:59.520Z",
       "firstIndexedAt": "2026-12-23T01:52:22.346Z",
       "url": "https://www.dreamworkhq.com/job/47f8dd75-dde6-4380-b742-09628e6c4449?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -1219,7 +1583,7 @@
       "locationCountryCode": "MY",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-21T19:50:32.707Z",
+      "postedAt": "2026-12-21T10:42:59.520Z",
       "firstIndexedAt": "2026-12-23T01:52:22.346Z",
       "url": "https://www.dreamworkhq.com/job/8e635bd5-ca91-4bbd-b7b2-9d6bcc177bba?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -1232,7 +1596,7 @@
       "locationCountryCode": "SG",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-21T19:50:32.707Z",
+      "postedAt": "2026-12-21T10:42:59.520Z",
       "firstIndexedAt": "2026-12-23T01:52:22.346Z",
       "url": "https://www.dreamworkhq.com/job/158608cc-3903-4791-9a1a-ff59931a012e?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -1245,7 +1609,7 @@
       "locationCountryCode": "SG",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-21T19:50:32.707Z",
+      "postedAt": "2026-12-21T10:42:59.520Z",
       "firstIndexedAt": "2026-12-23T01:52:22.346Z",
       "url": "https://www.dreamworkhq.com/job/2611ae17-f0d8-4ccf-b468-c59a5625820d?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -1258,7 +1622,7 @@
       "locationCountryCode": "SG",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-21T19:50:32.707Z",
+      "postedAt": "2026-12-21T10:42:59.520Z",
       "firstIndexedAt": "2026-12-23T01:52:22.346Z",
       "url": "https://www.dreamworkhq.com/job/40acc008-8a1a-4e0c-8edf-b578145ed664?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -1271,7 +1635,7 @@
       "locationCountryCode": "SG",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-21T19:50:32.707Z",
+      "postedAt": "2026-12-21T10:42:59.520Z",
       "firstIndexedAt": "2026-12-23T01:52:22.346Z",
       "url": "https://www.dreamworkhq.com/job/68570b28-096b-4557-9a5c-d2fe689ffef2?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -1284,7 +1648,7 @@
       "locationCountryCode": "SG",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-21T19:50:32.707Z",
+      "postedAt": "2026-12-21T10:42:59.520Z",
       "firstIndexedAt": "2026-12-23T01:52:22.346Z",
       "url": "https://www.dreamworkhq.com/job/6af9b8b0-cbff-414e-852a-d6bcd05bb79a?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -1297,7 +1661,7 @@
       "locationCountryCode": "SG",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-21T19:50:32.707Z",
+      "postedAt": "2026-12-21T10:42:59.520Z",
       "firstIndexedAt": "2026-12-23T01:52:22.346Z",
       "url": "https://www.dreamworkhq.com/job/b0bf7db9-f4d3-486a-9e3a-4ac26dd0fc65?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -1310,7 +1674,7 @@
       "locationCountryCode": "SG",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-21T19:50:32.707Z",
+      "postedAt": "2026-12-21T10:42:59.520Z",
       "firstIndexedAt": "2026-12-23T01:52:22.346Z",
       "url": "https://www.dreamworkhq.com/job/b25a5740-670d-4c5d-bcf3-0bc401a94ad3?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -1323,7 +1687,7 @@
       "locationCountryCode": "SG",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-21T19:50:32.707Z",
+      "postedAt": "2026-12-21T10:42:59.520Z",
       "firstIndexedAt": "2026-12-23T01:52:22.346Z",
       "url": "https://www.dreamworkhq.com/job/b5c111d3-1e9a-436d-b0a8-b1eafe0ef450?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -1336,7 +1700,7 @@
       "locationCountryCode": "TH",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-21T19:50:32.707Z",
+      "postedAt": "2026-12-21T10:42:59.520Z",
       "firstIndexedAt": "2026-12-23T01:52:22.346Z",
       "url": "https://www.dreamworkhq.com/job/c1a8d676-c5c2-411a-8663-719767cce967?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -1486,7 +1850,7 @@
     {
       "id": "03f72c07-5df2-4381-aba0-1c1b54b0e28a",
       "title": "Summer Internship 2027 – AI-Based Fault Detection in Wind Turbines",
-      "company": "Statkraft1",
+      "company": "Statkraft",
       "companyDomain": "statkraft.com",
       "location": "Oslo, Oslo County, Norway",
       "locationCountryCode": "NO",
@@ -1499,7 +1863,7 @@
     {
       "id": "18901e49-1bdb-4df8-9d34-4417228603c6",
       "title": "Summer Internship 2027 – Data-Driven Wind Turbine Health Assessment",
-      "company": "Statkraft1",
+      "company": "Statkraft",
       "companyDomain": "statkraft.com",
       "location": "Oslo, Oslo County, Norway",
       "locationCountryCode": "NO",
@@ -1635,7 +1999,7 @@
       "locationCountryCode": "CA",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-22T08:54:54.932Z",
+      "postedAt": "2026-12-22T18:18:50.213Z",
       "firstIndexedAt": "2026-12-23T00:53:57.836Z",
       "url": "https://www.dreamworkhq.com/job/bb0549bc-6830-4346-bf95-d9743766c626?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -2160,19 +2524,6 @@
       "url": "https://www.dreamworkhq.com/job/25bcc54e-28b5-4584-8610-da8429344526?utm_source=github&utm_campaign=gh-tech-internships"
     },
     {
-      "id": "8822a3c8-ce83-4a88-9bc4-ca78bc31c54d",
-      "title": "SAP Basis & Security - Intern",
-      "company": "Precision Drilling Corporation",
-      "companyDomain": "precisiondrilling.com",
-      "location": "Calgary, Alberta, CANADA",
-      "locationCountryCode": "CA",
-      "remoteType": "onsite",
-      "globalRemote": false,
-      "postedAt": null,
-      "firstIndexedAt": "2026-12-23T00:45:45.472Z",
-      "url": "https://www.dreamworkhq.com/job/8822a3c8-ce83-4a88-9bc4-ca78bc31c54d?utm_source=github&utm_campaign=gh-tech-internships"
-    },
-    {
       "id": "5d56daef-9d90-4731-bf0b-ac43d457b01d",
       "title": "IT Service Desk Intern",
       "company": "Precision Drilling Corporation",
@@ -2184,6 +2535,19 @@
       "postedAt": null,
       "firstIndexedAt": "2026-12-23T00:45:45.472Z",
       "url": "https://www.dreamworkhq.com/job/5d56daef-9d90-4731-bf0b-ac43d457b01d?utm_source=github&utm_campaign=gh-tech-internships"
+    },
+    {
+      "id": "8822a3c8-ce83-4a88-9bc4-ca78bc31c54d",
+      "title": "SAP Basis & Security - Intern",
+      "company": "Precision Drilling Corporation",
+      "companyDomain": "precisiondrilling.com",
+      "location": "Calgary, Alberta, CANADA",
+      "locationCountryCode": "CA",
+      "remoteType": "onsite",
+      "globalRemote": false,
+      "postedAt": null,
+      "firstIndexedAt": "2026-12-23T00:45:45.472Z",
+      "url": "https://www.dreamworkhq.com/job/8822a3c8-ce83-4a88-9bc4-ca78bc31c54d?utm_source=github&utm_campaign=gh-tech-internships"
     },
     {
       "id": "88a06daf-9009-4dc8-9ca5-41ef4b1704d7",
@@ -2220,7 +2584,7 @@
       "locationCountryCode": "PL",
       "remoteType": null,
       "globalRemote": false,
-      "postedAt": "2026-12-22T12:58:08.254Z",
+      "postedAt": "2026-12-23T01:11:38.417Z",
       "firstIndexedAt": "2026-12-23T00:02:54.671Z",
       "url": "https://www.dreamworkhq.com/job/4a175cad-11a9-4b35-9428-20aaf0036eb5?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -2233,7 +2597,7 @@
       "locationCountryCode": "IE",
       "remoteType": "hybrid",
       "globalRemote": false,
-      "postedAt": "2026-12-21T18:15:36.236Z",
+      "postedAt": "2026-12-21T09:42:43.836Z",
       "firstIndexedAt": "2026-12-22T21:38:00.702Z",
       "url": "https://www.dreamworkhq.com/job/a12f91a4-08c3-418f-b46f-8a34f72b4d9d?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -2246,7 +2610,7 @@
       "locationCountryCode": "CA",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-22T08:50:10.794Z",
+      "postedAt": "2026-12-22T09:27:27.630Z",
       "firstIndexedAt": "2026-12-22T21:27:27.623Z",
       "url": "https://www.dreamworkhq.com/job/6137fd1a-0231-48a6-bd32-eec0ab7abbfa?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -2316,19 +2680,6 @@
       "url": "https://www.dreamworkhq.com/job/90715ce5-02e3-4b90-a302-3e5a4eae06f6?utm_source=github&utm_campaign=gh-tech-internships"
     },
     {
-      "id": "3b8cbc35-cf41-4938-8a01-a06483565342",
-      "title": "Software Developer Intern",
-      "company": "CheckPointSoftwareTechnologies2",
-      "companyDomain": "checkpoint.com",
-      "location": "Tel Aviv-Yafo, , Israel",
-      "locationCountryCode": "IL",
-      "remoteType": "hybrid",
-      "globalRemote": false,
-      "postedAt": "2026-12-22T15:10:52.982Z",
-      "firstIndexedAt": "2026-12-22T21:00:30.227Z",
-      "url": "https://www.dreamworkhq.com/job/3b8cbc35-cf41-4938-8a01-a06483565342?utm_source=github&utm_campaign=gh-tech-internships"
-    },
-    {
       "id": "280d471f-b5eb-4053-8703-4c3607b01502",
       "title": "FPGA IP Logic Design Engineer Intern",
       "company": "Altera",
@@ -2350,7 +2701,7 @@
       "locationCountryCode": "PL",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-22T14:25:06.535Z",
+      "postedAt": "2026-12-23T02:40:00.695Z",
       "firstIndexedAt": "2026-12-22T19:51:54.498Z",
       "url": "https://www.dreamworkhq.com/job/261b753d-3fcf-45c5-aeca-938ece29329b?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -2415,7 +2766,7 @@
       "locationCountryCode": "IN",
       "remoteType": "hybrid",
       "globalRemote": false,
-      "postedAt": "2026-12-22T11:12:48.854Z",
+      "postedAt": "2026-12-22T14:36:04.068Z",
       "firstIndexedAt": "2026-12-22T18:56:53.916Z",
       "url": "https://www.dreamworkhq.com/job/6e5677cc-8100-428d-a7ae-7833b40a9c66?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -2532,7 +2883,7 @@
       "locationCountryCode": "NL",
       "remoteType": "hybrid",
       "globalRemote": false,
-      "postedAt": "2026-12-22T13:11:47.692Z",
+      "postedAt": "2026-12-22T16:35:16.397Z",
       "firstIndexedAt": "2026-12-22T14:57:26.793Z",
       "url": "https://www.dreamworkhq.com/job/19d46ed7-d914-4959-a999-9d6fd6ea356a?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -2545,7 +2896,7 @@
       "locationCountryCode": "NL",
       "remoteType": "hybrid",
       "globalRemote": false,
-      "postedAt": "2026-12-21T13:11:47.693Z",
+      "postedAt": "2026-12-21T16:35:16.397Z",
       "firstIndexedAt": "2026-12-22T14:57:26.793Z",
       "url": "https://www.dreamworkhq.com/job/a7a52c30-7a49-4261-97ca-c2c7a21e3492?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -2558,7 +2909,7 @@
       "locationCountryCode": "NL",
       "remoteType": "hybrid",
       "globalRemote": false,
-      "postedAt": "2026-12-21T13:11:47.692Z",
+      "postedAt": "2026-12-21T16:35:16.397Z",
       "firstIndexedAt": "2026-12-22T14:57:26.793Z",
       "url": "https://www.dreamworkhq.com/job/f18fde7a-dada-49a9-b8ff-ed4f9232d823?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -2597,7 +2948,7 @@
       "locationCountryCode": "DE",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-22T11:57:38.584Z",
+      "postedAt": "2026-12-22T17:07:52.068Z",
       "firstIndexedAt": "2026-12-22T12:54:19.332Z",
       "url": "https://www.dreamworkhq.com/job/4bd2362c-bb95-4ae0-9664-15972a934ccd?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -2623,14 +2974,14 @@
       "locationCountryCode": "MY",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-22T10:39:46.051Z",
+      "postedAt": "2026-12-22T15:01:30.720Z",
       "firstIndexedAt": "2026-12-22T11:30:59.023Z",
       "url": "https://www.dreamworkhq.com/job/d13d4410-b0b1-4afd-8094-0585570cb498?utm_source=github&utm_campaign=gh-tech-internships"
     },
     {
       "id": "923d9c48-e619-47a4-ad23-53f3196e7cf8",
       "title": "Brand Ads Data Analyst Intern Spain",
-      "company": "DeliveryHero",
+      "company": "Delivery Hero",
       "companyDomain": "deliveryhero.com",
       "location": "Madrid, , Spain",
       "locationCountryCode": "ES",
@@ -2701,7 +3052,7 @@
       "locationCountryCode": "PL",
       "remoteType": "hybrid",
       "globalRemote": false,
-      "postedAt": "2026-12-21T20:05:36.721Z",
+      "postedAt": "2026-12-21T18:08:29.515Z",
       "firstIndexedAt": "2026-12-22T06:52:04.314Z",
       "url": "https://www.dreamworkhq.com/job/23287fcd-f43a-4777-b8b1-850e113c50c8?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -2714,14 +3065,14 @@
       "locationCountryCode": "PL",
       "remoteType": "hybrid",
       "globalRemote": false,
-      "postedAt": "2026-12-21T20:05:36.721Z",
+      "postedAt": "2026-12-21T18:08:29.515Z",
       "firstIndexedAt": "2026-12-22T06:52:04.314Z",
       "url": "https://www.dreamworkhq.com/job/cded2366-59e3-4774-a8aa-13f93c342045?utm_source=github&utm_campaign=gh-tech-internships"
     },
     {
       "id": "da5c2906-ad89-48c3-8e2d-d469a77336cf",
       "title": "Internship AI Product Engineering",
-      "company": "RedBull",
+      "company": "Red Bull",
       "companyDomain": "redbull.com",
       "location": "Elsbethen, Salzburg, Austria",
       "locationCountryCode": "AT",
@@ -2743,19 +3094,6 @@
       "postedAt": "2026-12-22T03:56:55.391Z",
       "firstIndexedAt": "2026-12-22T02:38:47.109Z",
       "url": "https://www.dreamworkhq.com/job/61dfbb08-468c-4a65-8e6b-2f52f4571025?utm_source=github&utm_campaign=gh-tech-internships"
-    },
-    {
-      "id": "ed74b0cc-5068-49fb-a991-c93da44a23b0",
-      "title": "Software Engineering Intern",
-      "company": "Precision Drilling Corporation",
-      "companyDomain": "precisiondrilling.com",
-      "location": "Nisku, Alberta, Canada",
-      "locationCountryCode": "CA",
-      "remoteType": "onsite",
-      "globalRemote": false,
-      "postedAt": "2026-12-21T20:18:46.000Z",
-      "firstIndexedAt": "2026-12-22T02:30:39.124Z",
-      "url": "https://www.dreamworkhq.com/job/ed74b0cc-5068-49fb-a991-c93da44a23b0?utm_source=github&utm_campaign=gh-tech-internships"
     },
     {
       "id": "ff7ba5d2-e06f-4442-9702-de29778b4770",
@@ -2821,19 +3159,6 @@
       "postedAt": "2026-12-17T06:02:13.856Z",
       "firstIndexedAt": "2026-12-22T01:45:26.129Z",
       "url": "https://www.dreamworkhq.com/job/73004897-364a-40b8-bda9-fa71f1b8897c?utm_source=github&utm_campaign=gh-tech-internships"
-    },
-    {
-      "id": "c68586fe-6471-4a73-9e87-0c1df70cd168",
-      "title": "Apprentice Software Intern",
-      "company": "Philips",
-      "companyDomain": "philips.com",
-      "location": "Bangalore",
-      "locationCountryCode": "IN",
-      "remoteType": "onsite",
-      "globalRemote": false,
-      "postedAt": "2026-12-22T02:35:07.392Z",
-      "firstIndexedAt": "2026-12-22T01:03:56.461Z",
-      "url": "https://www.dreamworkhq.com/job/c68586fe-6471-4a73-9e87-0c1df70cd168?utm_source=github&utm_campaign=gh-tech-internships"
     },
     {
       "id": "0420cd6b-c944-4645-b1f5-48b9c0ad907a",
@@ -3070,6 +3395,19 @@
       "url": "https://www.dreamworkhq.com/job/aa171569-101f-450d-9b9c-686c4f33803b?utm_source=github&utm_campaign=gh-tech-internships"
     },
     {
+      "id": "f6246a9d-e2c8-465f-ab73-a19d321390cf",
+      "title": "Student Intern, Engineering AI Development",
+      "company": "Celestica International LP",
+      "companyDomain": "celestica.com",
+      "location": "Toronto, Ontario, Canada",
+      "locationCountryCode": "CA",
+      "remoteType": "hybrid",
+      "globalRemote": false,
+      "postedAt": null,
+      "firstIndexedAt": "2026-12-22T00:47:18.107Z",
+      "url": "https://www.dreamworkhq.com/job/f6246a9d-e2c8-465f-ab73-a19d321390cf?utm_source=github&utm_campaign=gh-tech-internships"
+    },
+    {
       "id": "1adfee62-46d4-4cce-a9a3-3c8e74541544",
       "title": "Software Engineering Intern (Teradyne Costa Rica)",
       "company": "Teradyne",
@@ -3081,19 +3419,6 @@
       "postedAt": "2026-11-11T00:00:00.000Z",
       "firstIndexedAt": "2026-12-22T00:46:51.267Z",
       "url": "https://www.dreamworkhq.com/job/1adfee62-46d4-4cce-a9a3-3c8e74541544?utm_source=github&utm_campaign=gh-tech-internships"
-    },
-    {
-      "id": "7316faf7-b9d4-44f3-be90-8c200c870606",
-      "title": "Hardware Engineer Intern (Teradyne Costa Rica)",
-      "company": "Teradyne",
-      "companyDomain": "teradyne.com",
-      "location": null,
-      "locationCountryCode": "CR",
-      "remoteType": "onsite",
-      "globalRemote": false,
-      "postedAt": "2026-12-04T00:00:00.000Z",
-      "firstIndexedAt": "2026-12-22T00:46:42.763Z",
-      "url": "https://www.dreamworkhq.com/job/7316faf7-b9d4-44f3-be90-8c200c870606?utm_source=github&utm_campaign=gh-tech-internships"
     },
     {
       "id": "4dd2c9d7-4fed-4e06-bcfa-b98debce88ce",
@@ -3117,7 +3442,7 @@
       "locationCountryCode": "BG",
       "remoteType": "hybrid",
       "globalRemote": false,
-      "postedAt": "2026-12-21T18:35:02.641Z",
+      "postedAt": "2026-12-22T06:49:34.628Z",
       "firstIndexedAt": "2026-12-22T00:06:16.286Z",
       "url": "https://www.dreamworkhq.com/job/512ee175-a44e-49b0-91cb-874288ddbdaa?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -3330,32 +3655,6 @@
       "url": "https://www.dreamworkhq.com/job/264fa902-f20a-4d43-a600-f41439a456d1?utm_source=github&utm_campaign=gh-tech-internships"
     },
     {
-      "id": "f636573b-e85e-478e-8809-73f03f102fa6",
-      "title": "Intern, Pitch Architect",
-      "company": "WeWork India",
-      "companyDomain": "wework.co.in",
-      "location": "Bengaluru, Karnataka, India",
-      "locationCountryCode": "IN",
-      "remoteType": "onsite",
-      "globalRemote": false,
-      "postedAt": "2026-12-18T19:32:38.000Z",
-      "firstIndexedAt": "2026-12-19T02:50:21.295Z",
-      "url": "https://www.dreamworkhq.com/job/f636573b-e85e-478e-8809-73f03f102fa6?utm_source=github&utm_campaign=gh-tech-internships"
-    },
-    {
-      "id": "056d4da1-7e2d-48c0-90c2-a2588cd05908",
-      "title": "Electronics & Automation Intern",
-      "company": "FORVIA HELLA",
-      "companyDomain": "forvia-hella.com",
-      "location": "HAM Tlaquepaque",
-      "locationCountryCode": "MX",
-      "remoteType": "onsite",
-      "globalRemote": false,
-      "postedAt": "2026-12-18T09:55:05.000Z",
-      "firstIndexedAt": "2026-12-19T02:49:28.202Z",
-      "url": "https://www.dreamworkhq.com/job/056d4da1-7e2d-48c0-90c2-a2588cd05908?utm_source=github&utm_campaign=gh-tech-internships"
-    },
-    {
       "id": "81a643a1-1836-4c67-ad37-58de2ee80b23",
       "title": "Software Engineering Intern – Automotive Radar Testing & Automation",
       "company": "FORVIA HELLA",
@@ -3380,32 +3679,6 @@
       "postedAt": "2026-12-18T22:35:20.000Z",
       "firstIndexedAt": "2026-12-19T02:47:16.492Z",
       "url": "https://www.dreamworkhq.com/job/25b51b2d-ee61-4e0e-ae9f-3590554e71bf?utm_source=github&utm_campaign=gh-tech-internships"
-    },
-    {
-      "id": "4f4060a1-a37a-4312-95fc-7981f4855831",
-      "title": "Product Management Internship",
-      "company": "Sanctuary AI",
-      "companyDomain": "sanctuary.ai",
-      "location": "Vancouver, British Columbia, Canada",
-      "locationCountryCode": "CA",
-      "remoteType": "onsite",
-      "globalRemote": false,
-      "postedAt": "2026-12-18T17:38:58.000Z",
-      "firstIndexedAt": "2026-12-19T02:45:52.346Z",
-      "url": "https://www.dreamworkhq.com/job/4f4060a1-a37a-4312-95fc-7981f4855831?utm_source=github&utm_campaign=gh-tech-internships"
-    },
-    {
-      "id": "00195663-e076-409f-ac19-03ecd67e0aac",
-      "title": "Cyber Security Testing Intern",
-      "company": "VE3",
-      "companyDomain": "ve3.com",
-      "location": "Pune City, Maharashtra, 411001, India",
-      "locationCountryCode": "IN",
-      "remoteType": null,
-      "globalRemote": false,
-      "postedAt": "2026-12-18T19:25:43.000Z",
-      "firstIndexedAt": "2026-12-19T02:38:51.232Z",
-      "url": "https://www.dreamworkhq.com/job/00195663-e076-409f-ac19-03ecd67e0aac?utm_source=github&utm_campaign=gh-tech-internships"
     },
     {
       "id": "a1953555-2fcd-44b0-a129-6793f9ae33f5",
@@ -3572,7 +3845,7 @@
       "locationCountryCode": "CA",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-18T12:32:43.282Z",
+      "postedAt": "2026-12-19T00:50:13.261Z",
       "firstIndexedAt": "2026-12-18T19:03:27.101Z",
       "url": "https://www.dreamworkhq.com/job/94ada60f-f46e-445b-9a5b-02e8819572e9?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -3585,7 +3858,7 @@
       "locationCountryCode": "GB",
       "remoteType": "hybrid",
       "globalRemote": false,
-      "postedAt": "2026-12-23T12:32:43.282Z",
+      "postedAt": "2026-12-24T00:50:13.261Z",
       "firstIndexedAt": "2026-12-18T19:03:27.101Z",
       "url": "https://www.dreamworkhq.com/job/35b6476a-a22d-4143-8b5b-26951685e769?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -3598,7 +3871,7 @@
       "locationCountryCode": "CA",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-18T17:08:37.740Z",
+      "postedAt": "2026-12-18T19:11:15.834Z",
       "firstIndexedAt": "2026-12-18T18:01:36.068Z",
       "url": "https://www.dreamworkhq.com/job/d2eb3ded-f70c-45cf-96b7-de251f574f61?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -3650,7 +3923,7 @@
       "locationCountryCode": "SG",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-18T19:50:32.707Z",
+      "postedAt": "2026-12-18T10:42:59.520Z",
       "firstIndexedAt": "2026-12-18T13:34:10.256Z",
       "url": "https://www.dreamworkhq.com/job/7b601953-c4f5-4af4-9411-53c9b1c39c99?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -3702,7 +3975,7 @@
       "locationCountryCode": "SG",
       "remoteType": "hybrid",
       "globalRemote": false,
-      "postedAt": "2026-12-18T18:46:18.971Z",
+      "postedAt": "2026-12-19T07:08:16.568Z",
       "firstIndexedAt": "2026-12-18T11:52:01.496Z",
       "url": "https://www.dreamworkhq.com/job/9ad116a4-400d-475c-a1c5-4f3bcb6e8d65?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -3715,7 +3988,7 @@
       "locationCountryCode": "SG",
       "remoteType": "hybrid",
       "globalRemote": false,
-      "postedAt": "2026-12-18T18:46:18.971Z",
+      "postedAt": "2026-12-19T07:08:15.934Z",
       "firstIndexedAt": "2026-12-18T11:52:01.496Z",
       "url": "https://www.dreamworkhq.com/job/f1003c03-e98a-47ec-9e31-35194c111651?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -3780,7 +4053,7 @@
       "locationCountryCode": "MY",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-19T05:12:43.813Z",
+      "postedAt": "2026-12-18T08:37:09.972Z",
       "firstIndexedAt": "2026-12-18T10:36:21.700Z",
       "url": "https://www.dreamworkhq.com/job/9399aa40-9ff9-4d7c-b15b-dba32b3f0316?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -3863,19 +4136,6 @@
       "url": "https://www.dreamworkhq.com/job/e7bf81b7-3463-4176-91d5-af421a2869ed?utm_source=github&utm_campaign=gh-tech-internships"
     },
     {
-      "id": "49aba78f-f6d1-404d-ada3-844fdc3b7156",
-      "title": "Product Design Intern",
-      "company": "Phonepe",
-      "companyDomain": "phonepe.com",
-      "location": "Bengaluru, Karnataka, India",
-      "locationCountryCode": "IN",
-      "remoteType": "onsite",
-      "globalRemote": false,
-      "postedAt": "2026-12-17T05:59:29.192Z",
-      "firstIndexedAt": "2026-12-18T04:30:43.732Z",
-      "url": "https://www.dreamworkhq.com/job/49aba78f-f6d1-404d-ada3-844fdc3b7156?utm_source=github&utm_campaign=gh-tech-internships"
-    },
-    {
       "id": "b04c8658-ca10-448a-8a19-ae5aeca5d66d",
       "title": "Visual Design Intern",
       "company": "Phonepe",
@@ -3900,19 +4160,6 @@
       "postedAt": "2026-12-18T16:44:53.585Z",
       "firstIndexedAt": "2026-12-18T03:19:47.333Z",
       "url": "https://www.dreamworkhq.com/job/b5378ab9-2df8-4431-8d58-1ec100ed8ea1?utm_source=github&utm_campaign=gh-tech-internships"
-    },
-    {
-      "id": "10f6ba33-6927-4cc9-b8d9-5bd5ca722eda",
-      "title": "Summer Intern 2027 - AI Internship Program",
-      "company": "IGM Financial",
-      "companyDomain": "igmfinancial.com",
-      "location": "Canada",
-      "locationCountryCode": "CA",
-      "remoteType": "hybrid",
-      "globalRemote": false,
-      "postedAt": "2026-12-17T21:01:42.000Z",
-      "firstIndexedAt": "2026-12-18T03:07:17.012Z",
-      "url": "https://www.dreamworkhq.com/job/10f6ba33-6927-4cc9-b8d9-5bd5ca722eda?utm_source=github&utm_campaign=gh-tech-internships"
     },
     {
       "id": "f84315da-382a-4873-952b-9627b7f40893",
@@ -3949,7 +4196,7 @@
       "locationCountryCode": "CH",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-17T19:47:27.825Z",
+      "postedAt": "2026-12-17T19:07:19.854Z",
       "firstIndexedAt": "2026-12-18T00:56:48.122Z",
       "url": "https://www.dreamworkhq.com/job/67e237a2-b952-467d-ae67-cf9b175835fb?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -4001,7 +4248,7 @@
       "locationCountryCode": "PL",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-17T12:32:43.282Z",
+      "postedAt": "2026-12-18T00:50:13.261Z",
       "firstIndexedAt": "2026-12-17T19:27:27.820Z",
       "url": "https://www.dreamworkhq.com/job/9b77ac48-098b-4869-bdd4-7574b1ed7565?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -4014,7 +4261,7 @@
       "locationCountryCode": "IT",
       "remoteType": "hybrid",
       "globalRemote": false,
-      "postedAt": "2026-12-17T12:31:28.837Z",
+      "postedAt": "2026-12-17T14:02:14.786Z",
       "firstIndexedAt": "2026-12-17T18:44:45.424Z",
       "url": "https://www.dreamworkhq.com/job/ef669d29-2b5b-4420-a52d-d91b76332fb9?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -4066,7 +4313,7 @@
       "locationCountryCode": "PL",
       "remoteType": "hybrid",
       "globalRemote": false,
-      "postedAt": "2026-12-17T12:58:08.255Z",
+      "postedAt": "2026-12-18T01:11:38.417Z",
       "firstIndexedAt": "2026-12-17T16:09:12.293Z",
       "url": "https://www.dreamworkhq.com/job/1251c0e4-720d-449c-a614-428f5c06fce0?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -4118,7 +4365,7 @@
       "locationCountryCode": "ES",
       "remoteType": "hybrid",
       "globalRemote": false,
-      "postedAt": "2026-12-18T01:58:20.249Z",
+      "postedAt": "2026-12-18T02:24:04.052Z",
       "firstIndexedAt": "2026-12-17T14:31:46.963Z",
       "url": "https://www.dreamworkhq.com/job/20fe1eff-293b-40c0-9cef-e51474703f33?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -4131,7 +4378,7 @@
       "locationCountryCode": "AT",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-23T17:15:39.476Z",
+      "postedAt": "2026-12-24T05:34:20.608Z",
       "firstIndexedAt": "2026-12-17T13:49:31.211Z",
       "url": "https://www.dreamworkhq.com/job/c12515a7-e4ce-49d5-90df-ac1f89fb1480?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -4144,7 +4391,7 @@
       "locationCountryCode": "AT",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-23T17:15:48.978Z",
+      "postedAt": "2026-12-24T05:34:20.608Z",
       "firstIndexedAt": "2026-12-17T13:49:31.211Z",
       "url": "https://www.dreamworkhq.com/job/c9e31f95-c7b2-4ff3-97b2-19405b339d07?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -4157,7 +4404,7 @@
       "locationCountryCode": "LK",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-17T10:39:06.080Z",
+      "postedAt": "2026-12-17T19:09:53.845Z",
       "firstIndexedAt": "2026-12-17T13:38:37.361Z",
       "url": "https://www.dreamworkhq.com/job/080fa0c8-0893-44b1-9598-6f47568e95cb?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -4170,7 +4417,7 @@
       "locationCountryCode": "PL",
       "remoteType": "hybrid",
       "globalRemote": false,
-      "postedAt": "2026-12-18T02:28:01.040Z",
+      "postedAt": "2026-12-17T08:55:58.333Z",
       "firstIndexedAt": "2026-12-17T12:41:18.258Z",
       "url": "https://www.dreamworkhq.com/job/2dfc9e95-563d-4a9b-b032-05f76e6dcc08?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -4183,7 +4430,7 @@
       "locationCountryCode": "PL",
       "remoteType": "hybrid",
       "globalRemote": false,
-      "postedAt": "2026-12-17T10:42:30.657Z",
+      "postedAt": "2026-12-18T07:27:08.421Z",
       "firstIndexedAt": "2026-12-17T10:40:31.937Z",
       "url": "https://www.dreamworkhq.com/job/61a0a467-6c32-4b58-9191-a1824a368517?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -4235,7 +4482,7 @@
       "locationCountryCode": "PL",
       "remoteType": "hybrid",
       "globalRemote": false,
-      "postedAt": "2026-12-16T15:26:28.795Z",
+      "postedAt": "2026-12-17T03:33:06.861Z",
       "firstIndexedAt": "2026-12-17T08:56:29.684Z",
       "url": "https://www.dreamworkhq.com/job/09b37630-7f16-475f-9c99-1e41f3225f4d?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -4396,19 +4643,6 @@
       "url": "https://www.dreamworkhq.com/job/0f5b3dcf-2fec-401c-934a-53cb79a496d9?utm_source=github&utm_campaign=gh-tech-internships"
     },
     {
-      "id": "73422df0-9c3e-4750-bcbe-ab5718632474",
-      "title": "Software Engineering Intern – Connected Vehicle Platform (April - September 2027)",
-      "company": "Rivianvw.Tech",
-      "companyDomain": "rivianvw.tech",
-      "location": "Berlin",
-      "locationCountryCode": "DE",
-      "remoteType": "hybrid",
-      "globalRemote": false,
-      "postedAt": "2026-12-16T18:24:32.743Z",
-      "firstIndexedAt": "2026-12-16T21:00:48.997Z",
-      "url": "https://www.dreamworkhq.com/job/73422df0-9c3e-4750-bcbe-ab5718632474?utm_source=github&utm_campaign=gh-tech-internships"
-    },
-    {
       "id": "9b5ea5d4-6512-403b-a585-f42d383b44c6",
       "title": "Internship - FPGA Developer",
       "company": "Hitachi",
@@ -4417,7 +4651,7 @@
       "locationCountryCode": "PL",
       "remoteType": "hybrid",
       "globalRemote": false,
-      "postedAt": "2026-12-16T19:47:27.825Z",
+      "postedAt": "2026-12-16T19:07:19.855Z",
       "firstIndexedAt": "2026-12-16T20:16:17.345Z",
       "url": "https://www.dreamworkhq.com/job/9b5ea5d4-6512-403b-a585-f42d383b44c6?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -4430,7 +4664,7 @@
       "locationCountryCode": "LU",
       "remoteType": "hybrid",
       "globalRemote": false,
-      "postedAt": "2026-12-16T13:11:47.693Z",
+      "postedAt": "2026-12-16T16:35:16.397Z",
       "firstIndexedAt": "2026-12-16T19:02:19.253Z",
       "url": "https://www.dreamworkhq.com/job/07ece873-36a6-49fa-9f9a-5538009a1455?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -4469,7 +4703,7 @@
       "locationCountryCode": "AT",
       "remoteType": "hybrid",
       "globalRemote": false,
-      "postedAt": "2026-12-16T12:40:33.996Z",
+      "postedAt": "2026-12-16T14:22:25.700Z",
       "firstIndexedAt": "2026-12-16T16:14:00.265Z",
       "url": "https://www.dreamworkhq.com/job/2b54d41f-593e-4a37-9eea-0bdeb2621047?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -4482,7 +4716,7 @@
       "locationCountryCode": "CZ",
       "remoteType": "hybrid",
       "globalRemote": false,
-      "postedAt": "2026-12-17T18:46:18.972Z",
+      "postedAt": "2026-12-18T07:08:16.568Z",
       "firstIndexedAt": "2026-12-16T15:20:59.675Z",
       "url": "https://www.dreamworkhq.com/job/55b6ad09-66c2-432a-9b03-0a7e2214a5b8?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -4521,7 +4755,7 @@
       "locationCountryCode": "MY",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-16T18:06:34.646Z",
+      "postedAt": "2026-12-16T12:26:07.718Z",
       "firstIndexedAt": "2026-12-16T14:26:49.363Z",
       "url": "https://www.dreamworkhq.com/job/e121b22f-5b73-4011-850d-1107681dd772?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -4547,7 +4781,7 @@
       "locationCountryCode": "PL",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-21T12:32:43.282Z",
+      "postedAt": "2026-12-22T00:50:13.261Z",
       "firstIndexedAt": "2026-12-16T13:33:48.529Z",
       "url": "https://www.dreamworkhq.com/job/49197f8c-eb2d-4e47-923a-d2db886cfa1c?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -4573,7 +4807,7 @@
       "locationCountryCode": "TW",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-15T04:05:23.223Z",
+      "postedAt": "2026-12-15T04:16:26.928Z",
       "firstIndexedAt": "2026-12-16T09:47:21.916Z",
       "url": "https://www.dreamworkhq.com/job/e57bbe9c-a0b1-4d57-bd53-71c4dcb42cf3?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -4651,7 +4885,7 @@
       "locationCountryCode": "IE",
       "remoteType": "hybrid",
       "globalRemote": false,
-      "postedAt": "2026-12-16T18:15:36.236Z",
+      "postedAt": "2026-12-16T09:42:43.836Z",
       "firstIndexedAt": "2026-12-16T05:27:21.078Z",
       "url": "https://www.dreamworkhq.com/job/09ab2b5a-6ee9-4439-ba9e-f75c30300c22?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -4697,7 +4931,7 @@
     {
       "id": "0dcb9478-633f-4407-84bf-b51213206de4",
       "title": "Internship - Pipeline Data Science",
-      "company": "SyngentaGroup",
+      "company": "Syngenta Group",
       "companyDomain": "syngenta.com",
       "location": "Enkhuizen, North Holland, Netherlands",
       "locationCountryCode": "NL",
@@ -4716,7 +4950,7 @@
       "locationCountryCode": "MX",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-15T13:25:07.306Z",
+      "postedAt": "2026-12-15T16:03:45.184Z",
       "firstIndexedAt": "2026-12-16T02:13:33.031Z",
       "url": "https://www.dreamworkhq.com/job/4b219a0a-8d86-482c-972b-b292a5851c6b?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -4729,7 +4963,7 @@
       "locationCountryCode": "VN",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-16T17:25:22.515Z",
+      "postedAt": "2026-12-16T17:41:54.115Z",
       "firstIndexedAt": "2026-12-16T02:09:51.991Z",
       "url": "https://www.dreamworkhq.com/job/023a43ce-eb94-4a6f-9a71-f77b5dd9c554?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -4742,7 +4976,7 @@
       "locationCountryCode": "TW",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-16T17:25:22.515Z",
+      "postedAt": "2026-12-16T17:41:54.115Z",
       "firstIndexedAt": "2026-12-16T02:09:51.991Z",
       "url": "https://www.dreamworkhq.com/job/b1330922-a39c-4258-ae49-276fc961b21c?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -4755,7 +4989,7 @@
       "locationCountryCode": "VN",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-16T17:25:22.515Z",
+      "postedAt": "2026-12-16T17:41:54.115Z",
       "firstIndexedAt": "2026-12-16T02:09:51.991Z",
       "url": "https://www.dreamworkhq.com/job/b25d95de-94e6-4eba-93a0-f1cf7c99f845?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -4781,7 +5015,7 @@
       "locationCountryCode": "SG",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-14T19:50:32.707Z",
+      "postedAt": "2026-12-14T10:42:59.520Z",
       "firstIndexedAt": "2026-12-15T22:51:06.690Z",
       "url": "https://www.dreamworkhq.com/job/93f21329-547d-4300-98b8-fb515308acd6?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -4814,7 +5048,7 @@
     {
       "id": "e997bcea-028d-40b4-8376-1958ba94dcc8",
       "title": "Industrial Design Intern",
-      "company": "DOCO1",
+      "company": "DO & CO",
       "companyDomain": "doco.at",
       "location": "Vienna, Vienna, Austria",
       "locationCountryCode": "AT",
@@ -4846,7 +5080,7 @@
       "locationCountryCode": "NL",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-15T12:03:46.085Z",
+      "postedAt": "2026-12-15T15:43:44.639Z",
       "firstIndexedAt": "2026-12-15T15:57:42.438Z",
       "url": "https://www.dreamworkhq.com/job/db7f10d9-a309-4154-b2a2-e763a68fcf8b?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -4872,7 +5106,7 @@
       "locationCountryCode": "PL",
       "remoteType": "hybrid",
       "globalRemote": false,
-      "postedAt": "2026-12-15T18:21:58.833Z",
+      "postedAt": "2026-12-15T12:47:00.084Z",
       "firstIndexedAt": "2026-12-15T15:39:34.872Z",
       "url": "https://www.dreamworkhq.com/job/0d0c844f-8d32-48c6-9ad0-66ff60460c58?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -4885,7 +5119,7 @@
       "locationCountryCode": "SG",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-14T10:56:12.474Z",
+      "postedAt": "2026-12-14T12:40:44.431Z",
       "firstIndexedAt": "2026-12-15T14:59:07.371Z",
       "url": "https://www.dreamworkhq.com/job/d1a016c6-8059-4f91-b513-0699d488a8cc?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -4898,22 +5132,9 @@
       "locationCountryCode": "SG",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-15T10:56:12.474Z",
+      "postedAt": "2026-12-15T12:40:44.431Z",
       "firstIndexedAt": "2026-12-15T14:59:03.925Z",
       "url": "https://www.dreamworkhq.com/job/6b0adbad-1fdc-4ceb-98bd-b104f7f9e768?utm_source=github&utm_campaign=gh-tech-internships"
-    },
-    {
-      "id": "00e8c3af-8206-41c8-9702-90e671ec8c3f",
-      "title": "Design Evaluation Intern",
-      "company": "Analog Devices",
-      "companyDomain": "analog.com",
-      "location": "India, Bangalore, Nova",
-      "locationCountryCode": "IN",
-      "remoteType": "onsite",
-      "globalRemote": false,
-      "postedAt": "2026-12-15T17:47:47.344Z",
-      "firstIndexedAt": "2026-12-15T14:43:05.364Z",
-      "url": "https://www.dreamworkhq.com/job/00e8c3af-8206-41c8-9702-90e671ec8c3f?utm_source=github&utm_campaign=gh-tech-internships"
     },
     {
       "id": "08583d3f-4ffa-4c24-83d0-bc95d0b8203d",
@@ -4924,7 +5145,7 @@
       "locationCountryCode": "IN",
       "remoteType": "hybrid",
       "globalRemote": false,
-      "postedAt": "2026-12-15T11:12:48.854Z",
+      "postedAt": "2026-12-15T14:43:06.326Z",
       "firstIndexedAt": "2026-12-15T14:31:47.395Z",
       "url": "https://www.dreamworkhq.com/job/08583d3f-4ffa-4c24-83d0-bc95d0b8203d?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -4937,7 +5158,7 @@
       "locationCountryCode": "GB",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-15T13:10:40.079Z",
+      "postedAt": "2026-12-15T15:53:43.103Z",
       "firstIndexedAt": "2026-12-15T14:07:22.237Z",
       "url": "https://www.dreamworkhq.com/job/7b6a1126-206d-4b22-b03f-79c0ec9c5814?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -4979,19 +5200,6 @@
       "postedAt": "2026-12-14T17:33:08.000Z",
       "firstIndexedAt": "2026-12-15T09:30:34.171Z",
       "url": "https://www.dreamworkhq.com/job/0c91c1a5-4d36-4e9b-85e1-c5e4675ddba9?utm_source=github&utm_campaign=gh-tech-internships"
-    },
-    {
-      "id": "2a0bdb1c-d6c0-47a0-9778-e91c052a8536",
-      "title": "Music Production & Sound Design Intern (m/w/d)",
-      "company": "Landor",
-      "companyDomain": "cba.com",
-      "location": "Munich",
-      "locationCountryCode": "DE",
-      "remoteType": "hybrid",
-      "globalRemote": false,
-      "postedAt": "2026-12-14T10:36:32.000Z",
-      "firstIndexedAt": "2026-12-15T08:45:34.992Z",
-      "url": "https://www.dreamworkhq.com/job/2a0bdb1c-d6c0-47a0-9778-e91c052a8536?utm_source=github&utm_campaign=gh-tech-internships"
     },
     {
       "id": "35d7c195-da82-4b2c-a994-c23089f47654",
@@ -5041,7 +5249,7 @@
       "locationCountryCode": "IT",
       "remoteType": "hybrid",
       "globalRemote": false,
-      "postedAt": "2026-12-14T12:58:08.255Z",
+      "postedAt": "2026-12-15T01:11:38.418Z",
       "firstIndexedAt": "2026-12-15T07:31:51.656Z",
       "url": "https://www.dreamworkhq.com/job/8a93bfba-cf39-437e-a6b5-021a1a75fae1?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -5054,7 +5262,7 @@
       "locationCountryCode": "IT",
       "remoteType": "hybrid",
       "globalRemote": false,
-      "postedAt": "2026-12-14T12:58:08.255Z",
+      "postedAt": "2026-12-15T01:11:37.110Z",
       "firstIndexedAt": "2026-12-15T07:31:51.656Z",
       "url": "https://www.dreamworkhq.com/job/f2191179-e816-49bd-9a5e-429ad6c05589?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -5106,7 +5314,7 @@
       "locationCountryCode": "CA",
       "remoteType": "hybrid",
       "globalRemote": false,
-      "postedAt": "2026-12-14T16:25:37.577Z",
+      "postedAt": "2026-12-14T16:42:00.040Z",
       "firstIndexedAt": "2026-12-14T21:27:34.976Z",
       "url": "https://www.dreamworkhq.com/job/8b8d482b-63d0-499d-bb5e-4466f15a4c37?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -5119,7 +5327,7 @@
       "locationCountryCode": "IN",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-21T12:32:43.282Z",
+      "postedAt": "2026-12-22T00:50:13.261Z",
       "firstIndexedAt": "2026-12-14T19:48:01.021Z",
       "url": "https://www.dreamworkhq.com/job/ef6b9487-cd95-491b-b2c2-20f82f52bb55?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -5145,7 +5353,7 @@
       "locationCountryCode": "PL",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-14T12:32:43.283Z",
+      "postedAt": "2026-12-15T00:50:13.262Z",
       "firstIndexedAt": "2026-12-14T19:47:43.600Z",
       "url": "https://www.dreamworkhq.com/job/b4238e47-3ae0-4834-a25d-ef1dd3feec3b?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -5158,7 +5366,7 @@
       "locationCountryCode": "CA",
       "remoteType": "hybrid",
       "globalRemote": false,
-      "postedAt": "2026-12-14T16:25:37.577Z",
+      "postedAt": "2026-12-14T16:42:00.040Z",
       "firstIndexedAt": "2026-12-14T19:34:07.238Z",
       "url": "https://www.dreamworkhq.com/job/065df065-3ee4-416d-bb83-aeedb252ccfa?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -5171,7 +5379,7 @@
       "locationCountryCode": "CA",
       "remoteType": "hybrid",
       "globalRemote": false,
-      "postedAt": "2026-12-14T16:25:37.577Z",
+      "postedAt": "2026-12-14T16:41:59.465Z",
       "firstIndexedAt": "2026-12-14T19:34:07.238Z",
       "url": "https://www.dreamworkhq.com/job/40435674-c4b1-43ca-b3ac-56dae2e29ec6?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -5184,7 +5392,7 @@
       "locationCountryCode": "CA",
       "remoteType": "hybrid",
       "globalRemote": false,
-      "postedAt": "2026-12-14T16:25:37.577Z",
+      "postedAt": "2026-12-14T16:42:00.040Z",
       "firstIndexedAt": "2026-12-14T19:34:07.238Z",
       "url": "https://www.dreamworkhq.com/job/99887189-2a01-458b-a610-5e9f1141aa6a?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -5197,7 +5405,7 @@
       "locationCountryCode": "CA",
       "remoteType": "hybrid",
       "globalRemote": false,
-      "postedAt": "2026-12-14T16:25:37.577Z",
+      "postedAt": "2026-12-14T16:42:00.040Z",
       "firstIndexedAt": "2026-12-14T19:34:07.238Z",
       "url": "https://www.dreamworkhq.com/job/c762d758-dae3-4334-acc8-38aef64f750b?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -5210,9 +5418,22 @@
       "locationCountryCode": "CA",
       "remoteType": "hybrid",
       "globalRemote": false,
-      "postedAt": "2026-12-14T16:25:37.577Z",
+      "postedAt": "2026-12-14T16:42:00.040Z",
       "firstIndexedAt": "2026-12-14T19:34:07.238Z",
       "url": "https://www.dreamworkhq.com/job/ce08f532-704b-4346-b1a4-cfe8c8c5afed?utm_source=github&utm_campaign=gh-tech-internships"
+    },
+    {
+      "id": "f9f754cf-eafa-4baf-a96b-be34623df0e0",
+      "title": "2027 Summer - CDO, Business Intelligence Developer/Engineer Intern (4 Months)",
+      "company": "Rbcglobal1",
+      "companyDomain": "rbcglobalgroup.com",
+      "location": "TORONTO, Ontario, Canada",
+      "locationCountryCode": "CA",
+      "remoteType": "hybrid",
+      "globalRemote": false,
+      "postedAt": "2026-12-14T16:42:00.040Z",
+      "firstIndexedAt": "2026-12-14T19:34:07.238Z",
+      "url": "https://www.dreamworkhq.com/job/f9f754cf-eafa-4baf-a96b-be34623df0e0?utm_source=github&utm_campaign=gh-tech-internships"
     },
     {
       "id": "abec6d9e-6207-4a22-a2f2-264b7f870171",
@@ -5223,7 +5444,7 @@
       "locationCountryCode": "NL",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-14T11:02:12.480Z",
+      "postedAt": "2026-12-14T15:07:40.416Z",
       "firstIndexedAt": "2026-12-14T19:11:58.810Z",
       "url": "https://www.dreamworkhq.com/job/abec6d9e-6207-4a22-a2f2-264b7f870171?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -5249,7 +5470,7 @@
       "locationCountryCode": "SG",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-14T10:56:12.474Z",
+      "postedAt": "2026-12-14T12:40:44.431Z",
       "firstIndexedAt": "2026-12-14T12:48:37.893Z",
       "url": "https://www.dreamworkhq.com/job/8f0f3e54-8933-4f2f-833b-0a1aff0581c3?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -5262,7 +5483,7 @@
       "locationCountryCode": "VN",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-14T17:25:22.516Z",
+      "postedAt": "2026-12-14T17:41:54.115Z",
       "firstIndexedAt": "2026-12-14T09:55:28.102Z",
       "url": "https://www.dreamworkhq.com/job/7effc911-d831-46be-8c6b-3aaddda2efb0?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -5275,7 +5496,7 @@
       "locationCountryCode": "CA",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-14T16:25:37.577Z",
+      "postedAt": "2026-12-14T16:41:59.976Z",
       "firstIndexedAt": "2026-12-14T06:02:27.005Z",
       "url": "https://www.dreamworkhq.com/job/6bffad7e-faef-49a4-8ffa-da949a47fac1?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -5366,7 +5587,7 @@
       "locationCountryCode": "SG",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-23T10:56:12.472Z",
+      "postedAt": "2026-12-23T12:40:44.428Z",
       "firstIndexedAt": "2026-12-12T18:44:19.534Z",
       "url": "https://www.dreamworkhq.com/job/dedf5c22-fd3a-4183-90e0-b16e2846b106?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -5379,7 +5600,7 @@
       "locationCountryCode": "IT",
       "remoteType": "hybrid",
       "globalRemote": false,
-      "postedAt": "2026-12-18T12:31:28.746Z",
+      "postedAt": "2026-12-18T14:02:14.786Z",
       "firstIndexedAt": "2026-12-12T17:55:21.626Z",
       "url": "https://www.dreamworkhq.com/job/e5340f6a-251f-43b7-bdce-2e059fb751d0?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -5395,6 +5616,19 @@
       "postedAt": "2026-12-11T14:01:53.000Z",
       "firstIndexedAt": "2026-12-12T13:45:36.158Z",
       "url": "https://www.dreamworkhq.com/job/d222139d-3c0e-46c1-8143-1dcf00de300e?utm_source=github&utm_campaign=gh-tech-internships"
+    },
+    {
+      "id": "f9df447d-7bec-416e-9315-336a834e2b75",
+      "title": "Intern Engineer - ML Infrastructure",
+      "company": "Huawei Canada",
+      "companyDomain": "huawei.com",
+      "location": "Waterloo, Ontario, Canada",
+      "locationCountryCode": "CA",
+      "remoteType": "onsite",
+      "globalRemote": false,
+      "postedAt": "2026-12-11T14:02:43.000Z",
+      "firstIndexedAt": "2026-12-12T13:45:36.158Z",
+      "url": "https://www.dreamworkhq.com/job/f9df447d-7bec-416e-9315-336a834e2b75?utm_source=github&utm_campaign=gh-tech-internships"
     },
     {
       "id": "09eb0bb1-382e-4fe2-ba4b-756c85bc48a8",
@@ -5457,7 +5691,7 @@
       "locationCountryCode": "CA",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-10T18:01:48.146Z",
+      "postedAt": "2026-12-10T17:33:06.241Z",
       "firstIndexedAt": "2026-12-12T03:05:57.102Z",
       "url": "https://www.dreamworkhq.com/job/4d89796a-ccc8-4a5c-9dd3-e0317b289f71?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -5522,7 +5756,7 @@
       "locationCountryCode": "CR",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-11T15:09:26.166Z",
+      "postedAt": "2026-12-12T03:19:21.967Z",
       "firstIndexedAt": "2026-12-12T02:00:52.953Z",
       "url": "https://www.dreamworkhq.com/job/314e3b39-3a1a-497e-a8d7-04f97bf0b361?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -5535,7 +5769,7 @@
       "locationCountryCode": "VN",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-11T17:25:22.516Z",
+      "postedAt": "2026-12-11T17:41:54.115Z",
       "firstIndexedAt": "2026-12-11T20:33:26.911Z",
       "url": "https://www.dreamworkhq.com/job/1d42562b-349e-4468-bc81-ae2585618797?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -5548,7 +5782,7 @@
       "locationCountryCode": "VN",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-11T17:25:22.516Z",
+      "postedAt": "2026-12-11T17:41:54.115Z",
       "firstIndexedAt": "2026-12-11T20:33:26.911Z",
       "url": "https://www.dreamworkhq.com/job/339c3d9a-e1b5-4dfb-8bca-29fdc7ca4afb?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -5561,7 +5795,7 @@
       "locationCountryCode": "NL",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-12T03:44:38.443Z",
+      "postedAt": "2026-12-11T18:24:32.176Z",
       "firstIndexedAt": "2026-12-11T19:11:16.444Z",
       "url": "https://www.dreamworkhq.com/job/992e287d-e107-4d64-a862-1c07ce09706f?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -5678,7 +5912,7 @@
       "locationCountryCode": "SG",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-10T08:21:10.295Z",
+      "postedAt": "2026-12-10T20:42:54.567Z",
       "firstIndexedAt": "2026-12-11T05:11:58.961Z",
       "url": "https://www.dreamworkhq.com/job/0249d5a5-00f1-46ba-876d-5df2e4647459?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -5691,7 +5925,7 @@
       "locationCountryCode": "SG",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-10T08:21:10.295Z",
+      "postedAt": "2026-12-10T20:42:54.567Z",
       "firstIndexedAt": "2026-12-11T05:11:58.961Z",
       "url": "https://www.dreamworkhq.com/job/2b9bb706-118b-4560-aa3b-b3223163003a?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -5704,7 +5938,7 @@
       "locationCountryCode": "SG",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-10T08:21:10.295Z",
+      "postedAt": "2026-12-10T20:42:54.212Z",
       "firstIndexedAt": "2026-12-11T05:11:58.961Z",
       "url": "https://www.dreamworkhq.com/job/31f8fa2e-f51e-42f5-9bd2-3c0ba9075bad?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -5717,7 +5951,7 @@
       "locationCountryCode": "SG",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-10T08:21:10.295Z",
+      "postedAt": "2026-12-10T20:42:54.567Z",
       "firstIndexedAt": "2026-12-11T05:11:58.961Z",
       "url": "https://www.dreamworkhq.com/job/6863b007-379b-4d03-bfe8-5bb0de574cd0?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -5730,7 +5964,7 @@
       "locationCountryCode": "SG",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-10T08:21:10.295Z",
+      "postedAt": "2026-12-10T20:42:54.567Z",
       "firstIndexedAt": "2026-12-11T05:11:58.961Z",
       "url": "https://www.dreamworkhq.com/job/7657ecd6-d3e9-4cca-ab7d-6c3e3fa6814e?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -5743,7 +5977,7 @@
       "locationCountryCode": "SG",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-10T08:21:10.295Z",
+      "postedAt": "2026-12-10T20:42:54.567Z",
       "firstIndexedAt": "2026-12-11T05:11:58.961Z",
       "url": "https://www.dreamworkhq.com/job/c61e5631-54ef-47bc-ad93-a487fabf464a?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -5756,7 +5990,7 @@
       "locationCountryCode": "SG",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-10T08:21:10.295Z",
+      "postedAt": "2026-12-10T20:42:54.567Z",
       "firstIndexedAt": "2026-12-11T05:11:58.961Z",
       "url": "https://www.dreamworkhq.com/job/cc2a738c-b830-4c98-947a-313ab1631296?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -5769,7 +6003,7 @@
       "locationCountryCode": "SG",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-10T08:21:10.295Z",
+      "postedAt": "2026-12-10T20:42:54.282Z",
       "firstIndexedAt": "2026-12-11T05:11:58.961Z",
       "url": "https://www.dreamworkhq.com/job/dcad1e1e-847a-4535-bb52-c35921f0ed38?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -5834,7 +6068,7 @@
       "locationCountryCode": "ES",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-21T10:58:24.464Z",
+      "postedAt": "2026-12-23T12:35:59.973Z",
       "firstIndexedAt": "2026-12-11T02:00:33.534Z",
       "url": "https://www.dreamworkhq.com/job/17790478-16ee-428c-800a-3197b1064e60?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -5847,7 +6081,7 @@
       "locationCountryCode": "ES",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-11T10:58:24.464Z",
+      "postedAt": "2026-12-11T12:36:00.030Z",
       "firstIndexedAt": "2026-12-11T02:00:33.534Z",
       "url": "https://www.dreamworkhq.com/job/65b099e4-de17-4650-848a-6301bc9d4dc4?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -5860,7 +6094,7 @@
       "locationCountryCode": "NL",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-10T16:43:54.971Z",
+      "postedAt": "2026-12-11T04:56:38.487Z",
       "firstIndexedAt": "2026-12-11T00:52:04.003Z",
       "url": "https://www.dreamworkhq.com/job/9524d347-25c3-4f51-ba2a-77eb1958df19?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -5925,7 +6159,7 @@
       "locationCountryCode": "MY",
       "remoteType": "hybrid",
       "globalRemote": false,
-      "postedAt": "2026-12-10T16:31:35.788Z",
+      "postedAt": "2026-12-10T16:46:33.129Z",
       "firstIndexedAt": "2026-12-10T21:07:05.299Z",
       "url": "https://www.dreamworkhq.com/job/29339da5-20e2-40be-9993-f1ee73e40f04?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -5938,7 +6172,7 @@
       "locationCountryCode": "SG",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-07T10:56:12.475Z",
+      "postedAt": "2026-12-07T12:40:44.432Z",
       "firstIndexedAt": "2026-12-10T18:37:56.655Z",
       "url": "https://www.dreamworkhq.com/job/87dbffd1-3cba-4d8f-8a3d-ad2bd8e2e3ba?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -5951,7 +6185,7 @@
       "locationCountryCode": "SG",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-08T10:56:12.475Z",
+      "postedAt": "2026-12-08T12:40:44.432Z",
       "firstIndexedAt": "2026-12-10T18:37:54.289Z",
       "url": "https://www.dreamworkhq.com/job/b3fc91fd-ea22-4d18-af81-c96dc33be606?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -5964,7 +6198,7 @@
       "locationCountryCode": "SG",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-09T10:56:12.475Z",
+      "postedAt": "2026-12-09T12:40:44.432Z",
       "firstIndexedAt": "2026-12-10T18:37:50.070Z",
       "url": "https://www.dreamworkhq.com/job/52a9bf33-73e4-47d5-83a0-6c7627926f7b?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -5977,7 +6211,7 @@
       "locationCountryCode": "SG",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-10T10:56:12.475Z",
+      "postedAt": "2026-12-10T12:40:44.432Z",
       "firstIndexedAt": "2026-12-10T18:37:43.360Z",
       "url": "https://www.dreamworkhq.com/job/36fe466b-712e-401e-9c29-1330dca09457?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -5990,7 +6224,7 @@
       "locationCountryCode": "IT",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-10T08:56:21.939Z",
+      "postedAt": "2026-12-10T09:38:39.446Z",
       "firstIndexedAt": "2026-12-10T18:08:14.564Z",
       "url": "https://www.dreamworkhq.com/job/058e8c47-15e0-433e-8cfc-a0d3f869d083?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -6003,7 +6237,7 @@
       "locationCountryCode": "IT",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-10T08:56:21.939Z",
+      "postedAt": "2026-12-10T09:38:39.705Z",
       "firstIndexedAt": "2026-12-10T18:08:14.564Z",
       "url": "https://www.dreamworkhq.com/job/42c3374f-03af-443a-8227-980e435565c5?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -6016,7 +6250,7 @@
       "locationCountryCode": "PL",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-10T17:25:22.516Z",
+      "postedAt": "2026-12-10T17:41:54.116Z",
       "firstIndexedAt": "2026-12-10T17:07:35.077Z",
       "url": "https://www.dreamworkhq.com/job/2a3d1e16-4404-4bea-b716-5e4d2a415735?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -6088,7 +6322,7 @@
     {
       "id": "c67ca2e5-ff16-41be-bdd1-f530d817c0c3",
       "title": "Intern, QC Analytics",
-      "company": "DeliveryHero",
+      "company": "Delivery Hero",
       "companyDomain": "deliveryhero.com",
       "location": "Kuala Lumpur, , Malaysia",
       "locationCountryCode": "MY",
@@ -6146,7 +6380,7 @@
       "locationCountryCode": "CZ",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-09T12:45:45.986Z",
+      "postedAt": "2026-12-10T01:18:00.106Z",
       "firstIndexedAt": "2026-12-09T18:24:32.565Z",
       "url": "https://www.dreamworkhq.com/job/463e0f16-7991-418a-bbcc-d65daebc8330?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -6159,7 +6393,7 @@
       "locationCountryCode": "CN",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-09T17:25:22.516Z",
+      "postedAt": "2026-12-09T17:41:54.116Z",
       "firstIndexedAt": "2026-12-09T17:29:32.979Z",
       "url": "https://www.dreamworkhq.com/job/2232d5e0-468a-4bf5-99ba-5567fd89f302?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -6172,7 +6406,7 @@
       "locationCountryCode": "CN",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-09T17:25:22.516Z",
+      "postedAt": "2026-12-09T17:41:54.116Z",
       "firstIndexedAt": "2026-12-09T17:29:32.979Z",
       "url": "https://www.dreamworkhq.com/job/355177ec-704e-44ba-964a-2862e2ad670c?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -6185,7 +6419,7 @@
       "locationCountryCode": "TW",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-09T17:25:22.516Z",
+      "postedAt": "2026-12-09T17:41:54.116Z",
       "firstIndexedAt": "2026-12-09T17:29:32.979Z",
       "url": "https://www.dreamworkhq.com/job/94212a73-8102-4ede-8d09-2a669238e20f?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -6237,7 +6471,7 @@
       "locationCountryCode": "CA",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-07T17:53:43.932Z",
+      "postedAt": "2026-12-07T18:28:04.829Z",
       "firstIndexedAt": "2026-12-09T06:53:50.659Z",
       "url": "https://www.dreamworkhq.com/job/cea18dae-ba3b-4aa2-8900-503894e77871?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -6250,14 +6484,14 @@
       "locationCountryCode": "FR",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-08T09:30:58.359Z",
+      "postedAt": "2026-12-08T10:16:28.984Z",
       "firstIndexedAt": "2026-12-09T05:01:27.946Z",
       "url": "https://www.dreamworkhq.com/job/37252dec-e5fa-405b-9837-628367608d21?utm_source=github&utm_campaign=gh-tech-internships"
     },
     {
       "id": "1764d5a6-93a1-4f5d-b9f8-fb75af1cab44",
       "title": "Intern, Product Engineering",
-      "company": "RenesasElectronics",
+      "company": "Renesas Electronics",
       "companyDomain": "renesas.com",
       "location": "Lviv, , Ukraine",
       "locationCountryCode": "UA",
@@ -6380,7 +6614,7 @@
       "locationCountryCode": "TW",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-08T17:25:22.516Z",
+      "postedAt": "2026-12-08T17:41:54.116Z",
       "firstIndexedAt": "2026-12-08T12:20:19.287Z",
       "url": "https://www.dreamworkhq.com/job/3fe4f488-e98a-4b3b-b41c-3079eb979023?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -6406,7 +6640,7 @@
       "locationCountryCode": "LU",
       "remoteType": "hybrid",
       "globalRemote": false,
-      "postedAt": "2026-12-08T19:22:05.624Z",
+      "postedAt": "2026-12-08T10:37:03.519Z",
       "firstIndexedAt": "2026-12-08T11:09:51.002Z",
       "url": "https://www.dreamworkhq.com/job/3b0e36b0-9ca3-44a4-ae2b-f0d7c743bd18?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -6419,7 +6653,7 @@
       "locationCountryCode": "AU",
       "remoteType": "hybrid",
       "globalRemote": false,
-      "postedAt": "2026-12-07T11:12:48.854Z",
+      "postedAt": "2026-12-08T00:54:46.093Z",
       "firstIndexedAt": "2026-12-08T10:29:55.701Z",
       "url": "https://www.dreamworkhq.com/job/6289efcd-b992-48e8-81c7-4248975e2562?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -6432,7 +6666,7 @@
       "locationCountryCode": "CN",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-22T18:21:58.833Z",
+      "postedAt": "2026-12-22T12:47:00.083Z",
       "firstIndexedAt": "2026-12-08T09:43:21.856Z",
       "url": "https://www.dreamworkhq.com/job/0f18752b-4288-42ef-b814-5eb677746470?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -6489,32 +6723,6 @@
       "url": "https://www.dreamworkhq.com/job/a061fbb8-2132-4b72-a5b9-7fdd5416e357?utm_source=github&utm_campaign=gh-tech-internships"
     },
     {
-      "id": "1d9a852f-8751-4736-af46-9de2fe48c415",
-      "title": "intern (d/f/m) AI-Driven Aerodynamic Simulations",
-      "company": "Airbus",
-      "companyDomain": "airbus.com",
-      "location": "Manching",
-      "locationCountryCode": "DE",
-      "remoteType": "onsite",
-      "globalRemote": false,
-      "postedAt": "2026-12-07T22:15:04.430Z",
-      "firstIndexedAt": "2026-12-07T18:54:04.575Z",
-      "url": "https://www.dreamworkhq.com/job/1d9a852f-8751-4736-af46-9de2fe48c415?utm_source=github&utm_campaign=gh-tech-internships"
-    },
-    {
-      "id": "43d17820-3fc2-4e81-88bd-48056e28781e",
-      "title": "Internship: International Product Manager Intern in Neurology (12 months in Rotkreuz)",
-      "company": "Roche",
-      "companyDomain": "roche.com",
-      "location": "Rotkreuz",
-      "locationCountryCode": "CH",
-      "remoteType": "onsite",
-      "globalRemote": false,
-      "postedAt": "2026-12-07T20:46:58.031Z",
-      "firstIndexedAt": "2026-12-07T16:19:15.398Z",
-      "url": "https://www.dreamworkhq.com/job/43d17820-3fc2-4e81-88bd-48056e28781e?utm_source=github&utm_campaign=gh-tech-internships"
-    },
-    {
       "id": "4437b99b-f938-445a-94fc-1e8f977dd165",
       "title": "Intern Java developer",
       "company": "Idt",
@@ -6549,7 +6757,7 @@
       "locationCountryCode": "PL",
       "remoteType": null,
       "globalRemote": false,
-      "postedAt": "2026-12-07T19:53:09.188Z",
+      "postedAt": "2026-12-07T08:08:16.184Z",
       "firstIndexedAt": "2026-12-07T14:23:24.854Z",
       "url": "https://www.dreamworkhq.com/job/cb1da44a-82c0-4ce4-9114-e3e98a5d87e5?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -6632,6 +6840,19 @@
       "url": "https://www.dreamworkhq.com/job/c061d028-b418-471a-b2b8-f442eb848aef?utm_source=github&utm_campaign=gh-tech-internships"
     },
     {
+      "id": "fc5d93dd-54fe-498a-8099-ab0c61d50b66",
+      "title": "Intern .NET developer",
+      "company": "Idt",
+      "companyDomain": "idt.net",
+      "location": "Minsk",
+      "locationCountryCode": "BY",
+      "remoteType": "hybrid",
+      "globalRemote": false,
+      "postedAt": "2026-12-04T14:29:13.446Z",
+      "firstIndexedAt": "2026-12-07T13:01:01.866Z",
+      "url": "https://www.dreamworkhq.com/job/fc5d93dd-54fe-498a-8099-ab0c61d50b66?utm_source=github&utm_campaign=gh-tech-internships"
+    },
+    {
       "id": "cdaebe7d-7699-4cc1-9e5a-c2cdd31a9405",
       "title": "Data Scientist Intern- AI/ML & GenAI",
       "company": "Ericsson",
@@ -6666,7 +6887,7 @@
       "locationCountryCode": "SG",
       "remoteType": null,
       "globalRemote": false,
-      "postedAt": "2026-12-08T06:12:47.129Z",
+      "postedAt": "2026-12-07T09:43:44.090Z",
       "firstIndexedAt": "2026-12-07T06:16:15.727Z",
       "url": "https://www.dreamworkhq.com/job/466bb898-28dd-4f44-b170-ec8cb9f3de3d?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -6679,7 +6900,7 @@
       "locationCountryCode": "SG",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-08T06:12:46.559Z",
+      "postedAt": "2026-12-07T09:43:44.090Z",
       "firstIndexedAt": "2026-12-07T06:16:15.727Z",
       "url": "https://www.dreamworkhq.com/job/c4b4351b-4734-4777-8487-6c241a55acc1?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -6692,7 +6913,7 @@
       "locationCountryCode": "CN",
       "remoteType": null,
       "globalRemote": false,
-      "postedAt": "2026-12-07T15:08:37.983Z",
+      "postedAt": "2026-12-07T19:23:13.583Z",
       "firstIndexedAt": "2026-12-06T18:36:22.469Z",
       "url": "https://www.dreamworkhq.com/job/604452e0-4458-418e-8aa7-5ffb6b66d8b6?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -6809,7 +7030,7 @@
       "locationCountryCode": "NL",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-04T12:45:45.986Z",
+      "postedAt": "2026-12-05T01:18:00.106Z",
       "firstIndexedAt": "2026-12-04T20:10:16.972Z",
       "url": "https://www.dreamworkhq.com/job/130b685c-1bbf-4f28-9e96-827ba13afaff?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -6822,7 +7043,7 @@
       "locationCountryCode": "MY",
       "remoteType": "hybrid",
       "globalRemote": false,
-      "postedAt": "2026-12-04T16:48:57.733Z",
+      "postedAt": "2026-12-04T13:58:36.885Z",
       "firstIndexedAt": "2026-12-04T18:21:49.027Z",
       "url": "https://www.dreamworkhq.com/job/4d2b24ea-5610-4b77-a412-b2b09eb8c678?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -6835,7 +7056,7 @@
       "locationCountryCode": "MY",
       "remoteType": "hybrid",
       "globalRemote": false,
-      "postedAt": "2026-12-04T16:48:57.733Z",
+      "postedAt": "2026-12-04T13:58:36.885Z",
       "firstIndexedAt": "2026-12-04T18:21:49.027Z",
       "url": "https://www.dreamworkhq.com/job/ac69adaf-0a48-427e-a8f1-12441a80b9c8?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -6900,7 +7121,7 @@
       "locationCountryCode": "GB",
       "remoteType": "remote",
       "globalRemote": false,
-      "postedAt": "2026-12-04T17:48:31.863Z",
+      "postedAt": "2026-12-04T08:22:19.997Z",
       "firstIndexedAt": "2026-12-04T11:24:21.019Z",
       "url": "https://www.dreamworkhq.com/job/183edeb2-8692-4153-b43e-dba55cb85047?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -6926,7 +7147,7 @@
       "locationCountryCode": "SG",
       "remoteType": "hybrid",
       "globalRemote": false,
-      "postedAt": "2026-12-03T16:48:57.733Z",
+      "postedAt": "2026-12-03T13:58:36.885Z",
       "firstIndexedAt": "2026-12-03T18:04:55.298Z",
       "url": "https://www.dreamworkhq.com/job/ead59707-50bd-46d8-b368-2b15f0a304b9?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -6978,7 +7199,7 @@
       "locationCountryCode": "PL",
       "remoteType": "hybrid",
       "globalRemote": false,
-      "postedAt": "2026-12-03T10:42:30.658Z",
+      "postedAt": "2026-12-04T07:27:08.421Z",
       "firstIndexedAt": "2026-12-03T14:45:02.185Z",
       "url": "https://www.dreamworkhq.com/job/04f75e7c-3be9-4232-bd78-f69afe238ee5?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -6996,19 +7217,6 @@
       "url": "https://www.dreamworkhq.com/job/7635ee85-d43a-4a38-8c2b-e939ebac84f9?utm_source=github&utm_campaign=gh-tech-internships"
     },
     {
-      "id": "3026782e-5b4a-4da8-85f4-a2ba2edb199a",
-      "title": "Undergraduate Placement Year 2027 – Product Reliability Intern",
-      "company": "Bosch",
-      "companyDomain": "bosch.com",
-      "location": "Worcester, England, United Kingdom",
-      "locationCountryCode": "GB",
-      "remoteType": "onsite",
-      "globalRemote": false,
-      "postedAt": "2026-12-03T13:51:30.715Z",
-      "firstIndexedAt": "2026-12-03T14:17:15.303Z",
-      "url": "https://www.dreamworkhq.com/job/3026782e-5b4a-4da8-85f4-a2ba2edb199a?utm_source=github&utm_campaign=gh-tech-internships"
-    },
-    {
       "id": "08ce51a0-38ba-41ab-9b7d-8abcd68999ed",
       "title": "Intern Software Engineer – AI Escalation Support",
       "company": "Thermo Fisher Scientific",
@@ -7017,7 +7225,7 @@
       "locationCountryCode": "NL",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-03T12:45:45.986Z",
+      "postedAt": "2026-12-04T01:18:00.106Z",
       "firstIndexedAt": "2026-12-03T14:10:12.318Z",
       "url": "https://www.dreamworkhq.com/job/08ce51a0-38ba-41ab-9b7d-8abcd68999ed?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -7030,48 +7238,9 @@
       "locationCountryCode": "NL",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-03T18:46:18.973Z",
+      "postedAt": "2026-12-04T07:08:16.569Z",
       "firstIndexedAt": "2026-12-03T13:40:55.088Z",
       "url": "https://www.dreamworkhq.com/job/5ff59106-e0bc-42c0-9b9d-0c5401c5a5a8?utm_source=github&utm_campaign=gh-tech-internships"
-    },
-    {
-      "id": "74c4e3b7-c06f-42ef-be2a-88d194f4d0f1",
-      "title": "Software Engineering Intern",
-      "company": "Biotechne",
-      "companyDomain": "bio-techne.com",
-      "location": "Tolochenaz, Switzerland",
-      "locationCountryCode": "CH",
-      "remoteType": "hybrid",
-      "globalRemote": false,
-      "postedAt": "2026-12-02T21:30:33.818Z",
-      "firstIndexedAt": "2026-12-03T13:28:46.555Z",
-      "url": "https://www.dreamworkhq.com/job/74c4e3b7-c06f-42ef-be2a-88d194f4d0f1?utm_source=github&utm_campaign=gh-tech-internships"
-    },
-    {
-      "id": "594f2e6c-6e5d-4bbc-a7d5-2cdc86f90cb1",
-      "title": "Data Engineer Intern",
-      "company": "Bosch",
-      "companyDomain": "bosch.com",
-      "location": "Hanoi, , Vietnam",
-      "locationCountryCode": "VN",
-      "remoteType": "onsite",
-      "globalRemote": false,
-      "postedAt": "2026-12-03T11:53:32.843Z",
-      "firstIndexedAt": "2026-12-03T13:02:42.624Z",
-      "url": "https://www.dreamworkhq.com/job/594f2e6c-6e5d-4bbc-a7d5-2cdc86f90cb1?utm_source=github&utm_campaign=gh-tech-internships"
-    },
-    {
-      "id": "5d46c0ef-ddcc-4191-872c-526dcc240533",
-      "title": "[BST] Embedded Software Intern",
-      "company": "Bosch",
-      "companyDomain": "bosch.com",
-      "location": "Hanoi, , Vietnam",
-      "locationCountryCode": "VN",
-      "remoteType": "onsite",
-      "globalRemote": false,
-      "postedAt": "2026-12-03T11:54:09.000Z",
-      "firstIndexedAt": "2026-12-03T13:02:42.624Z",
-      "url": "https://www.dreamworkhq.com/job/5d46c0ef-ddcc-4191-872c-526dcc240533?utm_source=github&utm_campaign=gh-tech-internships"
     },
     {
       "id": "fc442bf1-7de1-4544-a91e-22dc51ac6ffb",
@@ -7108,7 +7277,7 @@
       "locationCountryCode": "IT",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-02T08:21:10.161Z",
+      "postedAt": "2026-12-02T20:42:54.567Z",
       "firstIndexedAt": "2026-12-03T09:33:01.089Z",
       "url": "https://www.dreamworkhq.com/job/27e7b16b-e910-4efd-bbec-9c513f31560b?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -7173,7 +7342,7 @@
       "locationCountryCode": "CA",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-02T17:25:22.517Z",
+      "postedAt": "2026-12-02T17:41:54.116Z",
       "firstIndexedAt": "2026-12-02T21:16:54.313Z",
       "url": "https://www.dreamworkhq.com/job/7a512234-0931-4bbd-83a0-5549ccb98217?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -7238,22 +7407,9 @@
       "locationCountryCode": "VN",
       "remoteType": "hybrid",
       "globalRemote": false,
-      "postedAt": "2026-12-02T17:26:52.321Z",
+      "postedAt": "2026-12-02T17:34:32.779Z",
       "firstIndexedAt": "2026-12-02T13:19:16.000Z",
       "url": "https://www.dreamworkhq.com/job/aa36bc22-d9af-408c-9908-b5ca7d814bef?utm_source=github&utm_campaign=gh-tech-internships"
-    },
-    {
-      "id": "3ff23a81-f871-478e-b3a1-bc495e6ac04e",
-      "title": "Data Science Intern - Global Consumer Care",
-      "company": "Kenvue",
-      "companyDomain": "kenvue.com",
-      "location": "Asia Pacific, Philippines, Metro Manila, Taguig",
-      "locationCountryCode": "PH",
-      "remoteType": "hybrid",
-      "globalRemote": false,
-      "postedAt": "2026-12-08T14:34:39.617Z",
-      "firstIndexedAt": "2026-12-02T13:16:47.228Z",
-      "url": "https://www.dreamworkhq.com/job/3ff23a81-f871-478e-b3a1-bc495e6ac04e?utm_source=github&utm_campaign=gh-tech-internships"
     },
     {
       "id": "d7e84145-4d7f-4ae8-9d6c-8674427fe391",
@@ -7347,32 +7503,6 @@
       "url": "https://www.dreamworkhq.com/job/966499a1-9b53-4e1b-a79b-a12d6b67abe0?utm_source=github&utm_campaign=gh-tech-internships"
     },
     {
-      "id": "878727c6-e5ef-4753-8246-8555473bc195",
-      "title": "AI Developer - Internship/Co-op (Winter)",
-      "company": "Intactfc",
-      "companyDomain": "intactfc.com",
-      "location": "Hong Kong Science Park, HK",
-      "locationCountryCode": "HK",
-      "remoteType": "hybrid",
-      "globalRemote": false,
-      "postedAt": "2026-12-02T18:22:40.768Z",
-      "firstIndexedAt": "2026-12-02T06:00:57.714Z",
-      "url": "https://www.dreamworkhq.com/job/878727c6-e5ef-4753-8246-8555473bc195?utm_source=github&utm_campaign=gh-tech-internships"
-    },
-    {
-      "id": "90f53b3d-deda-4b84-a822-f9215074cc18",
-      "title": "Data Scientist - Internship/Co-op (Winter)",
-      "company": "Intactfc",
-      "companyDomain": "intactfc.com",
-      "location": "Hong Kong Science Park, HK",
-      "locationCountryCode": "HK",
-      "remoteType": "hybrid",
-      "globalRemote": false,
-      "postedAt": "2026-12-02T18:22:40.771Z",
-      "firstIndexedAt": "2026-12-02T06:00:57.714Z",
-      "url": "https://www.dreamworkhq.com/job/90f53b3d-deda-4b84-a822-f9215074cc18?utm_source=github&utm_campaign=gh-tech-internships"
-    },
-    {
       "id": "aa479544-03a8-437f-9065-3d97cf74ce34",
       "title": "Deep Learning Software Engineering Intern - Summer 2027",
       "company": "Nvidia",
@@ -7381,7 +7511,7 @@
       "locationCountryCode": "CA",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-01T17:25:22.517Z",
+      "postedAt": "2026-12-01T17:41:54.116Z",
       "firstIndexedAt": "2026-12-02T05:23:53.931Z",
       "url": "https://www.dreamworkhq.com/job/aa479544-03a8-437f-9065-3d97cf74ce34?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -7433,7 +7563,7 @@
       "locationCountryCode": "TW",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-02T17:25:22.517Z",
+      "postedAt": "2026-12-02T17:41:54.116Z",
       "firstIndexedAt": "2026-12-02T03:58:36.960Z",
       "url": "https://www.dreamworkhq.com/job/3032a629-e443-4634-9396-1e8e69732709?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -7446,7 +7576,7 @@
       "locationCountryCode": "TW",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-02T17:25:22.517Z",
+      "postedAt": "2026-12-02T17:41:54.116Z",
       "firstIndexedAt": "2026-12-02T03:58:36.960Z",
       "url": "https://www.dreamworkhq.com/job/c5d99550-1786-4d1d-9131-b84f7190df87?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -7459,7 +7589,7 @@
       "locationCountryCode": "TW",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-02T17:25:22.517Z",
+      "postedAt": "2026-12-02T17:41:54.116Z",
       "firstIndexedAt": "2026-12-02T03:58:36.960Z",
       "url": "https://www.dreamworkhq.com/job/f88cd2e6-e5b1-4bc4-88dd-62f157ad6aa0?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -7511,7 +7641,7 @@
       "locationCountryCode": "IE",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-09T08:21:10.295Z",
+      "postedAt": "2026-12-09T20:42:54.567Z",
       "firstIndexedAt": "2026-12-01T18:53:35.276Z",
       "url": "https://www.dreamworkhq.com/job/532921b2-cac1-4fdf-a4db-4f0c23e0923b?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -7524,7 +7654,7 @@
       "locationCountryCode": "SG",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-01T08:21:10.295Z",
+      "postedAt": "2026-12-01T20:42:54.567Z",
       "firstIndexedAt": "2026-12-01T18:53:35.276Z",
       "url": "https://www.dreamworkhq.com/job/4c74056d-da30-48dd-9461-afa762fcf5e0?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -7537,7 +7667,7 @@
       "locationCountryCode": "SG",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-01T08:21:10.295Z",
+      "postedAt": "2026-12-01T20:42:54.567Z",
       "firstIndexedAt": "2026-12-01T18:53:35.276Z",
       "url": "https://www.dreamworkhq.com/job/e11e4cf6-f6ab-4e62-8fae-070b22b72bdd?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -7563,7 +7693,7 @@
       "locationCountryCode": "MY",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-01T10:56:12.481Z",
+      "postedAt": "2026-12-01T12:40:44.433Z",
       "firstIndexedAt": "2026-12-01T14:04:53.051Z",
       "url": "https://www.dreamworkhq.com/job/c3395d5a-1672-42a3-bcbf-82832ce16a35?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -7576,7 +7706,7 @@
       "locationCountryCode": "SG",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-01T10:56:12.481Z",
+      "postedAt": "2026-12-01T12:40:44.433Z",
       "firstIndexedAt": "2026-12-01T14:04:53.051Z",
       "url": "https://www.dreamworkhq.com/job/6bd6a9f4-e4e9-419e-bda1-e80aeda84349?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -7589,7 +7719,7 @@
       "locationCountryCode": "SG",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-01T10:56:12.481Z",
+      "postedAt": "2026-12-01T12:40:44.433Z",
       "firstIndexedAt": "2026-12-01T14:04:53.051Z",
       "url": "https://www.dreamworkhq.com/job/b70d8ffa-343b-46c1-8223-50103e07ee1f?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -7605,19 +7735,6 @@
       "postedAt": "2026-12-01T14:00:14.267Z",
       "firstIndexedAt": "2026-12-01T14:04:06.969Z",
       "url": "https://www.dreamworkhq.com/job/5230d069-ddae-4c0f-8ed3-39373f30b9d4?utm_source=github&utm_campaign=gh-tech-internships"
-    },
-    {
-      "id": "3ad17c14-7bb9-4962-8b3b-3210e7bc70cd",
-      "title": "Product Strategy Internship - CPO Office (m/f/x)",
-      "company": "Scalable Capital",
-      "companyDomain": "scalable.capital",
-      "location": "München, BY, Germany",
-      "locationCountryCode": "DE",
-      "remoteType": "hybrid",
-      "globalRemote": false,
-      "postedAt": "2026-11-30T09:32:37.398Z",
-      "firstIndexedAt": "2026-12-01T13:32:17.271Z",
-      "url": "https://www.dreamworkhq.com/job/3ad17c14-7bb9-4962-8b3b-3210e7bc70cd?utm_source=github&utm_campaign=gh-tech-internships"
     },
     {
       "id": "16550f04-dec4-4234-903a-0fbc1f5753bf",
@@ -7641,7 +7758,7 @@
       "locationCountryCode": "IN",
       "remoteType": null,
       "globalRemote": false,
-      "postedAt": "2026-12-01T17:26:52.321Z",
+      "postedAt": "2026-12-01T17:34:32.779Z",
       "firstIndexedAt": "2026-12-01T11:09:17.461Z",
       "url": "https://www.dreamworkhq.com/job/eb6fe619-9899-4769-980c-5f2345a996a2?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -7667,7 +7784,7 @@
       "locationCountryCode": "HK",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-01T16:50:39.674Z",
+      "postedAt": "2026-12-02T05:12:39.467Z",
       "firstIndexedAt": "2026-12-01T04:18:47.973Z",
       "url": "https://www.dreamworkhq.com/job/ac9377d1-26ec-40a3-abfe-2fcac7ea2aad?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -7680,7 +7797,7 @@
       "locationCountryCode": "SG",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-01T08:21:10.295Z",
+      "postedAt": "2026-12-01T20:42:54.567Z",
       "firstIndexedAt": "2026-12-01T04:18:12.524Z",
       "url": "https://www.dreamworkhq.com/job/e4673e58-6a97-4502-ba3c-cc3edfeec39b?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -7693,7 +7810,7 @@
       "locationCountryCode": "SG",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-01T08:21:10.295Z",
+      "postedAt": "2026-12-01T20:42:54.567Z",
       "firstIndexedAt": "2026-12-01T04:18:12.524Z",
       "url": "https://www.dreamworkhq.com/job/f4995ba8-3e5e-4a05-ac32-5f0427c167d2?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -7706,7 +7823,7 @@
       "locationCountryCode": "BR",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-11-30T10:32:28.533Z",
+      "postedAt": "2026-11-30T15:09:42.085Z",
       "firstIndexedAt": "2026-12-01T04:01:30.388Z",
       "url": "https://www.dreamworkhq.com/job/b61ccbbc-b7a4-421d-bdef-4f483a88bfd2?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -7732,7 +7849,7 @@
       "locationCountryCode": "ES",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-11-30T14:25:06.536Z",
+      "postedAt": "2026-12-01T02:40:00.697Z",
       "firstIndexedAt": "2026-12-01T03:07:26.304Z",
       "url": "https://www.dreamworkhq.com/job/0d153b24-8c8a-47e0-b1d8-740b530d517c?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -7745,7 +7862,7 @@
       "locationCountryCode": "DE",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-11-30T17:25:14.445Z",
+      "postedAt": "2026-11-30T17:41:54.118Z",
       "firstIndexedAt": "2026-12-01T01:22:51.339Z",
       "url": "https://www.dreamworkhq.com/job/1b932837-df75-46a2-9df8-d3cbb4011cf0?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -7771,7 +7888,7 @@
       "locationCountryCode": "MX",
       "remoteType": null,
       "globalRemote": false,
-      "postedAt": "2026-11-30T10:56:12.481Z",
+      "postedAt": "2026-11-30T12:40:44.433Z",
       "firstIndexedAt": "2026-11-30T23:19:58.732Z",
       "url": "https://www.dreamworkhq.com/job/51201c43-0227-4bbf-af3b-582d6bdff3fe?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -7797,7 +7914,7 @@
       "locationCountryCode": "SG",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-11-30T10:56:12.481Z",
+      "postedAt": "2026-11-30T12:40:44.433Z",
       "firstIndexedAt": "2026-11-30T22:04:44.349Z",
       "url": "https://www.dreamworkhq.com/job/5e201bc4-f4c1-4f15-aaee-94edbe12a2f2?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -7828,19 +7945,6 @@
       "url": "https://www.dreamworkhq.com/job/73aa3a09-9e54-486a-8334-21676c698c53?utm_source=github&utm_campaign=gh-tech-internships"
     },
     {
-      "id": "725dbb55-e2f8-45ac-9945-7eabe7eeb521",
-      "title": "RF & Embedded Software Intern",
-      "company": "Analog Devices",
-      "companyDomain": "analog.com",
-      "location": "Germany, Munich, Otl-Aicher-Strasse",
-      "locationCountryCode": "DE",
-      "remoteType": "onsite",
-      "globalRemote": false,
-      "postedAt": "2026-11-30T17:59:47.975Z",
-      "firstIndexedAt": "2026-11-30T17:36:17.089Z",
-      "url": "https://www.dreamworkhq.com/job/725dbb55-e2f8-45ac-9945-7eabe7eeb521?utm_source=github&utm_campaign=gh-tech-internships"
-    },
-    {
       "id": "0455ac6d-46ec-40a1-9ca4-d2e84b010186",
       "title": "IT Security Intern – Process Automation & Analytics",
       "company": "Thales",
@@ -7849,7 +7953,7 @@
       "locationCountryCode": "SG",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-01T18:46:18.973Z",
+      "postedAt": "2026-12-02T07:08:16.570Z",
       "firstIndexedAt": "2026-11-30T16:11:51.302Z",
       "url": "https://www.dreamworkhq.com/job/0455ac6d-46ec-40a1-9ca4-d2e84b010186?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -7901,14 +8005,14 @@
       "locationCountryCode": "SG",
       "remoteType": "hybrid",
       "globalRemote": false,
-      "postedAt": "2026-12-07T11:12:48.854Z",
+      "postedAt": "2026-12-08T00:54:46.093Z",
       "firstIndexedAt": "2026-11-30T02:46:33.409Z",
       "url": "https://www.dreamworkhq.com/job/f16191b6-a3f6-47d3-82ee-7fc650731e84?utm_source=github&utm_campaign=gh-tech-internships"
     },
     {
       "id": "32229905-995d-4494-bf34-b463a06093e0",
       "title": "Internship AI Product",
-      "company": "RedBull",
+      "company": "Red Bull",
       "companyDomain": "redbull.com",
       "location": "Elsbethen, Salzburg, Austria",
       "locationCountryCode": "AT",
@@ -7927,7 +8031,7 @@
       "locationCountryCode": "PH",
       "remoteType": "hybrid",
       "globalRemote": false,
-      "postedAt": "2026-11-27T13:20:14.656Z",
+      "postedAt": "2026-11-28T01:50:54.859Z",
       "firstIndexedAt": "2026-11-28T04:01:05.540Z",
       "url": "https://www.dreamworkhq.com/job/d21955f0-bfbf-44e3-aa60-7f57c837277c?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -7992,7 +8096,7 @@
       "locationCountryCode": "GB",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-11-30T08:50:10.794Z",
+      "postedAt": "2026-11-30T09:27:27.631Z",
       "firstIndexedAt": "2026-11-27T19:19:13.714Z",
       "url": "https://www.dreamworkhq.com/job/56253666-1fdf-4161-8578-ce011dc69357?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -8008,32 +8112,6 @@
       "postedAt": "2026-11-27T13:37:03.234Z",
       "firstIndexedAt": "2026-11-27T18:45:19.318Z",
       "url": "https://www.dreamworkhq.com/job/3b868345-f151-4e65-a6cf-0bfa6292de0f?utm_source=github&utm_campaign=gh-tech-internships"
-    },
-    {
-      "id": "b51163ed-a799-4df1-bcef-21e93cf78a2a",
-      "title": "Intern QA Engineer (Game)",
-      "company": "QATestLab",
-      "companyDomain": "qatestlab.com",
-      "location": "Ukraine",
-      "locationCountryCode": "UA",
-      "remoteType": "remote",
-      "globalRemote": false,
-      "postedAt": "2026-12-16T12:03:33.021Z",
-      "firstIndexedAt": "2026-11-27T13:22:45.299Z",
-      "url": "https://www.dreamworkhq.com/job/b51163ed-a799-4df1-bcef-21e93cf78a2a?utm_source=github&utm_campaign=gh-tech-internships"
-    },
-    {
-      "id": "4b4e4b9d-a45a-4e19-ab7d-009b3a1527ec",
-      "title": "Intern QA Engineer (Game)",
-      "company": "QATestLab",
-      "companyDomain": "qatestlab.com",
-      "location": "Rivne, Khmelnytskyi, Ukraine",
-      "locationCountryCode": "UA",
-      "remoteType": "hybrid",
-      "globalRemote": false,
-      "postedAt": "2026-12-09T14:24:42.736Z",
-      "firstIndexedAt": "2026-11-27T13:21:08.392Z",
-      "url": "https://www.dreamworkhq.com/job/4b4e4b9d-a45a-4e19-ab7d-009b3a1527ec?utm_source=github&utm_campaign=gh-tech-internships"
     },
     {
       "id": "35e351fd-17ae-4655-b103-1502bbea83e6",
@@ -8179,19 +8257,6 @@
       "url": "https://www.dreamworkhq.com/job/cdfa24aa-d139-4d3b-bbdb-f2875a706e24?utm_source=github&utm_campaign=gh-tech-internships"
     },
     {
-      "id": "1f245b13-a485-4aad-b2ef-d3aec2a477e4",
-      "title": "Creative Videographer Internship",
-      "company": "ICSGBLCOR",
-      "companyDomain": "ing.com",
-      "location": "ACT (Amsterdam - Acanthus)",
-      "locationCountryCode": "NL",
-      "remoteType": "hybrid",
-      "globalRemote": false,
-      "postedAt": "2026-11-26T14:40:27.262Z",
-      "firstIndexedAt": "2026-11-26T18:53:39.867Z",
-      "url": "https://www.dreamworkhq.com/job/1f245b13-a485-4aad-b2ef-d3aec2a477e4?utm_source=github&utm_campaign=gh-tech-internships"
-    },
-    {
       "id": "94524004-b3d7-46aa-a3b6-dba8e6d9d5e7",
       "title": "Internship 2027 for Program Phoenix, PETRONAS Digital Sdn. Bhd., Projects, Engineering & Technology Business (Bachelor of Computer Science)",
       "company": "PETRONAS",
@@ -8226,7 +8291,7 @@
       "locationCountryCode": "SG",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-11-26T12:34:16.756Z",
+      "postedAt": "2026-11-27T00:56:05.822Z",
       "firstIndexedAt": "2026-11-26T17:39:59.917Z",
       "url": "https://www.dreamworkhq.com/job/02a09610-4712-4298-848f-9f324d83dd27?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -8239,7 +8304,7 @@
       "locationCountryCode": "SG",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-11-26T12:34:16.756Z",
+      "postedAt": "2026-11-27T00:56:05.822Z",
       "firstIndexedAt": "2026-11-26T17:39:59.917Z",
       "url": "https://www.dreamworkhq.com/job/06e162d1-13c6-41ae-b55d-7e63c766ecdd?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -8252,22 +8317,9 @@
       "locationCountryCode": "IT",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-11-27T00:33:37.316Z",
+      "postedAt": "2026-11-27T00:57:05.253Z",
       "firstIndexedAt": "2026-11-26T16:26:22.728Z",
       "url": "https://www.dreamworkhq.com/job/348533ef-22d1-4854-8f7c-cc0782c1c05f?utm_source=github&utm_campaign=gh-tech-internships"
-    },
-    {
-      "id": "8e5dcc24-6952-4635-8757-6aa757dc8429",
-      "title": "(C#/.NET) AI-Driven Full Stack Intern",
-      "company": "Hitachi",
-      "companyDomain": "hitachi.com",
-      "location": "(DEAI DS) VN Ho Chi Minh City - Helios Building",
-      "locationCountryCode": "VN",
-      "remoteType": "hybrid",
-      "globalRemote": false,
-      "postedAt": "2026-12-08T21:55:34.873Z",
-      "firstIndexedAt": "2026-11-26T16:10:58.566Z",
-      "url": "https://www.dreamworkhq.com/job/8e5dcc24-6952-4635-8757-6aa757dc8429?utm_source=github&utm_campaign=gh-tech-internships"
     },
     {
       "id": "cfdf6ecd-80de-474c-8c70-60dd86fe145e",
@@ -8304,7 +8356,7 @@
       "locationCountryCode": "LK",
       "remoteType": null,
       "globalRemote": false,
-      "postedAt": "2026-11-26T10:38:57.000Z",
+      "postedAt": "2026-11-26T19:09:54.128Z",
       "firstIndexedAt": "2026-11-26T12:34:54.482Z",
       "url": "https://www.dreamworkhq.com/job/e47e0e2b-8de5-4dd7-8684-21e4e0962774?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -8465,19 +8517,6 @@
       "url": "https://www.dreamworkhq.com/job/44bfe494-3334-4d07-818b-034c8106c645?utm_source=github&utm_campaign=gh-tech-internships"
     },
     {
-      "id": "7a56a9ce-a4eb-41bd-884c-08a40f9bab76",
-      "title": "Summer Internship - Software Engineering Consultant - 2027",
-      "company": "Cellular Origins",
-      "companyDomain": "cellularorigins.com",
-      "location": "Melbourn, England, United Kingdom",
-      "locationCountryCode": "GB",
-      "remoteType": "onsite",
-      "globalRemote": false,
-      "postedAt": "2026-09-11T14:23:13.029Z",
-      "firstIndexedAt": "2026-11-26T07:15:48.016Z",
-      "url": "https://www.dreamworkhq.com/job/7a56a9ce-a4eb-41bd-884c-08a40f9bab76?utm_source=github&utm_campaign=gh-tech-internships"
-    },
-    {
       "id": "d11cc2ad-f111-42c1-a85b-20deceb15f0e",
       "title": "Creative Intern – Video Editing",
       "company": "VROUTES",
@@ -8512,7 +8551,7 @@
       "locationCountryCode": "SG",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-11-26T17:28:16.936Z",
+      "postedAt": "2026-11-26T08:59:14.709Z",
       "firstIndexedAt": "2026-11-26T02:35:47.757Z",
       "url": "https://www.dreamworkhq.com/job/389c622d-3435-4d9c-bb81-9e268dfdb7d4?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -8525,7 +8564,7 @@
       "locationCountryCode": "SG",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-11-26T17:28:16.325Z",
+      "postedAt": "2026-11-26T08:59:14.709Z",
       "firstIndexedAt": "2026-11-26T02:35:47.757Z",
       "url": "https://www.dreamworkhq.com/job/cbcd0002-02bc-4c3c-8c02-70c5f268c365?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -9011,19 +9050,6 @@
       "url": "https://www.dreamworkhq.com/job/f03ed624-d873-4613-a1b2-e09cfa81b087?utm_source=github&utm_campaign=gh-tech-internships"
     },
     {
-      "id": "3a80ffa4-be65-49dd-9572-45e3c9c78a32",
-      "title": "Imaging Software Intern",
-      "company": "Keenfinity",
-      "companyDomain": "keenfinity-group.com",
-      "location": "Eindhoven, NB, Netherlands",
-      "locationCountryCode": "NL",
-      "remoteType": "hybrid",
-      "globalRemote": false,
-      "postedAt": "2026-11-25T08:34:46.786Z",
-      "firstIndexedAt": "2026-11-25T19:16:14.362Z",
-      "url": "https://www.dreamworkhq.com/job/3a80ffa4-be65-49dd-9572-45e3c9c78a32?utm_source=github&utm_campaign=gh-tech-internships"
-    },
-    {
       "id": "c745344f-7918-49e6-9721-51f370d88bb1",
       "title": "Software Engineer Intern (Full stack)",
       "company": "Formlabs",
@@ -9058,7 +9084,7 @@
       "locationCountryCode": "SG",
       "remoteType": null,
       "globalRemote": false,
-      "postedAt": "2026-12-15T17:08:37.741Z",
+      "postedAt": "2026-12-15T19:11:15.834Z",
       "firstIndexedAt": "2026-11-25T12:06:10.585Z",
       "url": "https://www.dreamworkhq.com/job/c350f6c0-e462-4402-815b-2c820e7f58bf?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -9162,7 +9188,7 @@
       "locationCountryCode": "BE",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-11-24T12:16:06.933Z",
+      "postedAt": "2026-11-25T00:33:47.766Z",
       "firstIndexedAt": "2026-11-24T21:20:57.017Z",
       "url": "https://www.dreamworkhq.com/job/f836a92e-3c39-4b57-9175-5e4fe44fc519?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -9188,7 +9214,7 @@
       "locationCountryCode": "FR",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-11-25T15:08:37.984Z",
+      "postedAt": "2026-11-25T19:23:13.583Z",
       "firstIndexedAt": "2026-11-24T18:20:10.029Z",
       "url": "https://www.dreamworkhq.com/job/38ee6d43-7cb1-4dda-9cd5-57645bc40ba4?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -9201,7 +9227,7 @@
       "locationCountryCode": "MA",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-11-25T15:08:37.984Z",
+      "postedAt": "2026-11-25T19:23:13.583Z",
       "firstIndexedAt": "2026-11-24T18:20:10.029Z",
       "url": "https://www.dreamworkhq.com/job/4b8bcecc-46da-4c22-89b1-b6697bf1440a?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -9214,7 +9240,7 @@
       "locationCountryCode": "MY",
       "remoteType": null,
       "globalRemote": false,
-      "postedAt": "2026-11-24T18:32:26.184Z",
+      "postedAt": "2026-11-24T21:22:36.917Z",
       "firstIndexedAt": "2026-11-24T18:12:41.255Z",
       "url": "https://www.dreamworkhq.com/job/a03fb48e-107f-4b56-a7d3-849a1a42392f?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -9227,7 +9253,7 @@
       "locationCountryCode": "GB",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-11-24T15:08:37.984Z",
+      "postedAt": "2026-11-25T06:55:03.819Z",
       "firstIndexedAt": "2026-11-24T16:42:24.321Z",
       "url": "https://www.dreamworkhq.com/job/39f17075-2623-4c18-8f1c-eabe55706fd8?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -9253,7 +9279,7 @@
       "locationCountryCode": "NL",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-11-25T12:45:45.986Z",
+      "postedAt": "2026-11-26T01:18:00.107Z",
       "firstIndexedAt": "2026-11-24T15:25:04.913Z",
       "url": "https://www.dreamworkhq.com/job/a5848113-4678-459c-a37f-3c05eaa7e001?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -9266,7 +9292,7 @@
       "locationCountryCode": "ES",
       "remoteType": "hybrid",
       "globalRemote": false,
-      "postedAt": "2026-12-23T11:38:54.821Z",
+      "postedAt": "2026-12-23T23:48:55.684Z",
       "firstIndexedAt": "2026-11-24T13:45:37.570Z",
       "url": "https://www.dreamworkhq.com/job/79bcd9ec-eb5f-484d-a1cc-b10b8713eeee?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -9279,7 +9305,7 @@
       "locationCountryCode": "SG",
       "remoteType": "hybrid",
       "globalRemote": false,
-      "postedAt": "2026-11-30T11:12:48.855Z",
+      "postedAt": "2026-12-01T00:54:46.093Z",
       "firstIndexedAt": "2026-11-24T12:32:24.851Z",
       "url": "https://www.dreamworkhq.com/job/5a01f5de-9c66-4330-a355-bbe9be9e85b3?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -9388,19 +9414,6 @@
       "url": "https://www.dreamworkhq.com/job/cc91fafe-f9e7-4242-80f6-6763f3dc6b17?utm_source=github&utm_campaign=gh-tech-internships"
     },
     {
-      "id": "c8e26f38-cd3a-47c9-a219-f1b3ac5439a7",
-      "title": "Machine Learning Engineer Intern",
-      "company": "Geocomply 2",
-      "companyDomain": "geocomply.com",
-      "location": "Ho Chi Minh, Vietnam",
-      "locationCountryCode": "VN",
-      "remoteType": "hybrid",
-      "globalRemote": false,
-      "postedAt": "2026-11-23T08:24:04.167Z",
-      "firstIndexedAt": "2026-11-24T05:15:35.174Z",
-      "url": "https://www.dreamworkhq.com/job/c8e26f38-cd3a-47c9-a219-f1b3ac5439a7?utm_source=github&utm_campaign=gh-tech-internships"
-    },
-    {
       "id": "d5a667d7-6042-41a3-87f9-072dca1020a1",
       "title": "Android Engineer Intern",
       "company": "Geocomply 2",
@@ -9435,7 +9448,7 @@
       "locationCountryCode": "CA",
       "remoteType": null,
       "globalRemote": false,
-      "postedAt": "2026-12-12T17:08:36.905Z",
+      "postedAt": "2026-12-12T19:11:15.834Z",
       "firstIndexedAt": "2026-11-23T16:31:30.921Z",
       "url": "https://www.dreamworkhq.com/job/961ed9d6-d18b-4a3a-a33f-b067759a157c?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -9596,6 +9609,19 @@
       "url": "https://www.dreamworkhq.com/job/4fa2c4fa-f3df-451f-b437-7b43d0ad7f29?utm_source=github&utm_campaign=gh-tech-internships"
     },
     {
+      "id": "effaa237-b211-44e8-8f0d-96f6a77902b4",
+      "title": "Data Engineering Intern",
+      "company": "Canadian Solar",
+      "companyDomain": "canadiansolar.com",
+      "location": "Kitchener, ON",
+      "locationCountryCode": "CA",
+      "remoteType": "hybrid",
+      "globalRemote": false,
+      "postedAt": "2026-11-20T06:06:02.436Z",
+      "firstIndexedAt": "2026-11-20T21:13:06.503Z",
+      "url": "https://www.dreamworkhq.com/job/effaa237-b211-44e8-8f0d-96f6a77902b4?utm_source=github&utm_campaign=gh-tech-internships"
+    },
+    {
       "id": "48863741-7b7a-4eaf-abc4-b71d342535de",
       "title": "GPU Firmware Intern - 2027",
       "company": "Nvidia",
@@ -9724,19 +9750,6 @@
       "postedAt": "2026-11-20T03:06:12.974Z",
       "firstIndexedAt": "2026-11-20T12:45:26.379Z",
       "url": "https://www.dreamworkhq.com/job/3c5228d5-c902-49e7-882a-8c54d76fef26?utm_source=github&utm_campaign=gh-tech-internships"
-    },
-    {
-      "id": "f93c820b-49e7-427e-95a4-780fa938df31",
-      "title": "Software Engineer Intern (Infrastructure & Platform)",
-      "company": "Geocomply 2",
-      "companyDomain": "geocomply.com",
-      "location": "Ho Chi Minh, Vietnam",
-      "locationCountryCode": "VN",
-      "remoteType": "hybrid",
-      "globalRemote": false,
-      "postedAt": "2026-11-20T02:48:05.422Z",
-      "firstIndexedAt": "2026-11-20T12:45:26.379Z",
-      "url": "https://www.dreamworkhq.com/job/f93c820b-49e7-427e-95a4-780fa938df31?utm_source=github&utm_campaign=gh-tech-internships"
     },
     {
       "id": "ccbe0db7-500f-4777-855f-47c37dfe236c",
@@ -9882,30 +9895,17 @@
       "url": "https://www.dreamworkhq.com/job/bd980fc3-56f1-4f54-b2ed-7681258a13ad?utm_source=github&utm_campaign=gh-tech-internships"
     },
     {
-      "id": "5d91d970-abc6-4d4d-9362-34b0b4466e41",
-      "title": "Data Engineering Intern",
-      "company": "Canadian Solar",
-      "companyDomain": "canadiansolar.com",
-      "location": "Kitchener, ON",
-      "locationCountryCode": "CA",
+      "id": "ec53d644-72dd-4eeb-a9d6-fec50f754fb6",
+      "title": "Intern QA Engineer (Game)",
+      "company": "QATestLab",
+      "companyDomain": "qatestlab.com",
+      "location": "Rivne, Khmelnytskyi, Ukraine",
+      "locationCountryCode": "UA",
       "remoteType": "hybrid",
       "globalRemote": false,
-      "postedAt": "2026-11-19T13:53:58.364Z",
-      "firstIndexedAt": "2026-11-19T14:54:09.112Z",
-      "url": "https://www.dreamworkhq.com/job/5d91d970-abc6-4d4d-9362-34b0b4466e41?utm_source=github&utm_campaign=gh-tech-internships"
-    },
-    {
-      "id": "82eb4c90-b55a-4983-970d-f36eb02d7ff4",
-      "title": "Extracurricular Internship: iOS Developer (f/m/div.)",
-      "company": "Bosch",
-      "companyDomain": "bosch.com",
-      "location": "Aveiro, , Portugal",
-      "locationCountryCode": "PT",
-      "remoteType": "hybrid",
-      "globalRemote": false,
-      "postedAt": "2026-11-19T11:22:49.042Z",
-      "firstIndexedAt": "2026-11-19T12:03:58.933Z",
-      "url": "https://www.dreamworkhq.com/job/82eb4c90-b55a-4983-970d-f36eb02d7ff4?utm_source=github&utm_campaign=gh-tech-internships"
+      "postedAt": "2026-12-08T19:12:10.469Z",
+      "firstIndexedAt": "2026-11-19T14:57:12.212Z",
+      "url": "https://www.dreamworkhq.com/job/ec53d644-72dd-4eeb-a9d6-fec50f754fb6?utm_source=github&utm_campaign=gh-tech-internships"
     },
     {
       "id": "c7266fbd-d523-4949-8304-c61f3c510820",
@@ -9929,7 +9929,7 @@
       "locationCountryCode": "CO",
       "remoteType": "hybrid",
       "globalRemote": false,
-      "postedAt": "2026-12-23T15:26:28.794Z",
+      "postedAt": "2026-12-24T03:33:06.861Z",
       "firstIndexedAt": "2026-11-19T10:47:45.805Z",
       "url": "https://www.dreamworkhq.com/job/508db38e-a5c2-4ec9-b6cf-8229381ae7d9?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -10072,7 +10072,7 @@
       "locationCountryCode": "TW",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-21T17:08:37.740Z",
+      "postedAt": "2026-12-21T19:11:15.833Z",
       "firstIndexedAt": "2026-11-18T20:15:24.672Z",
       "url": "https://www.dreamworkhq.com/job/2a69db66-df1c-47fa-b7da-fd508a742e3f?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -10085,7 +10085,7 @@
       "locationCountryCode": "TW",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-21T17:08:37.740Z",
+      "postedAt": "2026-12-21T19:11:15.833Z",
       "firstIndexedAt": "2026-11-18T20:15:24.672Z",
       "url": "https://www.dreamworkhq.com/job/340f2be7-e978-4f05-91d3-755349427fd8?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -10098,7 +10098,7 @@
       "locationCountryCode": "TW",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-21T17:08:37.740Z",
+      "postedAt": "2026-12-21T19:11:15.833Z",
       "firstIndexedAt": "2026-11-18T20:15:24.672Z",
       "url": "https://www.dreamworkhq.com/job/5e93b522-d42b-457d-a840-eb81bd801678?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -10111,7 +10111,7 @@
       "locationCountryCode": "TW",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-07T17:08:37.742Z",
+      "postedAt": "2026-12-07T19:11:15.834Z",
       "firstIndexedAt": "2026-11-18T20:15:24.672Z",
       "url": "https://www.dreamworkhq.com/job/96cd0168-dbc0-4c93-b7ad-71ac08dd6021?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -10150,7 +10150,7 @@
       "locationCountryCode": "TW",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-16T17:08:37.740Z",
+      "postedAt": "2026-12-16T19:11:15.834Z",
       "firstIndexedAt": "2026-11-18T20:15:24.672Z",
       "url": "https://www.dreamworkhq.com/job/cf1f5877-88c6-42a6-a8ae-7fd5853f5e71?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -10514,7 +10514,7 @@
       "locationCountryCode": "VN",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-09T12:58:08.255Z",
+      "postedAt": "2026-12-10T01:11:38.418Z",
       "firstIndexedAt": "2026-11-16T12:50:29.055Z",
       "url": "https://www.dreamworkhq.com/job/1a8270d6-fac3-40af-acfe-01702e6cc8af?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -10553,7 +10553,7 @@
       "locationCountryCode": "IL",
       "remoteType": null,
       "globalRemote": false,
-      "postedAt": "2026-12-20T17:08:37.740Z",
+      "postedAt": "2026-12-20T19:11:15.533Z",
       "firstIndexedAt": "2026-11-15T18:46:26.435Z",
       "url": "https://www.dreamworkhq.com/job/b51aff1e-e34a-4962-98a0-14e4f8892fc8?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -10690,7 +10690,7 @@
     {
       "id": "690f4534-09ad-4354-82a5-bdf103a4a3ee",
       "title": "Software Testing & QA Internship",
-      "company": "SQLI1",
+      "company": "SQLI",
       "companyDomain": "sqli.com",
       "location": "Diepenbeek, Vlaanderen, Belgium",
       "locationCountryCode": "BE",
@@ -10703,7 +10703,7 @@
     {
       "id": "82b96444-9259-48be-811d-6419bf4cf7fe",
       "title": "DevOps & Cloud Engineering Internship",
-      "company": "SQLI1",
+      "company": "SQLI",
       "companyDomain": "sqli.com",
       "location": "Diepenbeek, Vlaanderen, Belgium",
       "locationCountryCode": "BE",
@@ -10764,19 +10764,6 @@
       "postedAt": "2026-11-13T08:58:00.000Z",
       "firstIndexedAt": "2026-11-14T05:17:48.296Z",
       "url": "https://www.dreamworkhq.com/job/6679ba13-390e-48c6-90d3-93a536a98659?utm_source=github&utm_campaign=gh-tech-internships"
-    },
-    {
-      "id": "811da574-5d29-4bb4-ac4e-f90d833d8097",
-      "title": "Software Engineering Intern – Developer Platform (Warsaw, Summer 2027)",
-      "company": "Snowflake",
-      "companyDomain": "snowflake.com",
-      "location": "PL-Warsaw-Lixa C",
-      "locationCountryCode": "PL",
-      "remoteType": "onsite",
-      "globalRemote": false,
-      "postedAt": "2026-11-11T12:04:01.104Z",
-      "firstIndexedAt": "2026-11-13T20:45:52.692Z",
-      "url": "https://www.dreamworkhq.com/job/811da574-5d29-4bb4-ac4e-f90d833d8097?utm_source=github&utm_campaign=gh-tech-internships"
     },
     {
       "id": "f94fbe2a-d22e-4195-b4f8-3d212aac91d8",
@@ -10933,19 +10920,6 @@
       "postedAt": "2026-11-13T07:27:49.401Z",
       "firstIndexedAt": "2026-11-12T15:36:25.326Z",
       "url": "https://www.dreamworkhq.com/job/5e165a3c-683f-4957-b777-38f26dbf79ad?utm_source=github&utm_campaign=gh-tech-internships"
-    },
-    {
-      "id": "3dc2302a-d8dd-4640-830a-ffdd9c189620",
-      "title": "Software Engineering Intern - Rijeka",
-      "company": "Infobip",
-      "companyDomain": "infobip.com",
-      "location": "Rijeka (Croatia)",
-      "locationCountryCode": "HR",
-      "remoteType": "onsite",
-      "globalRemote": false,
-      "postedAt": "2026-12-18T16:54:34.044Z",
-      "firstIndexedAt": "2026-11-12T15:30:17.887Z",
-      "url": "https://www.dreamworkhq.com/job/3dc2302a-d8dd-4640-830a-ffdd9c189620?utm_source=github&utm_campaign=gh-tech-internships"
     },
     {
       "id": "3cc0756f-a162-4cf8-8358-00fc93086008",
@@ -11234,19 +11208,6 @@
       "url": "https://www.dreamworkhq.com/job/82200895-4694-4243-920a-608c2133e0ba?utm_source=github&utm_campaign=gh-tech-internships"
     },
     {
-      "id": "b7c95fbb-bc5f-42c6-8113-36e3266b880c",
-      "title": "Intern Software Developer (JavaScript & React)",
-      "company": "Motorola Solutions",
-      "companyDomain": "motorolasolutions.com",
-      "location": "Krakow, Poland",
-      "locationCountryCode": "PL",
-      "remoteType": "hybrid",
-      "globalRemote": false,
-      "postedAt": "2026-11-11T00:53:44.621Z",
-      "firstIndexedAt": "2026-11-10T20:21:49.138Z",
-      "url": "https://www.dreamworkhq.com/job/b7c95fbb-bc5f-42c6-8113-36e3266b880c?utm_source=github&utm_campaign=gh-tech-internships"
-    },
-    {
       "id": "06a2cec6-4b89-4479-a58e-716c980749b3",
       "title": "Intern EDG - Robotics UM exploration",
       "company": "Micron",
@@ -11320,7 +11281,7 @@
       "locationCountryCode": "CN",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-10T06:12:47.129Z",
+      "postedAt": "2026-12-09T09:43:43.941Z",
       "firstIndexedAt": "2026-11-10T10:30:34.796Z",
       "url": "https://www.dreamworkhq.com/job/190cce3b-d31e-433e-bf73-1ed394e525a5?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -11567,7 +11528,7 @@
       "locationCountryCode": "NL",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-11-25T08:56:21.319Z",
+      "postedAt": "2026-11-25T09:38:39.705Z",
       "firstIndexedAt": "2026-11-06T14:34:12.812Z",
       "url": "https://www.dreamworkhq.com/job/df65f033-1e44-44a9-8a8a-1cc87558285a?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -11671,7 +11632,7 @@
       "locationCountryCode": "TW",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-03T07:56:46.395Z",
+      "postedAt": "2026-12-02T08:12:48.808Z",
       "firstIndexedAt": "2026-11-06T07:37:53.996Z",
       "url": "https://www.dreamworkhq.com/job/2d5f75d1-1388-4fa8-b57d-73bff33a05f9?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -11736,7 +11697,7 @@
       "locationCountryCode": "CA",
       "remoteType": "hybrid",
       "globalRemote": false,
-      "postedAt": "2026-12-15T16:31:14.121Z",
+      "postedAt": "2026-12-15T16:48:39.118Z",
       "firstIndexedAt": "2026-11-05T17:43:33.671Z",
       "url": "https://www.dreamworkhq.com/job/78888597-4223-4da4-a172-41f3190b38d9?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -11749,14 +11710,14 @@
       "locationCountryCode": "CN",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-01T15:08:37.984Z",
+      "postedAt": "2026-12-01T19:23:13.583Z",
       "firstIndexedAt": "2026-11-05T14:33:33.147Z",
       "url": "https://www.dreamworkhq.com/job/0cfa4ba0-fd1d-452b-a6f8-a804ed3567f4?utm_source=github&utm_campaign=gh-tech-internships"
     },
     {
       "id": "5451781b-743b-4bbc-b22a-ce341c2edb6e",
       "title": "Electrical Engineer Intern - Modular Data Center Solutions",
-      "company": "DeltaElectronics",
+      "company": "Delta Electronics",
       "companyDomain": "deltaww.com",
       "location": "Zagreb, , Croatia",
       "locationCountryCode": "HR",
@@ -12048,7 +12009,7 @@
       "locationCountryCode": "TR",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-11-25T17:59:55.383Z",
+      "postedAt": "2026-11-25T18:41:06.248Z",
       "firstIndexedAt": "2026-11-04T03:23:21.921Z",
       "url": "https://www.dreamworkhq.com/job/712f259f-76a9-4af2-93eb-7d1ec8519839?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -12061,7 +12022,7 @@
       "locationCountryCode": "TR",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-11-25T17:59:55.383Z",
+      "postedAt": "2026-11-25T18:41:06.248Z",
       "firstIndexedAt": "2026-11-04T03:23:21.921Z",
       "url": "https://www.dreamworkhq.com/job/ad2d6abf-b9c3-4d31-a02b-77f1a0fa4dae?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -12157,19 +12118,6 @@
       "url": "https://www.dreamworkhq.com/job/a201d127-ff10-4a71-bc66-d10e7a52ca84?utm_source=github&utm_campaign=gh-tech-internships"
     },
     {
-      "id": "a22d3536-9c74-4e0b-87b4-11cc94de0169",
-      "title": "[IT One] SAP HR-Payroll (Internship)",
-      "company": "Accenture",
-      "companyDomain": "accenture.com",
-      "location": "Bangkok, Tipco Tower",
-      "locationCountryCode": "TH",
-      "remoteType": null,
-      "globalRemote": false,
-      "postedAt": "2026-11-03T14:44:35.417Z",
-      "firstIndexedAt": "2026-11-03T10:36:03.707Z",
-      "url": "https://www.dreamworkhq.com/job/a22d3536-9c74-4e0b-87b4-11cc94de0169?utm_source=github&utm_campaign=gh-tech-internships"
-    },
-    {
       "id": "307eb7a8-a654-4e7e-8c1b-acbe742beee0",
       "title": "2027 - Internship, Business Data Analytics",
       "company": "Quberesearchandtechnologies",
@@ -12191,7 +12139,7 @@
       "locationCountryCode": "NL",
       "remoteType": "hybrid",
       "globalRemote": false,
-      "postedAt": "2026-12-21T19:10:59.950Z",
+      "postedAt": "2026-12-21T08:55:58.335Z",
       "firstIndexedAt": "2026-11-02T14:35:33.776Z",
       "url": "https://www.dreamworkhq.com/job/46a389d5-4270-43d2-af13-6926b3499882?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -12334,7 +12282,7 @@
       "locationCountryCode": "SG",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-09T17:08:36.861Z",
+      "postedAt": "2026-12-09T19:11:15.834Z",
       "firstIndexedAt": "2026-10-30T08:36:26.225Z",
       "url": "https://www.dreamworkhq.com/job/857c3f51-f867-4fbb-9e97-b2c9f94bdafd?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -12516,7 +12464,7 @@
       "locationCountryCode": "IT",
       "remoteType": "hybrid",
       "globalRemote": false,
-      "postedAt": "2026-12-02T19:57:57.665Z",
+      "postedAt": "2026-12-02T10:08:05.013Z",
       "firstIndexedAt": "2026-10-29T02:49:10.376Z",
       "url": "https://www.dreamworkhq.com/job/b6143eb9-150f-46f7-886b-3c4527ffce08?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -12542,7 +12490,7 @@
       "locationCountryCode": "SA",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-11T17:45:17.318Z",
+      "postedAt": "2026-12-12T06:01:40.518Z",
       "firstIndexedAt": "2026-10-28T12:14:08.404Z",
       "url": "https://www.dreamworkhq.com/job/b059a1a2-a756-4a0b-9179-704838b351a8?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -12623,19 +12571,6 @@
       "postedAt": "2026-10-26T16:16:01.929Z",
       "firstIndexedAt": "2026-10-27T18:30:47.123Z",
       "url": "https://www.dreamworkhq.com/job/4ab26d54-292e-426a-ad25-2856b07461b4?utm_source=github&utm_campaign=gh-tech-internships"
-    },
-    {
-      "id": "7fa794d1-3b06-4462-9720-6f62ba3af2aa",
-      "title": "IT Intern",
-      "company": "BorgWarner",
-      "companyDomain": "borgwarner.com",
-      "location": "Bascharage - Luxembourg",
-      "locationCountryCode": "LU",
-      "remoteType": "onsite",
-      "globalRemote": false,
-      "postedAt": "2026-10-28T06:01:38.096Z",
-      "firstIndexedAt": "2026-10-27T17:12:54.088Z",
-      "url": "https://www.dreamworkhq.com/job/7fa794d1-3b06-4462-9720-6f62ba3af2aa?utm_source=github&utm_campaign=gh-tech-internships"
     },
     {
       "id": "b79cf89a-8390-48c3-a3be-98955fc94a43",
@@ -12815,7 +12750,7 @@
       "locationCountryCode": "PL",
       "remoteType": "hybrid",
       "globalRemote": false,
-      "postedAt": "2026-12-18T02:28:01.040Z",
+      "postedAt": "2026-12-17T08:55:49.913Z",
       "firstIndexedAt": "2026-10-26T16:20:48.024Z",
       "url": "https://www.dreamworkhq.com/job/db2530f0-feef-46be-9ced-4fe085f8c1ee?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -12919,7 +12854,7 @@
       "locationCountryCode": "NL",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-22T18:48:27.667Z",
+      "postedAt": "2026-12-23T07:06:44.807Z",
       "firstIndexedAt": "2026-10-23T17:03:05.549Z",
       "url": "https://www.dreamworkhq.com/job/7233fcbf-e98d-42cd-bc99-17fc127e0616?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -13127,7 +13062,7 @@
       "locationCountryCode": "CA",
       "remoteType": "hybrid",
       "globalRemote": false,
-      "postedAt": "2026-12-10T19:57:57.664Z",
+      "postedAt": "2026-12-10T10:08:05.010Z",
       "firstIndexedAt": "2026-10-22T11:22:10.419Z",
       "url": "https://www.dreamworkhq.com/job/1a305ee2-1bf0-4ef3-b087-aa3c5ca0dbcf?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -13262,19 +13197,6 @@
       "url": "https://www.dreamworkhq.com/job/ae4ee1cd-08c3-400c-ac08-27ca28f0d323?utm_source=github&utm_campaign=gh-tech-internships"
     },
     {
-      "id": "48364106-d6b9-433a-9363-a90f1ad9fa4c",
-      "title": "Software Engineering Intern",
-      "company": "The Citco Group Limited",
-      "companyDomain": "citco.com",
-      "location": "Toronto, ON, Canada",
-      "locationCountryCode": "CA",
-      "remoteType": null,
-      "globalRemote": false,
-      "postedAt": "2026-10-19T15:57:45.000Z",
-      "firstIndexedAt": "2026-10-21T10:01:03.912Z",
-      "url": "https://www.dreamworkhq.com/job/48364106-d6b9-433a-9363-a90f1ad9fa4c?utm_source=github&utm_campaign=gh-tech-internships"
-    },
-    {
       "id": "f4966cd7-39c2-4edd-93a0-18791b84b106",
       "title": "Product Management & Data Analysis Intern",
       "company": "Garrett Advancing Motion",
@@ -13338,19 +13260,6 @@
       "postedAt": "2026-10-21T06:31:38.506Z",
       "firstIndexedAt": "2026-10-20T14:07:32.124Z",
       "url": "https://www.dreamworkhq.com/job/841b1c98-f7ac-4abb-8283-b3e944c3b353?utm_source=github&utm_campaign=gh-tech-internships"
-    },
-    {
-      "id": "120f7733-987e-4f40-abdf-d915a0d53832",
-      "title": "SAP iXp Intern - Java Developer Associate - F/M (limited contract)",
-      "company": "SAP",
-      "companyDomain": "sap.com",
-      "location": "Brno, Czech Republic",
-      "locationCountryCode": "CZ",
-      "remoteType": "hybrid",
-      "globalRemote": false,
-      "postedAt": "2026-10-20T00:00:00.000Z",
-      "firstIndexedAt": "2026-10-20T13:46:02.318Z",
-      "url": "https://www.dreamworkhq.com/job/120f7733-987e-4f40-abdf-d915a0d53832?utm_source=github&utm_campaign=gh-tech-internships"
     },
     {
       "id": "566c03c9-a62a-4b1c-95ab-420f85659bc8",
@@ -13535,19 +13444,6 @@
       "url": "https://www.dreamworkhq.com/job/60f5972c-9f4e-4b95-adc3-0aaf4f98c02f?utm_source=github&utm_campaign=gh-tech-internships"
     },
     {
-      "id": "7189bd84-51c4-4e0f-b611-a3b631441889",
-      "title": "QA Automation Intern",
-      "company": "Motorola Solutions",
-      "companyDomain": "motorolasolutions.com",
-      "location": "Ho Chi Minh, Vietnam",
-      "locationCountryCode": "VN",
-      "remoteType": "onsite",
-      "globalRemote": false,
-      "postedAt": "2026-10-30T13:32:26.172Z",
-      "firstIndexedAt": "2026-10-18T13:35:31.912Z",
-      "url": "https://www.dreamworkhq.com/job/7189bd84-51c4-4e0f-b611-a3b631441889?utm_source=github&utm_campaign=gh-tech-internships"
-    },
-    {
       "id": "27890b8b-0a37-4884-8ab7-6f93ef9b1b95",
       "title": "Stagiaire en machine learning / Machine Learning Intern",
       "company": "Towerresearchcapital",
@@ -13645,7 +13541,7 @@
       "companyDomain": "apple.com",
       "location": "Shanghai",
       "locationCountryCode": "CN",
-      "remoteType": null,
+      "remoteType": "onsite",
       "globalRemote": false,
       "postedAt": "2026-10-16T03:00:36.377Z",
       "firstIndexedAt": "2026-10-16T11:32:56.383Z",
@@ -13816,7 +13712,7 @@
       "locationCountryCode": "RU",
       "remoteType": "hybrid",
       "globalRemote": false,
-      "postedAt": "2026-12-08T08:56:21.939Z",
+      "postedAt": "2026-12-08T09:38:38.836Z",
       "firstIndexedAt": "2026-10-14T10:36:01.226Z",
       "url": "https://www.dreamworkhq.com/job/df581418-ed80-4690-a020-6d476c919240?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -13829,7 +13725,7 @@
       "locationCountryCode": "FR",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-17T12:03:46.085Z",
+      "postedAt": "2026-12-17T15:43:46.776Z",
       "firstIndexedAt": "2026-10-14T09:48:50.766Z",
       "url": "https://www.dreamworkhq.com/job/92a683c3-ffc9-41eb-a49c-245ba3607954?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -13985,7 +13881,7 @@
       "locationCountryCode": "MX",
       "remoteType": null,
       "globalRemote": false,
-      "postedAt": "2026-12-14T10:56:12.474Z",
+      "postedAt": "2026-12-14T12:40:44.431Z",
       "firstIndexedAt": "2026-10-13T04:48:32.683Z",
       "url": "https://www.dreamworkhq.com/job/1c1f23dc-11ba-46ab-8c80-8f7a0de956b6?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -14066,19 +13962,6 @@
       "postedAt": "2026-10-13T02:20:17.773Z",
       "firstIndexedAt": "2026-10-12T13:05:05.870Z",
       "url": "https://www.dreamworkhq.com/job/3a3e2dc6-9c47-4ab4-ab6d-84794194060c?utm_source=github&utm_campaign=gh-tech-internships"
-    },
-    {
-      "id": "75a5826f-02af-4c52-973c-c8fa5d2497f6",
-      "title": "Test Development Software Engineering Intern - 2027",
-      "company": "Nvidia",
-      "companyDomain": "nvidia.com",
-      "location": "China, Shanghai",
-      "locationCountryCode": "CN",
-      "remoteType": "onsite",
-      "globalRemote": false,
-      "postedAt": "2026-10-13T02:20:17.773Z",
-      "firstIndexedAt": "2026-10-12T13:05:05.870Z",
-      "url": "https://www.dreamworkhq.com/job/75a5826f-02af-4c52-973c-c8fa5d2497f6?utm_source=github&utm_campaign=gh-tech-internships"
     },
     {
       "id": "ac2dc067-93ab-4253-afdf-5829a71a5aa1",
@@ -14250,19 +14133,6 @@
       "url": "https://www.dreamworkhq.com/job/51c08d09-291f-4db4-a90e-5e12ff3e5d87?utm_source=github&utm_campaign=gh-tech-internships"
     },
     {
-      "id": "1bbe1ac3-8d32-4627-9956-45103cf91870",
-      "title": "Intern - Software Engineer, Winter 2027",
-      "company": "Eqbank",
-      "companyDomain": "eqbank.ca",
-      "location": "Toronto",
-      "locationCountryCode": "CA",
-      "remoteType": "hybrid",
-      "globalRemote": false,
-      "postedAt": "2026-10-08T15:20:12.949Z",
-      "firstIndexedAt": "2026-10-08T18:30:44.997Z",
-      "url": "https://www.dreamworkhq.com/job/1bbe1ac3-8d32-4627-9956-45103cf91870?utm_source=github&utm_campaign=gh-tech-internships"
-    },
-    {
       "id": "46fa0970-a4ef-4959-a455-d36375844090",
       "title": "Analog Design Engineering Intern",
       "company": "Analog Devices",
@@ -14297,7 +14167,7 @@
       "locationCountryCode": "SG",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-07T10:56:12.475Z",
+      "postedAt": "2026-12-07T12:40:44.432Z",
       "firstIndexedAt": "2026-10-08T14:11:18.090Z",
       "url": "https://www.dreamworkhq.com/job/9f925da3-dd33-4b24-a594-f95550ee1154?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -14336,7 +14206,7 @@
       "locationCountryCode": "GR",
       "remoteType": "remote",
       "globalRemote": false,
-      "postedAt": "2026-12-11T17:08:37.741Z",
+      "postedAt": "2026-12-11T19:11:15.834Z",
       "firstIndexedAt": "2026-10-08T13:09:30.301Z",
       "url": "https://www.dreamworkhq.com/job/ebacaabe-6aca-459e-b36e-04ba03cc46e2?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -14778,7 +14648,7 @@
       "locationCountryCode": "AE",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-11T17:45:17.318Z",
+      "postedAt": "2026-12-12T06:01:40.518Z",
       "firstIndexedAt": "2026-10-07T04:09:14.869Z",
       "url": "https://www.dreamworkhq.com/job/5e4ffdec-4ec9-4ee1-9212-95847be59384?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -14856,7 +14726,7 @@
       "locationCountryCode": "SG",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-11T10:56:12.474Z",
+      "postedAt": "2026-12-11T12:40:44.431Z",
       "firstIndexedAt": "2026-10-06T19:10:34.629Z",
       "url": "https://www.dreamworkhq.com/job/2090b489-fe4c-44b6-8faf-cff9be3ac279?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -14900,19 +14770,6 @@
       "url": "https://www.dreamworkhq.com/job/d9f1980a-e37d-424c-8195-a561f048aa0c?utm_source=github&utm_campaign=gh-tech-internships"
     },
     {
-      "id": "04aba754-94ae-4133-ba62-14d70558d5f4",
-      "title": "Workforce Optimization / Strategies (Data Science) Intern",
-      "company": "Roche",
-      "companyDomain": "roche.com",
-      "location": "Basel; Rotkreuz; Mannheim; Sant Cugat del Vallès; Penzberg",
-      "locationCountryCode": "CH",
-      "remoteType": "onsite",
-      "globalRemote": false,
-      "postedAt": "2026-12-14T22:36:11.810Z",
-      "firstIndexedAt": "2026-10-06T08:43:24.189Z",
-      "url": "https://www.dreamworkhq.com/job/04aba754-94ae-4133-ba62-14d70558d5f4?utm_source=github&utm_campaign=gh-tech-internships"
-    },
-    {
       "id": "5a2a5872-01ff-4219-9eed-c320394bc646",
       "title": "Product HSE Compliance Engineering Intern (Summer 2027, 16months)",
       "company": "Hitachi",
@@ -14947,7 +14804,7 @@
       "locationCountryCode": "AE",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-11T17:45:17.318Z",
+      "postedAt": "2026-12-12T06:01:40.518Z",
       "firstIndexedAt": "2026-10-05T10:01:57.111Z",
       "url": "https://www.dreamworkhq.com/job/aead0eb4-e5bd-4c93-9fbd-94b8ab1b8d39?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -15103,35 +14960,9 @@
       "locationCountryCode": "ES",
       "remoteType": "remote",
       "globalRemote": false,
-      "postedAt": "2026-11-27T23:25:32.084Z",
+      "postedAt": "2026-11-27T23:31:34.284Z",
       "firstIndexedAt": "2026-10-03T10:31:16.054Z",
       "url": "https://www.dreamworkhq.com/job/21301e04-8850-4001-bbe5-787afd89e3c6?utm_source=github&utm_campaign=gh-tech-internships"
-    },
-    {
-      "id": "5032e97d-eded-472a-b5f7-e7fad9732b6b",
-      "title": "QA Engineer - Intern (Summer 2027)",
-      "company": "C3iot",
-      "companyDomain": "c3.ai",
-      "location": "Guadalajara, Jalisco, Mexico",
-      "locationCountryCode": "MX",
-      "remoteType": "onsite",
-      "globalRemote": false,
-      "postedAt": "2026-10-01T15:58:01.000Z",
-      "firstIndexedAt": "2026-10-03T03:45:48.297Z",
-      "url": "https://www.dreamworkhq.com/job/5032e97d-eded-472a-b5f7-e7fad9732b6b?utm_source=github&utm_campaign=gh-tech-internships"
-    },
-    {
-      "id": "8db7ccb7-3c73-47e2-8905-9db443df3327",
-      "title": "Software Engineer - Intern (Summer 2027)",
-      "company": "C3iot",
-      "companyDomain": "c3.ai",
-      "location": "Guadalajara, Jalisco, Mexico",
-      "locationCountryCode": "MX",
-      "remoteType": "onsite",
-      "globalRemote": false,
-      "postedAt": "2026-10-01T15:59:02.000Z",
-      "firstIndexedAt": "2026-10-03T03:45:48.297Z",
-      "url": "https://www.dreamworkhq.com/job/8db7ccb7-3c73-47e2-8905-9db443df3327?utm_source=github&utm_campaign=gh-tech-internships"
     },
     {
       "id": "da71c4a0-4091-48a0-8203-1721825bb7b4",
@@ -15171,19 +15002,6 @@
       "postedAt": "2026-10-02T14:39:23.000Z",
       "firstIndexedAt": "2026-10-02T20:01:11.875Z",
       "url": "https://www.dreamworkhq.com/job/59186c94-e13c-4c63-a694-bbac900eace5?utm_source=github&utm_campaign=gh-tech-internships"
-    },
-    {
-      "id": "97ae0b04-c2b6-49d0-a6c0-2b1d32415489",
-      "title": "Software Engineering Intern (2027 Start) - Amsterdam",
-      "company": "Databricks",
-      "companyDomain": "databricks.com",
-      "location": "Amsterdam, Netherlands",
-      "locationCountryCode": "NL",
-      "remoteType": null,
-      "globalRemote": false,
-      "postedAt": "2023-09-01T11:35:43.000Z",
-      "firstIndexedAt": "2026-10-02T20:01:11.875Z",
-      "url": "https://www.dreamworkhq.com/job/97ae0b04-c2b6-49d0-a6c0-2b1d32415489?utm_source=github&utm_campaign=gh-tech-internships"
     },
     {
       "id": "de929c07-4ddf-4958-a261-3173bd03661e",
@@ -15368,32 +15186,6 @@
       "url": "https://www.dreamworkhq.com/job/da20ed60-49fb-4fe4-af1f-9649fe7a1f31?utm_source=github&utm_campaign=gh-tech-internships"
     },
     {
-      "id": "48e7ed2d-d4f0-4912-b439-7006b0ffa82b",
-      "title": "PhD Data Scientist, Intern",
-      "company": "Stripe",
-      "companyDomain": "stripe.com",
-      "location": "Toronto",
-      "locationCountryCode": "CA",
-      "remoteType": null,
-      "globalRemote": false,
-      "postedAt": "2026-10-01T15:05:33.000Z",
-      "firstIndexedAt": "2026-10-01T16:16:21.078Z",
-      "url": "https://www.dreamworkhq.com/job/48e7ed2d-d4f0-4912-b439-7006b0ffa82b?utm_source=github&utm_campaign=gh-tech-internships"
-    },
-    {
-      "id": "f40febfb-4e02-4d7a-90e0-c9fcf418ec49",
-      "title": "Data Analyst, Intern",
-      "company": "Stripe",
-      "companyDomain": "stripe.com",
-      "location": "Toronto",
-      "locationCountryCode": "CA",
-      "remoteType": null,
-      "globalRemote": false,
-      "postedAt": "2026-10-01T15:05:36.000Z",
-      "firstIndexedAt": "2026-10-01T16:16:11.156Z",
-      "url": "https://www.dreamworkhq.com/job/f40febfb-4e02-4d7a-90e0-c9fcf418ec49?utm_source=github&utm_campaign=gh-tech-internships"
-    },
-    {
       "id": "8735145e-8673-42b0-ab70-7502ed067828",
       "title": "Factory Automation Engineering Intern - New Grad Opportunity",
       "company": "Bosch",
@@ -15454,7 +15246,7 @@
       "locationCountryCode": "SG",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-18T17:08:37.740Z",
+      "postedAt": "2026-12-18T19:11:15.834Z",
       "firstIndexedAt": "2026-09-30T18:09:57.620Z",
       "url": "https://www.dreamworkhq.com/job/f97397af-46eb-4b81-8807-2f4280e2d82f?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -15561,19 +15353,6 @@
       "postedAt": "2026-09-29T14:30:14.000Z",
       "firstIndexedAt": "2026-09-30T01:15:56.283Z",
       "url": "https://www.dreamworkhq.com/job/582fe0ab-55d5-455b-acf2-7928742b25ed?utm_source=github&utm_campaign=gh-tech-internships"
-    },
-    {
-      "id": "b399cbac-7bc4-47e7-8fbc-7da755aca419",
-      "title": "Intern - STPG Product System",
-      "company": "Micron",
-      "companyDomain": "micron.com",
-      "location": "MSB, Singapore",
-      "locationCountryCode": "SG",
-      "remoteType": "onsite",
-      "globalRemote": false,
-      "postedAt": "2026-12-04T13:21:47.234Z",
-      "firstIndexedAt": "2026-09-30T00:51:02.890Z",
-      "url": "https://www.dreamworkhq.com/job/b399cbac-7bc4-47e7-8fbc-7da755aca419?utm_source=github&utm_campaign=gh-tech-internships"
     },
     {
       "id": "1ab46986-6a3d-4d95-97c1-b8b1b4d226ed",
@@ -15706,19 +15485,6 @@
       "url": "https://www.dreamworkhq.com/job/df0f353a-6a07-40a6-b3fa-51836b38ee79?utm_source=github&utm_campaign=gh-tech-internships"
     },
     {
-      "id": "3bd3233a-009b-420c-bbb0-9c895bc5ad40",
-      "title": "Software Engineer - Intern (Frontend)",
-      "company": "Merklescience",
-      "companyDomain": "merklescience.com",
-      "location": "Bangalore",
-      "locationCountryCode": "IN",
-      "remoteType": null,
-      "globalRemote": false,
-      "postedAt": "2026-09-28T18:34:13.631Z",
-      "firstIndexedAt": "2026-09-29T17:31:18.767Z",
-      "url": "https://www.dreamworkhq.com/job/3bd3233a-009b-420c-bbb0-9c895bc5ad40?utm_source=github&utm_campaign=gh-tech-internships"
-    },
-    {
       "id": "0c7bdbb3-291f-411e-a8ba-4e321dd204e0",
       "title": "Image and Data Processing Libraries Intern",
       "company": "Nvidia",
@@ -15727,7 +15493,7 @@
       "locationCountryCode": "PL",
       "remoteType": "hybrid",
       "globalRemote": false,
-      "postedAt": "2026-11-25T17:25:22.519Z",
+      "postedAt": "2026-11-25T17:41:54.119Z",
       "firstIndexedAt": "2026-09-29T09:51:25.794Z",
       "url": "https://www.dreamworkhq.com/job/0c7bdbb3-291f-411e-a8ba-4e321dd204e0?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -15740,7 +15506,7 @@
       "locationCountryCode": "PL",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-11-25T17:25:22.519Z",
+      "postedAt": "2026-11-25T17:41:54.119Z",
       "firstIndexedAt": "2026-09-29T09:51:25.794Z",
       "url": "https://www.dreamworkhq.com/job/5474233b-db68-4346-9857-e21fe3271faf?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -15792,7 +15558,7 @@
       "locationCountryCode": "MX",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-14T12:58:08.255Z",
+      "postedAt": "2026-12-15T01:11:38.418Z",
       "firstIndexedAt": "2026-09-26T00:31:55.735Z",
       "url": "https://www.dreamworkhq.com/job/6e630cb0-2a64-45d3-bc78-9fec6ca56e2b?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -15857,7 +15623,7 @@
       "locationCountryCode": "NL",
       "remoteType": "hybrid",
       "globalRemote": false,
-      "postedAt": "2026-12-18T17:41:15.426Z",
+      "postedAt": "2026-12-19T05:48:20.529Z",
       "firstIndexedAt": "2026-09-25T10:53:47.061Z",
       "url": "https://www.dreamworkhq.com/job/cad33980-bac2-4d5d-ba7a-1b89745cb8ea?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -16068,19 +15834,6 @@
       "postedAt": "2026-10-20T06:33:52.047Z",
       "firstIndexedAt": "2026-09-24T13:42:30.435Z",
       "url": "https://www.dreamworkhq.com/job/6d4642e4-7c82-47cc-81e7-be98b2b70b50?utm_source=github&utm_campaign=gh-tech-internships"
-    },
-    {
-      "id": "75d08227-b11e-49bd-8df4-7dbd8af4bd0d",
-      "title": "Internship – AI Software Engineer - AI-Driven Batch-to-Service Migration for Securities Settlement",
-      "company": "Lombardodier",
-      "companyDomain": "lombardodier.com",
-      "location": "Geneva",
-      "locationCountryCode": "CH",
-      "remoteType": null,
-      "globalRemote": false,
-      "postedAt": "2026-10-20T06:33:52.103Z",
-      "firstIndexedAt": "2026-09-24T13:42:30.435Z",
-      "url": "https://www.dreamworkhq.com/job/75d08227-b11e-49bd-8df4-7dbd8af4bd0d?utm_source=github&utm_campaign=gh-tech-internships"
     },
     {
       "id": "6a428664-cae6-41aa-830d-28dbdbfeb33d",
@@ -16395,19 +16148,6 @@
       "url": "https://www.dreamworkhq.com/job/6ad7501a-96f5-4907-8325-8ad1d6f8bbe6?utm_source=github&utm_campaign=gh-tech-internships"
     },
     {
-      "id": "73c1c056-a5cf-42be-b24c-0020874087f8",
-      "title": "Instrument Hardware Develop Intern",
-      "company": "Apple",
-      "companyDomain": "apple.com",
-      "location": "Shanghai",
-      "locationCountryCode": "CN",
-      "remoteType": "onsite",
-      "globalRemote": false,
-      "postedAt": "2026-09-16T14:56:28.481Z",
-      "firstIndexedAt": "2026-09-17T07:30:45.207Z",
-      "url": "https://www.dreamworkhq.com/job/73c1c056-a5cf-42be-b24c-0020874087f8?utm_source=github&utm_campaign=gh-tech-internships"
-    },
-    {
       "id": "4cef42e1-110d-4299-90da-6ead73a17cee",
       "title": "Technical Product Management Intern",
       "company": "Clearwater Analytics",
@@ -16585,7 +16325,7 @@
       "locationCountryCode": "SG",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-07T19:50:32.707Z",
+      "postedAt": "2026-12-07T10:42:59.521Z",
       "firstIndexedAt": "2026-09-14T19:51:59.265Z",
       "url": "https://www.dreamworkhq.com/job/acb9882c-cb1b-4113-a3d8-2b671b5a52b8?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -16962,7 +16702,7 @@
       "locationCountryCode": "CN",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-01T17:25:22.517Z",
+      "postedAt": "2026-12-01T17:41:54.118Z",
       "firstIndexedAt": "2026-09-09T03:47:03.127Z",
       "url": "https://www.dreamworkhq.com/job/54c1d4cd-58d8-4d3d-8e7f-473ff0d8cc68?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -17201,19 +16941,6 @@
       "url": "https://www.dreamworkhq.com/job/7c8ad9f4-1b13-4940-b05c-514551c94a6a?utm_source=github&utm_campaign=gh-tech-internships"
     },
     {
-      "id": "8afa7a6a-6637-47e6-8df9-e0596d20c227",
-      "title": "Campus Python Software Engineer (Intern)",
-      "company": "Jump Trading",
-      "companyDomain": "jumptrading.com",
-      "location": "Hong Kong; Shanghai",
-      "locationCountryCode": "HK",
-      "remoteType": "onsite",
-      "globalRemote": false,
-      "postedAt": "2026-09-04T03:08:32.000Z",
-      "firstIndexedAt": "2026-09-04T23:45:08.697Z",
-      "url": "https://www.dreamworkhq.com/job/8afa7a6a-6637-47e6-8df9-e0596d20c227?utm_source=github&utm_campaign=gh-tech-internships"
-    },
-    {
       "id": "3f185007-a3f0-425f-ac3a-351e66d8d787",
       "title": "Electrical Engineering Design Support (Co-op)",
       "company": "S&C Minimal",
@@ -17303,19 +17030,6 @@
       "postedAt": "2026-09-01T04:00:00.000Z",
       "firstIndexedAt": "2026-09-02T17:15:37.141Z",
       "url": "https://www.dreamworkhq.com/job/a4c7e9ac-a6a1-4b6d-8503-d7c643e139f4?utm_source=github&utm_campaign=gh-tech-internships"
-    },
-    {
-      "id": "75a9a714-f2c6-4503-9a57-033d7500c708",
-      "title": "PMU Analog Layout Design Intern (m/f/d)",
-      "company": "Apple",
-      "companyDomain": "apple.com",
-      "location": "Munich",
-      "locationCountryCode": "DE",
-      "remoteType": "onsite",
-      "globalRemote": false,
-      "postedAt": "2026-09-01T17:02:59.100Z",
-      "firstIndexedAt": "2026-09-02T06:23:03.104Z",
-      "url": "https://www.dreamworkhq.com/job/75a9a714-f2c6-4503-9a57-033d7500c708?utm_source=github&utm_campaign=gh-tech-internships"
     },
     {
       "id": "68cdaa8c-754a-4d86-90cd-c376e1b26ea8",
@@ -17482,7 +17196,7 @@
       "locationCountryCode": "SG",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-17T10:56:12.473Z",
+      "postedAt": "2026-12-17T12:40:44.429Z",
       "firstIndexedAt": "2026-08-26T07:09:04.062Z",
       "url": "https://www.dreamworkhq.com/job/957344ea-c825-4f2b-b2fa-f412811642c6?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -17729,7 +17443,7 @@
       "locationCountryCode": "MX",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-10T08:56:21.939Z",
+      "postedAt": "2026-12-10T09:38:38.802Z",
       "firstIndexedAt": "2026-08-21T04:21:00.850Z",
       "url": "https://www.dreamworkhq.com/job/26d2f422-2c6c-40fc-b0b3-5dfe3753ea26?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -17911,7 +17625,7 @@
       "locationCountryCode": "MX",
       "remoteType": null,
       "globalRemote": false,
-      "postedAt": "2026-12-14T10:56:12.474Z",
+      "postedAt": "2026-12-14T12:40:44.431Z",
       "firstIndexedAt": "2026-08-18T22:55:09.820Z",
       "url": "https://www.dreamworkhq.com/job/3ebc9fb8-5f4a-4bb2-aaae-f12d8d5bee8c?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -17924,7 +17638,7 @@
       "locationCountryCode": "MX",
       "remoteType": null,
       "globalRemote": false,
-      "postedAt": "2026-12-14T10:56:12.474Z",
+      "postedAt": "2026-12-14T12:40:44.431Z",
       "firstIndexedAt": "2026-08-18T22:55:09.820Z",
       "url": "https://www.dreamworkhq.com/job/6f49f517-fdd2-478c-8eab-efa342c6b5cd?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -18033,6 +17747,19 @@
       "url": "https://www.dreamworkhq.com/job/5bb9491c-cb74-4569-b801-1007da578812?utm_source=github&utm_campaign=gh-tech-internships"
     },
     {
+      "id": "9d860e8b-953b-4f59-8491-623869b97c5a",
+      "title": "Software Engineer Intern - Summer 2027 (DV Commodities)",
+      "company": "Dvtrading",
+      "companyDomain": "dvtrading.com",
+      "location": "London",
+      "locationCountryCode": "GB",
+      "remoteType": "onsite",
+      "globalRemote": false,
+      "postedAt": "2026-08-10T22:43:54.000Z",
+      "firstIndexedAt": "2026-08-15T09:50:19.016Z",
+      "url": "https://www.dreamworkhq.com/job/9d860e8b-953b-4f59-8491-623869b97c5a?utm_source=github&utm_campaign=gh-tech-internships"
+    },
+    {
       "id": "0d0c5343-3aac-4611-917e-033b45c60a65",
       "title": "Data Science Developer Intern SAP Business AI Singapore",
       "company": "SAP",
@@ -18070,19 +17797,6 @@
       "postedAt": "2026-08-12T10:14:53.000Z",
       "firstIndexedAt": "2026-08-14T13:15:29.776Z",
       "url": "https://www.dreamworkhq.com/job/3bdd74d1-d454-467c-a61a-e0e3a17332a8?utm_source=github&utm_campaign=gh-tech-internships"
-    },
-    {
-      "id": "dda2118f-8f57-4219-b7dd-2e108a81d399",
-      "title": "Full Stack Developer Intern (AI topics) SAP Business AI Singapore",
-      "company": "SAP",
-      "companyDomain": "sap.com",
-      "location": "Singapore",
-      "locationCountryCode": "SG",
-      "remoteType": "hybrid",
-      "globalRemote": false,
-      "postedAt": "2026-08-13T00:00:00.000Z",
-      "firstIndexedAt": "2026-08-13T14:00:59.306Z",
-      "url": "https://www.dreamworkhq.com/job/dda2118f-8f57-4219-b7dd-2e108a81d399?utm_source=github&utm_campaign=gh-tech-internships"
     },
     {
       "id": "06198623-e39b-4a37-bf60-f86188b21b71",
@@ -18161,19 +17875,6 @@
       "postedAt": "2026-11-05T02:47:08.038Z",
       "firstIndexedAt": "2026-08-10T00:45:46.698Z",
       "url": "https://www.dreamworkhq.com/job/cc683f7c-da61-40ca-9d40-da8fc53c3efd?utm_source=github&utm_campaign=gh-tech-internships"
-    },
-    {
-      "id": "55340783-b58b-401e-93d7-fcf4d31b5436",
-      "title": "Software Engineer(Intern)- Backend",
-      "company": "Merklescience",
-      "companyDomain": "merklescience.com",
-      "location": "Bangalore",
-      "locationCountryCode": "IN",
-      "remoteType": "hybrid",
-      "globalRemote": false,
-      "postedAt": "2026-08-07T09:18:19.022Z",
-      "firstIndexedAt": "2026-08-09T18:45:22.659Z",
-      "url": "https://www.dreamworkhq.com/job/55340783-b58b-401e-93d7-fcf4d31b5436?utm_source=github&utm_campaign=gh-tech-internships"
     },
     {
       "id": "8b4a8a28-5248-4a7c-9985-0db6583a0c85",
@@ -19172,7 +18873,7 @@
       "locationCountryCode": "CA",
       "remoteType": "hybrid",
       "globalRemote": false,
-      "postedAt": "2026-12-23T18:13:29.963Z",
+      "postedAt": "2026-12-23T18:47:43.939Z",
       "firstIndexedAt": "2026-06-17T06:02:09.754Z",
       "url": "https://www.dreamworkhq.com/job/31fc6385-e811-4262-b69d-3edecb2099be?utm_source=github&utm_campaign=gh-tech-internships"
     },
@@ -19653,7 +19354,7 @@
       "locationCountryCode": "NZ",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-08T19:50:32.707Z",
+      "postedAt": "2026-12-08T10:42:59.521Z",
       "firstIndexedAt": "2026-05-25T12:32:20.080Z",
       "url": "https://www.dreamworkhq.com/job/cac1b88b-8de0-4750-ae4f-5509da8562a0?utm_source=github&utm_campaign=gh-tech-internships"
     },

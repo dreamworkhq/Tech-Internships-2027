@@ -2,23 +2,22 @@
 
 [← International index](../INTERNATIONAL.md) · [US internships](../README.md) · [Business internships](../BUSINESS.md) · [Crypto internships](../CRYPTO.md)
 
-**6 currently open roles** · Updated **2026-12-24**
+**5 currently open roles** · Updated **2026-12-25**
 
 These roles are grouped by their posted work location. Check each listing for work authorization, visa, and relocation requirements.
 
-- [Engineering](#engineering-6) · 6 roles
+- [Engineering](#engineering-5) · 5 roles
 
 <!-- TABLE_START (auto-generated: do not edit by hand; edits are overwritten daily) -->
 
-### Engineering (6)
+### Engineering (5)
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **[Bosch](https://www.dreamworkhq.com/c/bosch.com?utm_source=github&utm_campaign=gh-tech-internships)** | [IT APPLICATION TECHNICAL SUPPORT INTERN (PASANTIA 6 MESES)](https://www.dreamworkhq.com/job/18576325-934a-49cf-8206-69d8b566553c?utm_source=github&utm_campaign=gh-tech-internships) | San Francisco, Heredia, Costa Rica (Hybrid) |  | 2d |
-| **[Teradyne](https://www.dreamworkhq.com/c/teradyne.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Software Engineer Intern (Teradyne Costa Rica)](https://www.dreamworkhq.com/job/1b25e69f-7af6-4cfb-bf81-665c238aa507?utm_source=github&utm_campaign=gh-tech-internships) | — |  | 2d |
-| **[Teradyne](https://www.dreamworkhq.com/c/teradyne.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Software Engineering Intern (Teradyne Costa Rica)](https://www.dreamworkhq.com/job/1adfee62-46d4-4cce-a9a3-3c8e74541544?utm_source=github&utm_campaign=gh-tech-internships) | — |  | 2d |
-| **[Teradyne](https://www.dreamworkhq.com/c/teradyne.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Hardware Engineer Intern (Teradyne Costa Rica)](https://www.dreamworkhq.com/job/7316faf7-b9d4-44f3-be90-8c200c870606?utm_source=github&utm_campaign=gh-tech-internships) | — |  | 2d |
-| **[Equifax](https://www.dreamworkhq.com/c/equifax.com?utm_source=github&utm_campaign=gh-tech-internships)** | [RPA & Agentic Developer Intern](https://www.dreamworkhq.com/job/314e3b39-3a1a-497e-a8d7-04f97bf0b361?utm_source=github&utm_campaign=gh-tech-internships) | CRI-Sabana |  | 12d |
-| **[Amazon](https://www.dreamworkhq.com/c/amazon.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Software Dev Engineer Intern](https://www.dreamworkhq.com/job/63ca27a7-51fb-4bb2-90d1-c8d4a687b9e0?utm_source=github&utm_campaign=gh-tech-internships) | CR, San Jose |  | 23d |
+| **[Bosch](https://www.dreamworkhq.com/c/bosch.com?utm_source=github&utm_campaign=gh-tech-internships)** | [IT APPLICATION TECHNICAL SUPPORT INTERN (PASANTIA 6 MESES)](https://www.dreamworkhq.com/job/18576325-934a-49cf-8206-69d8b566553c?utm_source=github&utm_campaign=gh-tech-internships) | San Francisco, Heredia, Costa Rica (Hybrid) |  | 3d |
+| **[Teradyne](https://www.dreamworkhq.com/c/teradyne.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Software Engineer Intern (Teradyne Costa Rica)](https://www.dreamworkhq.com/job/1b25e69f-7af6-4cfb-bf81-665c238aa507?utm_source=github&utm_campaign=gh-tech-internships) | — |  | 3d |
+| **[Teradyne](https://www.dreamworkhq.com/c/teradyne.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Software Engineering Intern (Teradyne Costa Rica)](https://www.dreamworkhq.com/job/1adfee62-46d4-4cce-a9a3-3c8e74541544?utm_source=github&utm_campaign=gh-tech-internships) | — |  | 3d |
+| **[Equifax](https://www.dreamworkhq.com/c/equifax.com?utm_source=github&utm_campaign=gh-tech-internships)** | [RPA & Agentic Developer Intern](https://www.dreamworkhq.com/job/314e3b39-3a1a-497e-a8d7-04f97bf0b361?utm_source=github&utm_campaign=gh-tech-internships) | CRI-Sabana |  | 13d |
+| **[Amazon](https://www.dreamworkhq.com/c/amazon.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Software Dev Engineer Intern](https://www.dreamworkhq.com/job/63ca27a7-51fb-4bb2-90d1-c8d4a687b9e0?utm_source=github&utm_campaign=gh-tech-internships) | CR, San Jose |  | 24d |
 
 <!-- TABLE_END -->

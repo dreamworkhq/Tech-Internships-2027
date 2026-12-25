@@ -2,7 +2,7 @@
 
 [← International index](../INTERNATIONAL.md) · [US internships](../README.md) · [Business internships](../BUSINESS.md) · [Crypto internships](../CRYPTO.md)
 
-**8 currently open roles** · Updated **2026-12-24**
+**8 currently open roles** · Updated **2026-12-25**
 
 These roles are grouped by their posted work location. Check each listing for work authorization, visa, and relocation requirements.
 
@@ -25,7 +25,7 @@ These roles are grouped by their posted work location. Check each listing for wo
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **[Amazon](https://www.dreamworkhq.com/c/amazon.com?utm_source=github&utm_campaign=gh-tech-internships)** | [2027 Business Analyst Intern - UAE National](https://www.dreamworkhq.com/job/6d6cbba6-7f49-4bf7-a43e-2f7a592b781b?utm_source=github&utm_campaign=gh-tech-internships) | AE, Dubai |  | 0d |
+| **[Amazon](https://www.dreamworkhq.com/c/amazon.com?utm_source=github&utm_campaign=gh-tech-internships)** | [2027 Business Analyst Intern - UAE National](https://www.dreamworkhq.com/job/6d6cbba6-7f49-4bf7-a43e-2f7a592b781b?utm_source=github&utm_campaign=gh-tech-internships) | AE, Dubai |  | 1d |
 | **[Mastercard](https://www.dreamworkhq.com/c/mastercard.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Global Markets Summer Internship 2027 - Product Management intern & Sal…](https://www.dreamworkhq.com/job/5e4ffdec-4ec9-4ee1-9212-95847be59384?utm_source=github&utm_campaign=gh-tech-internships) | Dubai, United Arab Emirates |  | 2mo |
 | **[Mastercard](https://www.dreamworkhq.com/c/mastercard.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Product Management Intern, Summer 2027 – Dubai, UAE (UAE Nationals Pref…](https://www.dreamworkhq.com/job/aead0eb4-e5bd-4c93-9fbd-94b8ab1b8d39?utm_source=github&utm_campaign=gh-tech-internships) | Dubai, United Arab Emirates |  | 2mo |
 
