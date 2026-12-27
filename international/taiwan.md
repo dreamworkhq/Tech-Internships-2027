@@ -2,29 +2,30 @@
 
 [← International index](../INTERNATIONAL.md) · [US internships](../README.md) · [Business internships](../BUSINESS.md) · [Crypto internships](../CRYPTO.md)
 
-**45 currently open roles** · Updated **2026-12-26**
+**44 currently open roles** · Updated **2026-12-27**
 
 These roles are grouped by their posted work location. Check each listing for work authorization, visa, and relocation requirements.
 
-- [Engineering](#engineering-42) · 42 roles
+- [Engineering](#engineering-41) · 41 roles
 - [Other](#other-3) · 3 roles
 
 <!-- TABLE_START (auto-generated: do not edit by hand; edits are overwritten daily) -->
 
-### Engineering (42)
+### Engineering (41)
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **[Nvidia](https://www.dreamworkhq.com/c/nvidia.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Enterprise Software Test Development Engineer (RDSS Intern)](https://www.dreamworkhq.com/job/61dfbb08-468c-4a65-8e6b-2f52f4571025?utm_source=github&utm_campaign=gh-tech-internships) | Taiwan, Taipei |  | 4d |
-| **[Amazon](https://www.dreamworkhq.com/c/amazon.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Software Dev Engineer Intern - AI (Summer 2027), Amazon Devices & Servi…](https://www.dreamworkhq.com/job/f84315da-382a-4873-952b-9627b7f40893?utm_source=github&utm_campaign=gh-tech-internships) | TW, TPE, Taipei |  | 8d |
-| **[Trend Micro](https://www.dreamworkhq.com/c/trendmicro.com?utm_source=github&utm_campaign=gh-tech-internships)** | [QA Automation & Cloud Deployment Intern (V1SPC)](https://www.dreamworkhq.com/job/e57bbe9c-a0b1-4d57-bd53-71c4dcb42cf3?utm_source=github&utm_campaign=gh-tech-internships) | Taipei |  | 10d |
-| **[Nvidia](https://www.dreamworkhq.com/c/nvidia.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Mixed Signal Design Engineer (RDSS Intern)](https://www.dreamworkhq.com/job/b1330922-a39c-4258-ae49-276fc961b21c?utm_source=github&utm_campaign=gh-tech-internships) | Taiwan, Taipei; Taiwan, Hsinchu |  | 10d |
-| **[Nvidia](https://www.dreamworkhq.com/c/nvidia.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Mixed Signal Design Engineer (RDSS Intern)](https://www.dreamworkhq.com/job/94212a73-8102-4ede-8d09-2a669238e20f?utm_source=github&utm_campaign=gh-tech-internships) | Taiwan, Hsinchu; Taiwan, Taipei |  | 17d |
-| **[Nvidia](https://www.dreamworkhq.com/c/nvidia.com?utm_source=github&utm_campaign=gh-tech-internships)** | [System Software Engineer (RDSS Intern)](https://www.dreamworkhq.com/job/3fe4f488-e98a-4b3b-b41c-3079eb979023?utm_source=github&utm_campaign=gh-tech-internships) | Taiwan, Taipei |  | 18d |
-| **[AIFT](https://www.dreamworkhq.com/c/aift.io?utm_source=github&utm_campaign=gh-tech-internships)** | [Web3 Internship- Software Engineering Intern, OneSavieLab](https://www.dreamworkhq.com/job/bdf157a8-c825-439a-a39a-fd511dbd2340?utm_source=github&utm_campaign=gh-tech-internships) | Taipei, Taiwan |  | 23d |
-| **[Nvidia](https://www.dreamworkhq.com/c/nvidia.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Mixed Signal Design Verification Intern - 2027](https://www.dreamworkhq.com/job/3032a629-e443-4634-9396-1e8e69732709?utm_source=github&utm_campaign=gh-tech-internships) | Taiwan, Hsinchu; Taiwan, Taipei |  | 24d |
-| **[Nvidia](https://www.dreamworkhq.com/c/nvidia.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Digital Design Verification Engineer (RDSS Intern)](https://www.dreamworkhq.com/job/c5d99550-1786-4d1d-9131-b84f7190df87?utm_source=github&utm_campaign=gh-tech-internships) | Taiwan, Hsinchu; Taiwan, Taipei |  | 24d |
-| **[Nvidia](https://www.dreamworkhq.com/c/nvidia.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Mixed Signal Design Verification Engineer (RDSS Intern)](https://www.dreamworkhq.com/job/f88cd2e6-e5b1-4bc4-88dd-62f157ad6aa0?utm_source=github&utm_campaign=gh-tech-internships) | Taiwan, Hsinchu; Taiwan, Taipei |  | 24d |
+| **[StraitsX](https://www.dreamworkhq.com/c/straitsx.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Software Engineer Intern - Card Issuing Team](https://www.dreamworkhq.com/job/2beeb26a-4e4f-4eb3-9945-8e0586ae2dba?utm_source=github&utm_campaign=gh-tech-internships) | Singapore; Taipei, Taiwan |  | 0d |
+| **[Nvidia](https://www.dreamworkhq.com/c/nvidia.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Enterprise Software Test Development Engineer (RDSS Intern)](https://www.dreamworkhq.com/job/61dfbb08-468c-4a65-8e6b-2f52f4571025?utm_source=github&utm_campaign=gh-tech-internships) | Taiwan, Taipei |  | 5d |
+| **[Amazon](https://www.dreamworkhq.com/c/amazon.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Software Dev Engineer Intern - AI (Summer 2027), Amazon Devices & Servi…](https://www.dreamworkhq.com/job/f84315da-382a-4873-952b-9627b7f40893?utm_source=github&utm_campaign=gh-tech-internships) | TW, TPE, Taipei |  | 9d |
+| **[Trend Micro](https://www.dreamworkhq.com/c/trendmicro.com?utm_source=github&utm_campaign=gh-tech-internships)** | [QA Automation & Cloud Deployment Intern (V1SPC)](https://www.dreamworkhq.com/job/e57bbe9c-a0b1-4d57-bd53-71c4dcb42cf3?utm_source=github&utm_campaign=gh-tech-internships) | Taipei |  | 11d |
+| **[Nvidia](https://www.dreamworkhq.com/c/nvidia.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Mixed Signal Design Engineer (RDSS Intern)](https://www.dreamworkhq.com/job/b1330922-a39c-4258-ae49-276fc961b21c?utm_source=github&utm_campaign=gh-tech-internships) | Taiwan, Taipei; Taiwan, Hsinchu |  | 11d |
+| **[Nvidia](https://www.dreamworkhq.com/c/nvidia.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Mixed Signal Design Engineer (RDSS Intern)](https://www.dreamworkhq.com/job/94212a73-8102-4ede-8d09-2a669238e20f?utm_source=github&utm_campaign=gh-tech-internships) | Taiwan, Hsinchu; Taiwan, Taipei |  | 18d |
+| **[Nvidia](https://www.dreamworkhq.com/c/nvidia.com?utm_source=github&utm_campaign=gh-tech-internships)** | [System Software Engineer (RDSS Intern)](https://www.dreamworkhq.com/job/3fe4f488-e98a-4b3b-b41c-3079eb979023?utm_source=github&utm_campaign=gh-tech-internships) | Taiwan, Taipei |  | 19d |
+| **[AIFT](https://www.dreamworkhq.com/c/aift.io?utm_source=github&utm_campaign=gh-tech-internships)** | [Web3 Internship- Software Engineering Intern, OneSavieLab](https://www.dreamworkhq.com/job/bdf157a8-c825-439a-a39a-fd511dbd2340?utm_source=github&utm_campaign=gh-tech-internships) | Taipei, Taiwan |  | 24d |
+| **[Nvidia](https://www.dreamworkhq.com/c/nvidia.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Mixed Signal Design Verification Intern - 2027](https://www.dreamworkhq.com/job/3032a629-e443-4634-9396-1e8e69732709?utm_source=github&utm_campaign=gh-tech-internships) | Taiwan, Hsinchu; Taiwan, Taipei |  | 25d |
+| **[Nvidia](https://www.dreamworkhq.com/c/nvidia.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Digital Design Verification Engineer (RDSS Intern)](https://www.dreamworkhq.com/job/c5d99550-1786-4d1d-9131-b84f7190df87?utm_source=github&utm_campaign=gh-tech-internships) | Taiwan, Hsinchu; Taiwan, Taipei |  | 25d |
+| **[Nvidia](https://www.dreamworkhq.com/c/nvidia.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Mixed Signal Design Verification Engineer (RDSS Intern)](https://www.dreamworkhq.com/job/f88cd2e6-e5b1-4bc4-88dd-62f157ad6aa0?utm_source=github&utm_campaign=gh-tech-internships) | Taiwan, Hsinchu; Taiwan, Taipei |  | 25d |
 | **[GlobalFoundries](https://www.dreamworkhq.com/c/gf.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Digital Design Intern (System IP Verification), Taiwan](https://www.dreamworkhq.com/job/9a714b44-9c84-42db-a229-493c68904f76?utm_source=github&utm_campaign=gh-tech-internships) | TWN - T'ai-wan - Hsinchu |  | 1mo |
 | **[Nvidia](https://www.dreamworkhq.com/c/nvidia.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Product Test Engineer (RDSS Intern)](https://www.dreamworkhq.com/job/a27b4054-a53a-40d4-b52e-b675a88262e6?utm_source=github&utm_campaign=gh-tech-internships) | Taiwan, Hsinchu |  | 1mo |
 | **[Nvidia](https://www.dreamworkhq.com/c/nvidia.com?utm_source=github&utm_campaign=gh-tech-internships)** | [GPU Firmware Intern - 2027](https://www.dreamworkhq.com/job/48863741-7b7a-4eaf-abc4-b71d342535de?utm_source=github&utm_campaign=gh-tech-internships) | Taiwan, Taipei |  | 1mo |
@@ -44,8 +45,6 @@ These roles are grouped by their posted work location. Check each listing for wo
 | **[Amazon](https://www.dreamworkhq.com/c/amazon.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Cloud Hardware Dev Engineer Intern](https://www.dreamworkhq.com/job/4540b5f7-77ec-4bc1-b79d-b062e6b5e69d?utm_source=github&utm_campaign=gh-tech-internships) | TW, TPE, Taipei |  | 1mo |
 | **[Amazon](https://www.dreamworkhq.com/c/amazon.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Cloud Hardware Dev Engineer Intern](https://www.dreamworkhq.com/job/e5e262c9-c0ba-4a7c-ad96-50530c957560?utm_source=github&utm_campaign=gh-tech-internships) | TW, Hsinchu |  | 1mo |
 | **[Logitech](https://www.dreamworkhq.com/c/logitech.com?utm_source=github&utm_campaign=gh-tech-internships)** | [AI-Assisted Materials Engineering Intern](https://www.dreamworkhq.com/job/2d5f75d1-1388-4fa8-b57d-73bff33a05f9?utm_source=github&utm_campaign=gh-tech-internships) | Hsinchu, Taiwan |  | 1mo |
-| **[Logitech](https://www.dreamworkhq.com/c/logitech.com?utm_source=github&utm_campaign=gh-tech-internships)** | [(Spring Internship) AI Application Intern, 2027](https://www.dreamworkhq.com/job/8a94ae6a-5ced-4618-a73b-d0172bb34a80?utm_source=github&utm_campaign=gh-tech-internships) | Hsinchu, Taiwan (Hybrid) |  | 1mo |
-| **[Logitech](https://www.dreamworkhq.com/c/logitech.com?utm_source=github&utm_campaign=gh-tech-internships)** | [(Spring Internship) AI Automation Test Intern Engineer, 2027](https://www.dreamworkhq.com/job/4768bc45-8f20-42b5-a068-850a9a45b1fe?utm_source=github&utm_campaign=gh-tech-internships) | Hsinchu, Taiwan |  | 1mo |
 | **[Nvidia](https://www.dreamworkhq.com/c/nvidia.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Server Firmware Developer (RDSS Intern)](https://www.dreamworkhq.com/job/b19bea6b-71e5-4626-a321-e32c2724c806?utm_source=github&utm_campaign=gh-tech-internships) | Taiwan, Taipei |  | 1mo |
 | **[Nvidia](https://www.dreamworkhq.com/c/nvidia.com?utm_source=github&utm_campaign=gh-tech-internships)** | [System Software Engineering Intern, GPU and SOC - Summer 2027](https://www.dreamworkhq.com/job/ac2dc067-93ab-4253-afdf-5829a71a5aa1?utm_source=github&utm_campaign=gh-tech-internships) | Taiwan, Taipei |  | 2mo |
 | **[Nvidia](https://www.dreamworkhq.com/c/nvidia.com?utm_source=github&utm_campaign=gh-tech-internships)** | [System Software Engineer - Embedded and Automotive (RDSS Intern)](https://www.dreamworkhq.com/job/6aee9231-f74d-4c5d-b24a-5cd49c2231df?utm_source=github&utm_campaign=gh-tech-internships) | Taiwan, Taipei |  | 2mo |
@@ -62,8 +61,8 @@ These roles are grouped by their posted work location. Check each listing for wo
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **[AIFT](https://www.dreamworkhq.com/c/aift.io?utm_source=github&utm_campaign=gh-tech-internships)** | [Web3 Internship- Product Management Intern, OneSavie Lab](https://www.dreamworkhq.com/job/af715e33-b327-48c0-b12a-1c7216d6245e?utm_source=github&utm_campaign=gh-tech-internships) | Taipei, Taiwan |  | 23d |
-| **[AIFT](https://www.dreamworkhq.com/c/aift.io?utm_source=github&utm_campaign=gh-tech-internships)** | [AI Security Intern, Vulcan](https://www.dreamworkhq.com/job/d5359642-55b1-4bc1-8567-5c3d9c9c9efb?utm_source=github&utm_campaign=gh-tech-internships) | Taipei / SouthEast Asia |  | 23d |
+| **[AIFT](https://www.dreamworkhq.com/c/aift.io?utm_source=github&utm_campaign=gh-tech-internships)** | [Web3 Internship- Product Management Intern, OneSavie Lab](https://www.dreamworkhq.com/job/af715e33-b327-48c0-b12a-1c7216d6245e?utm_source=github&utm_campaign=gh-tech-internships) | Taipei, Taiwan |  | 24d |
+| **[AIFT](https://www.dreamworkhq.com/c/aift.io?utm_source=github&utm_campaign=gh-tech-internships)** | [AI Security Intern, Vulcan](https://www.dreamworkhq.com/job/d5359642-55b1-4bc1-8567-5c3d9c9c9efb?utm_source=github&utm_campaign=gh-tech-internships) | Taipei / SouthEast Asia |  | 24d |
 | **[Google](https://www.dreamworkhq.com/c/google.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Product Design Engineering Intern, 2027](https://www.dreamworkhq.com/job/ac902a02-2faa-4520-9a7e-6a7bf8e8c39c?utm_source=github&utm_campaign=gh-tech-internships) | Taipei, Taiwan, New Taipei, Banqiao Distric… |  | 1mo |
 
 <!-- TABLE_END -->

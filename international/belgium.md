@@ -2,7 +2,7 @@
 
 [← International index](../INTERNATIONAL.md) · [US internships](../README.md) · [Business internships](../BUSINESS.md) · [Crypto internships](../CRYPTO.md)
 
-**18 currently open roles** · Updated **2026-12-26**
+**18 currently open roles** · Updated **2026-12-27**
 
 These roles are grouped by their posted work location. Check each listing for work authorization, visa, and relocation requirements.
 
@@ -16,9 +16,9 @@ These roles are grouped by their posted work location. Check each listing for wo
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **[Fa Evmr Saasfaprod1](https://www.dreamworkhq.com/c/nokia.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Master Internship on hardware implementation for data movement of AI/ML…](https://www.dreamworkhq.com/job/0cea3b38-6884-44f2-b1c8-30ddda7e174f?utm_source=github&utm_campaign=gh-tech-internships) | Belgium |  | 7d |
-| **[Fa Evmr Saasfaprod1](https://www.dreamworkhq.com/c/nokia.com?utm_source=github&utm_campaign=gh-tech-internships)** | [PhD Internship on the hardware implementation of complex digital signal…](https://www.dreamworkhq.com/job/3eec6cc8-16d1-4bb8-adc0-8c12d1073430?utm_source=github&utm_campaign=gh-tech-internships) | Belgium |  | 7d |
-| **[Fa Evmr Saasfaprod1](https://www.dreamworkhq.com/c/nokia.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Master Internship on the hardware implementation of complex digital sig…](https://www.dreamworkhq.com/job/f3b938d5-f122-42cd-93b9-71e529a06c38?utm_source=github&utm_campaign=gh-tech-internships) | Belgium |  | 7d |
+| **[Fa Evmr Saasfaprod1](https://www.dreamworkhq.com/c/nokia.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Master Internship on hardware implementation for data movement of AI/ML…](https://www.dreamworkhq.com/job/0cea3b38-6884-44f2-b1c8-30ddda7e174f?utm_source=github&utm_campaign=gh-tech-internships) | Belgium |  | 8d |
+| **[Fa Evmr Saasfaprod1](https://www.dreamworkhq.com/c/nokia.com?utm_source=github&utm_campaign=gh-tech-internships)** | [PhD Internship on the hardware implementation of complex digital signal…](https://www.dreamworkhq.com/job/3eec6cc8-16d1-4bb8-adc0-8c12d1073430?utm_source=github&utm_campaign=gh-tech-internships) | Belgium |  | 8d |
+| **[Fa Evmr Saasfaprod1](https://www.dreamworkhq.com/c/nokia.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Master Internship on the hardware implementation of complex digital sig…](https://www.dreamworkhq.com/job/f3b938d5-f122-42cd-93b9-71e529a06c38?utm_source=github&utm_campaign=gh-tech-internships) | Belgium |  | 8d |
 | **[Keysight](https://www.dreamworkhq.com/c/keysight.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Digital ASIC Design & DSP Internship](https://www.dreamworkhq.com/job/cdf3a2ad-34a1-49cd-93d2-6496ce97cc65?utm_source=github&utm_campaign=gh-tech-internships) | Leuven, Leuven, Belgium |  | 1mo |
 | **[Keysight](https://www.dreamworkhq.com/c/keysight.com?utm_source=github&utm_campaign=gh-tech-internships)** | [R&D Software Engineer C++/Python Internship](https://www.dreamworkhq.com/job/a47c3be4-0309-4724-8779-cbe3e2bf5612?utm_source=github&utm_campaign=gh-tech-internships) | Gent, West Vlaanderen, Belgium |  | 1mo |
 | **[SQLI](https://www.dreamworkhq.com/c/sqli.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Software Testing & QA Internship](https://www.dreamworkhq.com/job/690f4534-09ad-4354-82a5-bdf103a4a3ee?utm_source=github&utm_campaign=gh-tech-internships) | Diepenbeek, Vlaanderen, Belgium |  | 1mo |
@@ -32,7 +32,7 @@ These roles are grouped by their posted work location. Check each listing for wo
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **[Telenet](https://www.dreamworkhq.com/c/telenet.be?utm_source=github&utm_campaign=gh-tech-internships)** | [Data Scientist Intern](https://www.dreamworkhq.com/job/e537feea-7854-417a-a8ec-673065e9ce5c?utm_source=github&utm_campaign=gh-tech-internships) | Mechelen, Belgium |  | 2d |
+| **[Telenet](https://www.dreamworkhq.com/c/telenet.be?utm_source=github&utm_campaign=gh-tech-internships)** | [Data Scientist Intern](https://www.dreamworkhq.com/job/e537feea-7854-417a-a8ec-673065e9ce5c?utm_source=github&utm_campaign=gh-tech-internships) | Mechelen, Belgium |  | 3d |
 | **[Ogilvyuk](https://www.dreamworkhq.com/c/ogilvy.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Intelligence Internship Opportunity](https://www.dreamworkhq.com/job/e16c3f9d-c514-45bf-b325-dbdb452073d3?utm_source=github&utm_campaign=gh-tech-internships) | Brussels, Belgium |  | 1mo |
 | **[Sanofi](https://www.dreamworkhq.com/c/sanofi.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Data Visualization & Process Tooling Intern](https://www.dreamworkhq.com/job/f836a92e-3c39-4b57-9175-5e4fe44fc519?utm_source=github&utm_campaign=gh-tech-internships) | Gent |  | 1mo |
 | **[Jj](https://www.dreamworkhq.com/c/jnj.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Internship - Integrated Data Analytics and Reporting](https://www.dreamworkhq.com/job/c307e854-4bdf-4a63-9332-c5925d11474b?utm_source=github&utm_campaign=gh-tech-internships) | Beerse, Antwerp, Belgium (Hybrid) |  | 1mo |
