@@ -76,6 +76,7 @@ jobs:
           git config user.name "dreamwork-bot"
           git config user.email "bots@dreamworkhq.com"
           git add README.md data/listings.json
+          if [ -f INTERNATIONAL.md ]; then git add INTERNATIONAL.md; fi
           if git diff --staged --quiet; then
             echo "No changes today."
           else
