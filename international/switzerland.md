@@ -2,12 +2,12 @@
 
 [← International index](../INTERNATIONAL.md) · [US internships](../README.md) · [Business internships](../BUSINESS.md) · [Crypto internships](../CRYPTO.md)
 
-**23 currently open roles** · Updated **2026-12-27**
+**22 currently open roles** · Updated **2026-12-28**
 
 These roles are grouped by their posted work location. Check each listing for work authorization, visa, and relocation requirements.
 
 - [Engineering](#engineering-18) · 18 roles
-- [Other](#other-5) · 5 roles
+- [Other](#other-4) · 4 roles
 
 <!-- TABLE_START (auto-generated: do not edit by hand; edits are overwritten daily) -->
 
@@ -15,12 +15,12 @@ These roles are grouped by their posted work location. Check each listing for wo
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **[ITU](https://www.dreamworkhq.com/c/itu.int?utm_source=github&utm_campaign=gh-tech-internships)** | [Unpaid Internship - AI Agents for OCIO Operations and Scheduling Suppor…](https://www.dreamworkhq.com/job/08507fde-d22d-4e6d-8b21-e616bdb76033?utm_source=github&utm_campaign=gh-tech-internships) | Geneva, Worldwide |  | 4d |
-| **[Jet Aviation](https://www.dreamworkhq.com/c/jetaviation.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Internship - AI Engineering - 6 months](https://www.dreamworkhq.com/job/000c1169-a395-4857-b33e-fd1ea9824e76?utm_source=github&utm_campaign=gh-tech-internships) | — |  | 5d |
-| **[Jet Aviation](https://www.dreamworkhq.com/c/jetaviation.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Internship - Electrical Engineering - Embedded Systems - 6 months](https://www.dreamworkhq.com/job/0767aca6-eabf-4cd9-8b64-ddec0c340245?utm_source=github&utm_campaign=gh-tech-internships) | — |  | 5d |
-| **[Amazon](https://www.dreamworkhq.com/c/amazon.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Hardware Development Intern - Testing, RIVR](https://www.dreamworkhq.com/job/0727ad87-7784-4c0b-bf5b-167baa4d1185?utm_source=github&utm_campaign=gh-tech-internships) | CH, Zurich |  | 9d |
-| **[Hitachi](https://www.dreamworkhq.com/c/hitachi.com?utm_source=github&utm_campaign=gh-tech-internships)** | [R&D Internship in Semiconductor Power Module (f/m/d)](https://www.dreamworkhq.com/job/67e237a2-b952-467d-ae67-cf9b175835fb?utm_source=github&utm_campaign=gh-tech-internships) | Lenzburg, Aargau, Switzerland |  | 9d |
-| **[Amazon](https://www.dreamworkhq.com/c/amazon.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Hardware Development Intern, RIVR](https://www.dreamworkhq.com/job/6f5ef197-fba4-426e-9dcc-2ac9aac7b407?utm_source=github&utm_campaign=gh-tech-internships) | CH, Zurich |  | 17d |
+| **[ITU](https://www.dreamworkhq.com/c/itu.int?utm_source=github&utm_campaign=gh-tech-internships)** | [Unpaid Internship - AI Agents for OCIO Operations and Scheduling Suppor…](https://www.dreamworkhq.com/job/08507fde-d22d-4e6d-8b21-e616bdb76033?utm_source=github&utm_campaign=gh-tech-internships) | Geneva, Worldwide |  | 5d |
+| **[Jet Aviation](https://www.dreamworkhq.com/c/jetaviation.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Internship - AI Engineering - 6 months](https://www.dreamworkhq.com/job/000c1169-a395-4857-b33e-fd1ea9824e76?utm_source=github&utm_campaign=gh-tech-internships) | — |  | 6d |
+| **[Jet Aviation](https://www.dreamworkhq.com/c/jetaviation.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Internship - Electrical Engineering - Embedded Systems - 6 months](https://www.dreamworkhq.com/job/0767aca6-eabf-4cd9-8b64-ddec0c340245?utm_source=github&utm_campaign=gh-tech-internships) | — |  | 6d |
+| **[Amazon](https://www.dreamworkhq.com/c/amazon.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Hardware Development Intern - Testing, RIVR](https://www.dreamworkhq.com/job/0727ad87-7784-4c0b-bf5b-167baa4d1185?utm_source=github&utm_campaign=gh-tech-internships) | CH, Zurich |  | 10d |
+| **[Hitachi](https://www.dreamworkhq.com/c/hitachi.com?utm_source=github&utm_campaign=gh-tech-internships)** | [R&D Internship in Semiconductor Power Module (f/m/d)](https://www.dreamworkhq.com/job/67e237a2-b952-467d-ae67-cf9b175835fb?utm_source=github&utm_campaign=gh-tech-internships) | Lenzburg, Aargau, Switzerland |  | 10d |
+| **[Amazon](https://www.dreamworkhq.com/c/amazon.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Hardware Development Intern, RIVR](https://www.dreamworkhq.com/job/58e6893f-c07d-4568-a011-337dbbcdf2d9?utm_source=github&utm_campaign=gh-tech-internships) | CH, Zurich |  | 20d |
 | **[Marvell Technology](https://www.dreamworkhq.com/c/marvell.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Silicon Photonics Test & Characterisation Intern](https://www.dreamworkhq.com/job/67ea9a48-db0f-4a9a-ad0d-098ce69c2f2a?utm_source=github&utm_campaign=gh-tech-internships) | CH - Adliswil |  | 1mo |
 | **[Skydio](https://www.dreamworkhq.com/c/skydio.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Autonomy Engineer Intern, Simulation & Robotics, 2027 (Zurich)](https://www.dreamworkhq.com/job/4ab26d54-292e-426a-ad25-2856b07461b4?utm_source=github&utm_campaign=gh-tech-internships) | Zurich, Switzerland | $98K | 2mo |
 | **[ELCA](https://www.dreamworkhq.com/c/elca.ch?utm_source=github&utm_campaign=gh-tech-internships)** | [Internship: AI-Powered Technology Radar](https://www.dreamworkhq.com/job/4ead02c1-ac8f-42c9-9abf-4b4b898eb20b?utm_source=github&utm_campaign=gh-tech-internships) | Zurich, Switzerland |  | 2mo |
@@ -34,13 +34,12 @@ These roles are grouped by their posted work location. Check each listing for wo
 | **[Lombardodier](https://www.dreamworkhq.com/c/lombardodier.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Internship – AI Software Engineer - Contribution to the Design and Impl…](https://www.dreamworkhq.com/job/6d4642e4-7c82-47cc-81e7-be98b2b70b50?utm_source=github&utm_campaign=gh-tech-internships) | Geneva |  | 3mo |
 | **[Dialecticch](https://www.dreamworkhq.com/c/dialectic.ch?utm_source=github&utm_campaign=gh-tech-internships)** | [Blockchain Developer Intern](https://www.dreamworkhq.com/job/37937f7b-4d6d-414c-8f01-9f68979e284b?utm_source=github&utm_campaign=gh-tech-internships) | Zug, Switzerland |  | 7mo |
 
-### Other (5)
+### Other (4)
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **[Nestlé](https://www.dreamworkhq.com/c/nestlehealthscience.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Coffee Machine Innovation Intern](https://www.dreamworkhq.com/job/43942a7c-91d0-4a7c-a248-240c46d0b10c?utm_source=github&utm_campaign=gh-tech-internships) | Switzerland (Hybrid) |  | 3d |
-| **[Nestlé](https://www.dreamworkhq.com/c/nestlehealthscience.com?utm_source=github&utm_campaign=gh-tech-internships)** | [UX Design Intern](https://www.dreamworkhq.com/job/37838d41-b6c0-42e1-80c0-c7ab340c3055?utm_source=github&utm_campaign=gh-tech-internships) | Switzerland |  | 8d |
-| **Royal DSM** | [Intern Data S&R](https://www.dreamworkhq.com/job/6ec9b8ea-6144-45ea-8390-ef04a9551aa1?utm_source=github&utm_campaign=gh-tech-internships) | — |  | 16d |
+| **[Nestlé](https://www.dreamworkhq.com/c/nestlehealthscience.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Coffee Machine Innovation Intern](https://www.dreamworkhq.com/job/43942a7c-91d0-4a7c-a248-240c46d0b10c?utm_source=github&utm_campaign=gh-tech-internships) | Switzerland (Hybrid) |  | 4d |
+| **[Nestlé](https://www.dreamworkhq.com/c/nestlehealthscience.com?utm_source=github&utm_campaign=gh-tech-internships)** | [UX Design Intern](https://www.dreamworkhq.com/job/37838d41-b6c0-42e1-80c0-c7ab340c3055?utm_source=github&utm_campaign=gh-tech-internships) | Switzerland |  | 9d |
 | **[Swissquote](https://www.dreamworkhq.com/c/swissquote.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Digital Designer Intern](https://www.dreamworkhq.com/job/14f88e9f-7cb0-4e13-8e76-9c93c884c8e9?utm_source=github&utm_campaign=gh-tech-internships) | Gland, VD, Switzerland |  | 1mo |
 | **[Lombardodier](https://www.dreamworkhq.com/c/lombardodier.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Internship – Data Engineer - Accelerating Adoption of Microsoft Fabric](https://www.dreamworkhq.com/job/0f8083ff-c96b-4b87-9e39-83eb0d72a058?utm_source=github&utm_campaign=gh-tech-internships) | Geneva |  | 3mo |
 

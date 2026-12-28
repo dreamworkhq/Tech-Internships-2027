@@ -2,14 +2,14 @@
 
 [← International index](../INTERNATIONAL.md) · [US internships](../README.md) · [Business internships](../BUSINESS.md) · [Crypto internships](../CRYPTO.md)
 
-**51 currently open roles** · Updated **2026-12-27**
+**50 currently open roles** · Updated **2026-12-28**
 
 These roles are grouped by their posted work location. Check each listing for work authorization, visa, and relocation requirements.
 
 - [Engineering](#engineering-35) · 35 roles
 - [Data Science](#data-science-9) · 9 roles
 - [Security](#security-5) · 5 roles
-- [Other](#other-2) · 2 roles
+- [Other](#other-1) · 1 roles
 
 <!-- TABLE_START (auto-generated: do not edit by hand; edits are overwritten daily) -->
 
@@ -17,10 +17,10 @@ These roles are grouped by their posted work location. Check each listing for wo
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **[Four Seasons Hotels](https://www.dreamworkhq.com/c/fourseasons.com?utm_source=github&utm_campaign=gh-tech-internships)** | [IT Intern](https://www.dreamworkhq.com/job/748ca4a5-2fd0-4770-9267-28f356eed808?utm_source=github&utm_campaign=gh-tech-internships) | Four Seasons Milan |  | 0d |
-| **[KPMG](https://www.dreamworkhq.com/c/kpmg.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Software Engineer Intern - Digital Assurance Team](https://www.dreamworkhq.com/job/bc5ea4a2-8635-447b-976e-22f44675ba01?utm_source=github&utm_campaign=gh-tech-internships) | — (Hybrid) |  | 2d |
-| **[KPMG](https://www.dreamworkhq.com/c/kpmg.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Junior Consultant (Intern) \| Microsoft Business Applications, Low Code…](https://www.dreamworkhq.com/job/3362e043-419a-48bb-8e0d-9b47597eca45?utm_source=github&utm_campaign=gh-tech-internships) | — (Hybrid) |  | 2d |
-| **[Cerved](https://www.dreamworkhq.com/c/cerved.com?utm_source=github&utm_campaign=gh-tech-internships)** | [AI Software Developer Intern](https://www.dreamworkhq.com/job/ef669d29-2b5b-4420-a52d-d91b76332fb9?utm_source=github&utm_campaign=gh-tech-internships) | San Donato Milanese, Italy (Hybrid) |  | 10d |
+| **[Four Seasons Hotels](https://www.dreamworkhq.com/c/fourseasons.com?utm_source=github&utm_campaign=gh-tech-internships)** | [IT Intern](https://www.dreamworkhq.com/job/748ca4a5-2fd0-4770-9267-28f356eed808?utm_source=github&utm_campaign=gh-tech-internships) | Four Seasons Milan |  | 1d |
+| **[KPMG](https://www.dreamworkhq.com/c/kpmg.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Software Engineer Intern - Digital Assurance Team](https://www.dreamworkhq.com/job/bc5ea4a2-8635-447b-976e-22f44675ba01?utm_source=github&utm_campaign=gh-tech-internships) | — (Hybrid) |  | 3d |
+| **[KPMG](https://www.dreamworkhq.com/c/kpmg.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Junior Consultant (Intern) \| Microsoft Business Applications, Low Code…](https://www.dreamworkhq.com/job/3362e043-419a-48bb-8e0d-9b47597eca45?utm_source=github&utm_campaign=gh-tech-internships) | — (Hybrid) |  | 3d |
+| **[Cerved](https://www.dreamworkhq.com/c/cerved.com?utm_source=github&utm_campaign=gh-tech-internships)** | [AI Software Developer Intern](https://www.dreamworkhq.com/job/ef669d29-2b5b-4420-a52d-d91b76332fb9?utm_source=github&utm_campaign=gh-tech-internships) | San Donato Milanese, Italy (Hybrid) |  | 11d |
 | **[Pirelli](https://www.dreamworkhq.com/c/pirelli.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Internship - Modeling Tools & Support Developer](https://www.dreamworkhq.com/job/39827027-d881-4696-a103-1d5834c7e528?utm_source=github&utm_campaign=gh-tech-internships) | Italy |  | 1mo |
 | **[Ardian](https://www.dreamworkhq.com/c/ardian.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Infrastructure Intern-January 2027\|Milan (M/F)](https://www.dreamworkhq.com/job/348533ef-22d1-4854-8f7c-cc0782c1c05f?utm_source=github&utm_campaign=gh-tech-internships) | Milan |  | 1mo |
 | **[Agilent](https://www.dreamworkhq.com/c/agilent.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Global Engineering Intern – Manufacturing Automation (Full-Time)](https://www.dreamworkhq.com/job/7d9e04e5-b3a8-4585-b72e-74e7f422e8b8?utm_source=github&utm_campaign=gh-tech-internships) | Italy-Torino; Germany-Waldbronn |  | 1mo |
@@ -38,8 +38,8 @@ These roles are grouped by their posted work location. Check each listing for wo
 | **[Micron](https://www.dreamworkhq.com/c/micron.com?utm_source=github&utm_campaign=gh-tech-internships)** | [INTERN- DESIGN ENGINEER](https://www.dreamworkhq.com/job/45f1b2af-f014-40b4-9f96-1b56e9d9146e?utm_source=github&utm_campaign=gh-tech-internships) | Avezzano (AQ), Italy |  | 1mo |
 | **[HPE](https://www.dreamworkhq.com/c/hpe.com?utm_source=github&utm_campaign=gh-tech-internships)** | [DevOps Intern (Undergraduate)](https://www.dreamworkhq.com/job/f81680d7-6d1f-4bf6-9f2f-a6ac8e743f92?utm_source=github&utm_campaign=gh-tech-internships) | Bolzano Vicentino, Vicenza, Italy (Hybrid) |  | 1mo |
 | **[Axelera](https://www.dreamworkhq.com/c/axelera.ai?utm_source=github&utm_campaign=gh-tech-internships)** | [Hardware Lab Engineer - Internship](https://www.dreamworkhq.com/job/c5861586-255a-42ee-8f65-66d96b3d2ee2?utm_source=github&utm_campaign=gh-tech-internships) | Florence (on-site) (Hybrid) |  | 1mo |
-| **[Pirelli](https://www.dreamworkhq.com/c/pirelli.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Internship - Maintenance, Automation & Robotics Engineer Settimo T.se P…](https://www.dreamworkhq.com/job/06ed6ddb-3696-44e8-9ea9-c64f044fb58b?utm_source=github&utm_campaign=gh-tech-internships) | Italy |  | 1mo |
-| **[HPE](https://www.dreamworkhq.com/c/hpe.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Telecommunications Software Engineering Intern (5G/6G Networks)](https://www.dreamworkhq.com/job/b6143eb9-150f-46f7-886b-3c4527ffce08?utm_source=github&utm_campaign=gh-tech-internships) | Bolzano Vicentino, Vicenza, Italy (Hybrid) |  | 1mo |
+| **[Pirelli](https://www.dreamworkhq.com/c/pirelli.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Internship - Maintenance, Automation & Robotics Engineer Settimo T.se P…](https://www.dreamworkhq.com/job/06ed6ddb-3696-44e8-9ea9-c64f044fb58b?utm_source=github&utm_campaign=gh-tech-internships) | Italy |  | 2mo |
+| **[HPE](https://www.dreamworkhq.com/c/hpe.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Telecommunications Software Engineering Intern (5G/6G Networks)](https://www.dreamworkhq.com/job/b6143eb9-150f-46f7-886b-3c4527ffce08?utm_source=github&utm_campaign=gh-tech-internships) | Bolzano Vicentino, Vicenza, Italy (Hybrid) |  | 2mo |
 | **[Apple](https://www.dreamworkhq.com/c/apple.com?utm_source=github&utm_campaign=gh-tech-internships)** | [PMU Design Verification Intern](https://www.dreamworkhq.com/job/d29599d1-a94c-4e6c-b048-6c09782e3e32?utm_source=github&utm_campaign=gh-tech-internships) | Livorno | $43K–$65K | 2mo |
 | **[Bosch](https://www.dreamworkhq.com/c/bosch.com?utm_source=github&utm_campaign=gh-tech-internships)** | [AI Manufacturing Engineer – CURRICULAR INTERNSHIP (m/f/d)](https://www.dreamworkhq.com/job/1c0841cc-273b-4935-b762-839acc374ae2?utm_source=github&utm_campaign=gh-tech-internships) | Nonantola, Emilia-Romagna, Italy |  | 2mo |
 | **[Analog Devices](https://www.dreamworkhq.com/c/analog.com?utm_source=github&utm_campaign=gh-tech-internships)** | [AMS Design Verification Intern](https://www.dreamworkhq.com/job/02e821a1-fb2a-40c3-9955-2025895f1f69?utm_source=github&utm_campaign=gh-tech-internships) | Italy, Milan, Assago |  | 2mo |
@@ -57,12 +57,12 @@ These roles are grouped by their posted work location. Check each listing for wo
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **[KPMG](https://www.dreamworkhq.com/c/kpmg.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Junior Consultant SAP BTP Data & Analytics (Intern)](https://www.dreamworkhq.com/job/ab895d8c-005f-422e-9041-0fbe51256a1d?utm_source=github&utm_campaign=gh-tech-internships) | — (Hybrid) |  | 2d |
-| **[External Career Page](https://www.dreamworkhq.com/c/external-careers.jobs.unsw.edu.au?utm_source=github&utm_campaign=gh-tech-internships)** | [Internship - AI Specialist](https://www.dreamworkhq.com/job/8a93bfba-cf39-437e-a6b5-021a1a75fae1?utm_source=github&utm_campaign=gh-tech-internships) | Frosinone, Frosinone, Italy (Hybrid) |  | 12d |
-| **[Cerved](https://www.dreamworkhq.com/c/cerved.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Product Data Analyst Intern](https://www.dreamworkhq.com/job/e5340f6a-251f-43b7-bdce-2e059fb751d0?utm_source=github&utm_campaign=gh-tech-internships) | San Donato Milanese, Italy (Hybrid) |  | 15d |
-| **[1000](https://www.dreamworkhq.com/c/1000company.com.br?utm_source=github&utm_campaign=gh-tech-internships)** | [Analytics & Insights Internship - Cat. Protette (L. 68/99)](https://www.dreamworkhq.com/job/058e8c47-15e0-433e-8cfc-a0d3f869d083?utm_source=github&utm_campaign=gh-tech-internships) | ROME GENERAL OFFICE |  | 17d |
-| **[1000](https://www.dreamworkhq.com/c/1000company.com.br?utm_source=github&utm_campaign=gh-tech-internships)** | [Analytics & Insights Internship](https://www.dreamworkhq.com/job/42c3374f-03af-443a-8227-980e435565c5?utm_source=github&utm_campaign=gh-tech-internships) | ROME GENERAL OFFICE |  | 17d |
-| **[Pirelli](https://www.dreamworkhq.com/c/pirelli.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Internship - Quality Data Analytics](https://www.dreamworkhq.com/job/c2df1024-94e2-4c71-bf2c-85746c495eb2?utm_source=github&utm_campaign=gh-tech-internships) | Italy |  | 22d |
+| **[KPMG](https://www.dreamworkhq.com/c/kpmg.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Junior Consultant SAP BTP Data & Analytics (Intern)](https://www.dreamworkhq.com/job/ab895d8c-005f-422e-9041-0fbe51256a1d?utm_source=github&utm_campaign=gh-tech-internships) | — (Hybrid) |  | 3d |
+| **[External Career Page](https://www.dreamworkhq.com/c/external-careers.jobs.unsw.edu.au?utm_source=github&utm_campaign=gh-tech-internships)** | [Internship - AI Specialist](https://www.dreamworkhq.com/job/8a93bfba-cf39-437e-a6b5-021a1a75fae1?utm_source=github&utm_campaign=gh-tech-internships) | Frosinone, Frosinone, Italy (Hybrid) |  | 13d |
+| **[Cerved](https://www.dreamworkhq.com/c/cerved.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Product Data Analyst Intern](https://www.dreamworkhq.com/job/e5340f6a-251f-43b7-bdce-2e059fb751d0?utm_source=github&utm_campaign=gh-tech-internships) | San Donato Milanese, Italy (Hybrid) |  | 16d |
+| **[1000](https://www.dreamworkhq.com/c/1000company.com.br?utm_source=github&utm_campaign=gh-tech-internships)** | [Analytics & Insights Internship - Cat. Protette (L. 68/99)](https://www.dreamworkhq.com/job/058e8c47-15e0-433e-8cfc-a0d3f869d083?utm_source=github&utm_campaign=gh-tech-internships) | ROME GENERAL OFFICE |  | 18d |
+| **[1000](https://www.dreamworkhq.com/c/1000company.com.br?utm_source=github&utm_campaign=gh-tech-internships)** | [Analytics & Insights Internship](https://www.dreamworkhq.com/job/42c3374f-03af-443a-8227-980e435565c5?utm_source=github&utm_campaign=gh-tech-internships) | ROME GENERAL OFFICE |  | 18d |
+| **[Pirelli](https://www.dreamworkhq.com/c/pirelli.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Internship - Quality Data Analytics](https://www.dreamworkhq.com/job/c2df1024-94e2-4c71-bf2c-85746c495eb2?utm_source=github&utm_campaign=gh-tech-internships) | Italy |  | 24d |
 | **[Amazon](https://www.dreamworkhq.com/c/amazon.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Business Intelligence Intern Italy](https://www.dreamworkhq.com/job/ebc638d5-d9ae-41ca-af3e-b31a5957f917?utm_source=github&utm_campaign=gh-tech-internships) | IT, Milan | $24K | 2mo |
 | **[Pirelli](https://www.dreamworkhq.com/c/pirelli.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Internship Data Scientist](https://www.dreamworkhq.com/job/2de9de33-ef93-4d84-a2f3-d64f368c1655?utm_source=github&utm_campaign=gh-tech-internships) | Italy |  | 5mo |
 | **[Global Campus](https://www.dreamworkhq.com/c/globalcampus.sdsu.edu?utm_source=github&utm_campaign=gh-tech-internships)** | [Data & AI Consultant - INTERNSHIP - Milano](https://www.dreamworkhq.com/job/25e6d179-f328-45ef-8556-9379cfa3ca80?utm_source=github&utm_campaign=gh-tech-internships) | Milan |  | 5mo |
@@ -71,17 +71,16 @@ These roles are grouped by their posted work location. Check each listing for wo
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **[External Career Page](https://www.dreamworkhq.com/c/external-careers.jobs.unsw.edu.au?utm_source=github&utm_campaign=gh-tech-internships)** | [Internship - Process Cyber Security Specialist](https://www.dreamworkhq.com/job/f2191179-e816-49bd-9a5e-429ad6c05589?utm_source=github&utm_campaign=gh-tech-internships) | Frosinone, Frosinone, Italy (Hybrid) |  | 12d |
-| **[Global Campus](https://www.dreamworkhq.com/c/globalcampus.sdsu.edu?utm_source=github&utm_campaign=gh-tech-internships)** | [SAP Security Intern - Brescia \[OTS\]](https://www.dreamworkhq.com/job/27e7b16b-e910-4efd-bbec-9c513f31560b?utm_source=github&utm_campaign=gh-tech-internships) | Brescia |  | 24d |
+| **[External Career Page](https://www.dreamworkhq.com/c/external-careers.jobs.unsw.edu.au?utm_source=github&utm_campaign=gh-tech-internships)** | [Internship - Process Cyber Security Specialist](https://www.dreamworkhq.com/job/f2191179-e816-49bd-9a5e-429ad6c05589?utm_source=github&utm_campaign=gh-tech-internships) | Frosinone, Frosinone, Italy (Hybrid) |  | 13d |
+| **[Global Campus](https://www.dreamworkhq.com/c/globalcampus.sdsu.edu?utm_source=github&utm_campaign=gh-tech-internships)** | [SAP Security Intern - Brescia \[OTS\]](https://www.dreamworkhq.com/job/27e7b16b-e910-4efd-bbec-9c513f31560b?utm_source=github&utm_campaign=gh-tech-internships) | Brescia |  | 25d |
 | **[Amazon](https://www.dreamworkhq.com/c/amazon.com?utm_source=github&utm_campaign=gh-tech-internships)** | [(Physical) Security Specialist Intern - 2027 Internship](https://www.dreamworkhq.com/job/5d466772-618e-465e-913e-e408fba8c5f8?utm_source=github&utm_campaign=gh-tech-internships) | IT, Milan |  | 2mo |
-| **[Reply](https://www.dreamworkhq.com/c/reply.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Internship: Secure AI Innovation Engineer](https://www.dreamworkhq.com/job/8f1cd74b-51f4-4c04-ba5a-2cf530094ba7?utm_source=github&utm_campaign=gh-tech-internships) | Italy |  | 5mo |
+| **[Reply](https://www.dreamworkhq.com/c/reply.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Internship: Secure AI Innovation Engineer](https://www.dreamworkhq.com/job/8f1cd74b-51f4-4c04-ba5a-2cf530094ba7?utm_source=github&utm_campaign=gh-tech-internships) | Italy |  | 6mo |
 | **[Avanade](https://www.dreamworkhq.com/c/avanade.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Secure Cloud Platform Intern](https://www.dreamworkhq.com/job/eb82ff90-e27c-4e55-99f2-876f3607c237?utm_source=github&utm_campaign=gh-tech-internships) | Assago, Via del Mulino 11a; Roma |  | 7mo |
 
-### Other (2)
+### Other (1)
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **[Pirelli](https://www.dreamworkhq.com/c/pirelli.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Internship Product Tread Designer - Moto](https://www.dreamworkhq.com/job/0df4705a-096d-472a-94e5-f64c0da49ecc?utm_source=github&utm_campaign=gh-tech-internships) | Italy |  | 5mo |
 | **[Accenture](https://www.dreamworkhq.com/c/accenture.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Business Analyst - Intern](https://www.dreamworkhq.com/job/5bac8af7-a165-49a1-b24f-a0f39cd02cc4?utm_source=github&utm_campaign=gh-tech-internships) | Milano; Roma, Via Sciangai 53; Turin (Hybrid) |  | 7mo |
 
 <!-- TABLE_END -->
