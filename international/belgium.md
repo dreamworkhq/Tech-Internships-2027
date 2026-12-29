@@ -2,7 +2,7 @@
 
 [← International index](../INTERNATIONAL.md) · [US internships](../README.md) · [Business internships](../BUSINESS.md) · [Crypto internships](../CRYPTO.md)
 
-**17 currently open roles** · Updated **2026-12-28**
+**17 currently open roles** · Updated **2026-12-29**
 
 These roles are grouped by their posted work location. Check each listing for work authorization, visa, and relocation requirements.
 
@@ -23,7 +23,7 @@ These roles are grouped by their posted work location. Check each listing for wo
 | **[SQLI](https://www.dreamworkhq.com/c/sqli.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Software Testing & QA Internship](https://www.dreamworkhq.com/job/690f4534-09ad-4354-82a5-bdf103a4a3ee?utm_source=github&utm_campaign=gh-tech-internships) | Diepenbeek, Vlaanderen, Belgium |  | 1mo |
 | **[SQLI](https://www.dreamworkhq.com/c/sqli.com?utm_source=github&utm_campaign=gh-tech-internships)** | [DevOps & Cloud Engineering Internship](https://www.dreamworkhq.com/job/82b96444-9259-48be-811d-6419bf4cf7fe?utm_source=github&utm_campaign=gh-tech-internships) | Diepenbeek, Vlaanderen, Belgium |  | 1mo |
 | **[Bosch](https://www.dreamworkhq.com/c/bosch.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Internship - Digitalization & AI for Wiper Blade Testing](https://www.dreamworkhq.com/job/a2ed9d19-6edd-4428-ac80-0df90711efe2?utm_source=github&utm_campaign=gh-tech-internships) | Tienen, Vlaanderen, Belgium |  | 1mo |
-| **[Keyrock](https://www.dreamworkhq.com/c/keyrock.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Innovation Quant Developer Intern (DeFi/Corporate Development) - Brusse…](https://www.dreamworkhq.com/job/f98f7355-b869-4574-b3fb-6a330de84d3d?utm_source=github&utm_campaign=gh-tech-internships) | Brussels |  | 1mo |
+| **[Keyrock](https://www.dreamworkhq.com/c/keyrock.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Innovation Quant Developer Intern (DeFi/Corporate Development) - Brusse…](https://www.dreamworkhq.com/job/f98f7355-b869-4574-b3fb-6a330de84d3d?utm_source=github&utm_campaign=gh-tech-internships) | Brussels |  | 2mo |
 | **[Accenture](https://www.dreamworkhq.com/c/accenture.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Internship – Digital Core Architect (Cloud) – as of February 2027](https://www.dreamworkhq.com/job/b73d8d87-f9d2-4c46-8a7a-9ff636a0a805?utm_source=github&utm_campaign=gh-tech-internships) | Brussels (Hybrid) |  | 2mo |
 | **[TechWolf](https://www.dreamworkhq.com/c/techwolf.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Internship - Software Engineer](https://www.dreamworkhq.com/job/03e09bf0-cb87-4ada-9eea-787af96ade3b?utm_source=github&utm_campaign=gh-tech-internships) | Ghent, Vlaams Gewest, Belgium |  | 5mo |
 

@@ -2,7 +2,7 @@
 
 [← International index](../INTERNATIONAL.md) · [US internships](../README.md) · [Business internships](../BUSINESS.md) · [Crypto internships](../CRYPTO.md)
 
-**1 currently open roles** · Updated **2026-12-28**
+**1 currently open roles** · Updated **2026-12-29**
 
 These roles are grouped by their posted work location. Check each listing for work authorization, visa, and relocation requirements.
 
@@ -14,6 +14,6 @@ These roles are grouped by their posted work location. Check each listing for wo
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **[Luminorbank](https://www.dreamworkhq.com/c/luminor.com?utm_source=github&utm_campaign=gh-tech-internships)** | [IT Onsite Support Intern LT](https://www.dreamworkhq.com/job/0705b7d6-f6f9-4126-bf54-d5d2f54c452a?utm_source=github&utm_campaign=gh-tech-internships) | Vilnius, Lithuania |  | 5d |
+| **[Luminorbank](https://www.dreamworkhq.com/c/luminor.com?utm_source=github&utm_campaign=gh-tech-internships)** | [IT Onsite Support Intern LT](https://www.dreamworkhq.com/job/0705b7d6-f6f9-4126-bf54-d5d2f54c452a?utm_source=github&utm_campaign=gh-tech-internships) | Vilnius, Lithuania |  | 6d |
 
 <!-- TABLE_END -->
