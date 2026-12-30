@@ -1,10 +1,26 @@
 {
-  "generatedAt": "2026-12-29T02:50:46.581Z",
+  "generatedAt": "2026-12-30T00:36:04.815Z",
   "source": "https://www.dreamworkhq.com",
   "list": "Tech-Internships-2027",
   "scope": "crypto",
-  "count": 62,
+  "count": 61,
   "listings": [
+    {
+      "id": "8d05ad98-361b-49d0-be3d-896bb427f76f",
+      "title": "Binance Accelerator Program - TradFi Marketing Operations (Greater China)",
+      "company": "Binance",
+      "companyDomain": "binance.com",
+      "location": "Hong Kong; Taiwan",
+      "locationCountryCode": "TW",
+      "functionPrimary": "Marketing",
+      "remoteType": "remote",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryPeriod": null,
+      "postedAt": "2026-12-29T09:32:40.000Z",
+      "firstIndexedAt": "2026-12-29T21:16:55.122Z",
+      "url": "https://www.dreamworkhq.com/job/8d05ad98-361b-49d0-be3d-896bb427f76f?utm_source=github&utm_campaign=gh-tech-internships"
+    },
     {
       "id": "53ccc246-0c77-419b-9a46-36f16cbe3fc7",
       "title": "Tech Ops Intern (Web3)",
@@ -740,38 +756,6 @@
       "postedAt": "2026-12-06T00:42:30.444Z",
       "firstIndexedAt": "2026-10-30T06:30:18.650Z",
       "url": "https://www.dreamworkhq.com/job/f98f7355-b869-4574-b3fb-6a330de84d3d?utm_source=github&utm_campaign=gh-tech-internships"
-    },
-    {
-      "id": "acda97e4-5b22-4fee-bf8b-6e082f082b88",
-      "title": "Software Test Engineering Intern - Space and Embedded Crypto",
-      "company": "General Dynamics Mission Systems",
-      "companyDomain": "gdmissionsystems.com",
-      "location": "Scottsdale, AZ, US",
-      "locationCountryCode": "US",
-      "functionPrimary": "Engineering",
-      "remoteType": "hybrid",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryPeriod": null,
-      "postedAt": "2026-10-26T04:00:00.000Z",
-      "firstIndexedAt": "2026-10-26T20:01:22.364Z",
-      "url": "https://www.dreamworkhq.com/job/acda97e4-5b22-4fee-bf8b-6e082f082b88?utm_source=github&utm_campaign=gh-tech-internships"
-    },
-    {
-      "id": "feeff579-bbb7-4bd8-a71b-e1f3ef6cbf5a",
-      "title": "Software Engineer Intern for Crypto & Cross Domain Solutions",
-      "company": "General Dynamics Mission Systems",
-      "companyDomain": "gdmissionsystems.com",
-      "location": "Scottsdale, AZ, US",
-      "locationCountryCode": "US",
-      "functionPrimary": "Engineering",
-      "remoteType": "hybrid",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryPeriod": null,
-      "postedAt": "2026-10-14T04:00:00.000Z",
-      "firstIndexedAt": "2026-10-14T21:15:33.792Z",
-      "url": "https://www.dreamworkhq.com/job/feeff579-bbb7-4bd8-a71b-e1f3ef6cbf5a?utm_source=github&utm_campaign=gh-tech-internships"
     },
     {
       "id": "ca751caf-e781-43f4-9405-3765fe37c462",
