@@ -2,7 +2,7 @@
 
 [← International index](../INTERNATIONAL.md) · [US internships](../README.md) · [Business internships](../BUSINESS.md) · [Crypto internships](../CRYPTO.md)
 
-**7 currently open roles** · Updated **2026-12-29**
+**7 currently open roles** · Updated **2026-12-30**
 
 These roles are grouped by their posted work location. Check each listing for work authorization, visa, and relocation requirements.
 
@@ -20,7 +20,7 @@ These roles are grouped by their posted work location. Check each listing for wo
 | **[HPE](https://www.dreamworkhq.com/c/hpe.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Software development - internship](https://www.dreamworkhq.com/job/9ac25985-9ceb-423c-aba7-879b8bc66233?utm_source=github&utm_campaign=gh-tech-internships) | Aguadilla, Puerto Rico, Puerto Rico (Hybrid) |  | 2mo |
 | **[HPE](https://www.dreamworkhq.com/c/hpe.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Cloud Developer Intern](https://www.dreamworkhq.com/job/7fd09fad-7816-4c2f-b9f2-2d4f1b62f0d0?utm_source=github&utm_campaign=gh-tech-internships) | Aguadilla, Puerto Rico, Puerto Rico; San Ju… (Hybrid) |  | 3mo |
 | **[HPE](https://www.dreamworkhq.com/c/hpe.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Software Intern](https://www.dreamworkhq.com/job/dbddeeec-5b8b-458a-a960-eedce387f209?utm_source=github&utm_campaign=gh-tech-internships) | Aguadilla, Puerto Rico, Puerto Rico; San Ju… (Hybrid) |  | 3mo |
-| **[Aerospace](https://www.dreamworkhq.com/c/aerospace.org?utm_source=github&utm_campaign=gh-tech-internships)** | [Puerto Rico - Software Engineering Intern - Summer 2027 (U.S. Person Re…](https://www.dreamworkhq.com/job/75b16460-afc3-4b9e-ad7d-e7068335b63c?utm_source=github&utm_campaign=gh-tech-internships) | Puerto Rico | $49K–$51K | 3mo |
+| **[Aerospace](https://www.dreamworkhq.com/c/aerospace.org?utm_source=github&utm_campaign=gh-tech-internships)** | [Puerto Rico - Software Engineering Intern - Summer 2027 (U.S. Person Re…](https://www.dreamworkhq.com/job/75b16460-afc3-4b9e-ad7d-e7068335b63c?utm_source=github&utm_campaign=gh-tech-internships) | Puerto Rico | $49K–$51K | 4mo |
 
 ### Other (1)
 

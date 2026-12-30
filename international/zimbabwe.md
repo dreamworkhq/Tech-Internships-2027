@@ -2,7 +2,7 @@
 
 [← International index](../INTERNATIONAL.md) · [US internships](../README.md) · [Business internships](../BUSINESS.md) · [Crypto internships](../CRYPTO.md)
 
-**1 currently open roles** · Updated **2026-12-29**
+**1 currently open roles** · Updated **2026-12-30**
 
 These roles are grouped by their posted work location. Check each listing for work authorization, visa, and relocation requirements.
 
@@ -14,6 +14,6 @@ These roles are grouped by their posted work location. Check each listing for wo
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **[Plan International](https://www.dreamworkhq.com/c/plan-international.org?utm_source=github&utm_campaign=gh-tech-internships)** | [Communications and Graphic design Graduate Intern](https://www.dreamworkhq.com/job/676c64c2-fd57-4478-bdae-824c37ed8e22?utm_source=github&utm_campaign=gh-tech-internships) | Zimbabwe |  | 3d |
+| **[Plan International](https://www.dreamworkhq.com/c/plan-international.org?utm_source=github&utm_campaign=gh-tech-internships)** | [Communications and Graphic design Graduate Intern](https://www.dreamworkhq.com/job/676c64c2-fd57-4478-bdae-824c37ed8e22?utm_source=github&utm_campaign=gh-tech-internships) | Zimbabwe |  | 4d |
 
 <!-- TABLE_END -->

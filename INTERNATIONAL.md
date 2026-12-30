@@ -2,7 +2,7 @@
 
 [← US internships](README.md) · [Business internships](BUSINESS.md) · [Crypto internships](CRYPTO.md)
 
-**1554 country-located roles** across **70 countries** · **1 explicitly global remote** · Updated **2026-12-29**
+**1601 country-located roles** across **70 countries** · **1 explicitly global remote** · Updated **2026-12-30**
 
 This list is partial: 2 of its searches reached the public listings API's 1,000-row limit, so some open roles are missing.
 
@@ -10,58 +10,58 @@ This is the international view of the same verified-open internship corpus. Coun
 
 | Country | Open roles |
 | --- | ---: |
-| [Singapore](international/singapore.md) | 261 |
-| [Canada](international/canada.md) | 136 |
-| [United Kingdom](international/united-kingdom.md) | 102 |
-| [China](international/china.md) | 89 |
-| [Malaysia](international/malaysia.md) | 74 |
-| [Germany](international/germany.md) | 65 |
-| [India](international/india.md) | 62 |
-| [Netherlands](international/netherlands.md) | 62 |
+| [Singapore](international/singapore.md) | 273 |
+| [Canada](international/canada.md) | 137 |
+| [United Kingdom](international/united-kingdom.md) | 101 |
+| [China](international/china.md) | 92 |
+| [Malaysia](international/malaysia.md) | 77 |
+| [India](international/india.md) | 76 |
+| [Germany](international/germany.md) | 66 |
 | [France](international/france.md) | 60 |
+| [Netherlands](international/netherlands.md) | 58 |
+| [Taiwan](international/taiwan.md) | 51 |
 | [Italy](international/italy.md) | 50 |
-| [Poland](international/poland.md) | 47 |
-| [Taiwan](international/taiwan.md) | 46 |
+| [Poland](international/poland.md) | 46 |
+| [Vietnam](international/vietnam.md) | 45 |
 | [Thailand](international/thailand.md) | 42 |
-| [Vietnam](international/vietnam.md) | 40 |
-| [Spain](international/spain.md) | 35 |
-| [Switzerland](international/switzerland.md) | 30 |
+| [Switzerland](international/switzerland.md) | 32 |
+| [Spain](international/spain.md) | 30 |
 | [Japan](international/japan.md) | 25 |
 | [Mexico](international/mexico.md) | 24 |
+| [Belgium](international/belgium.md) | 19 |
 | [Brazil](international/brazil.md) | 18 |
 | [Hong Kong SAR China](international/hong-kong-sar-china.md) | 18 |
-| [Belgium](international/belgium.md) | 17 |
 | [Portugal](international/portugal.md) | 17 |
 | [Ireland](international/ireland.md) | 16 |
-| [Indonesia](international/indonesia.md) | 14 |
+| [Israel](international/israel.md) | 14 |
 | [Philippines](international/philippines.md) | 14 |
+| [Indonesia](international/indonesia.md) | 13 |
+| [Czechia](international/czechia.md) | 12 |
 | [Luxembourg](international/luxembourg.md) | 12 |
 | [Austria](international/austria.md) | 11 |
-| [Czechia](international/czechia.md) | 11 |
 | [Belarus](international/belarus.md) | 10 |
-| [Israel](international/israel.md) | 10 |
 | [United Arab Emirates](international/united-arab-emirates.md) | 8 |
+| [Costa Rica](international/costa-rica.md) | 7 |
 | [Morocco](international/morocco.md) | 7 |
 | [Puerto Rico](international/puerto-rico.md) | 7 |
-| [Costa Rica](international/costa-rica.md) | 6 |
-| [Saudi Arabia](international/saudi-arabia.md) | 6 |
+| [Türkiye](international/turkiye.md) | 7 |
+| [Ukraine](international/ukraine.md) | 7 |
+| [Norway](international/norway.md) | 6 |
+| [Romania](international/romania.md) | 6 |
 | [Sweden](international/sweden.md) | 6 |
-| [Türkiye](international/turkiye.md) | 6 |
-| [Ukraine](international/ukraine.md) | 6 |
 | [Argentina](international/argentina.md) | 5 |
 | [Hungary](international/hungary.md) | 5 |
-| [Romania](international/romania.md) | 5 |
+| [Peru](international/peru.md) | 5 |
+| [Saudi Arabia](international/saudi-arabia.md) | 5 |
 | [Serbia](international/serbia.md) | 5 |
 | [South Korea](international/south-korea.md) | 5 |
 | [Sri Lanka](international/sri-lanka.md) | 5 |
 | [Egypt](international/egypt.md) | 4 |
-| [Finland](international/finland.md) | 4 |
-| [Peru](international/peru.md) | 4 |
 | [South Africa](international/south-africa.md) | 4 |
 | [Australia](international/australia.md) | 3 |
 | [Chile](international/chile.md) | 3 |
 | [Colombia](international/colombia.md) | 3 |
-| [Norway](international/norway.md) | 3 |
+| [Finland](international/finland.md) | 3 |
 | [Slovakia](international/slovakia.md) | 3 |
 | [Bulgaria](international/bulgaria.md) | 2 |
 | [Denmark](international/denmark.md) | 2 |
