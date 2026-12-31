@@ -2,12 +2,12 @@
 
 [← International index](../INTERNATIONAL.md) · [US internships](../README.md) · [Business internships](../BUSINESS.md) · [Crypto internships](../CRYPTO.md)
 
-**12 currently open roles** · Updated **2026-12-30**
+**11 currently open roles** · Updated **2026-12-31**
 
 These roles are grouped by their posted work location. Check each listing for work authorization, visa, and relocation requirements.
 
 - [Engineering](#engineering-9) · 9 roles
-- [Other](#other-3) · 3 roles
+- [Other](#other-2) · 2 roles
 
 <!-- TABLE_START (auto-generated: do not edit by hand; edits are overwritten daily) -->
 
@@ -15,9 +15,9 @@ These roles are grouped by their posted work location. Check each listing for wo
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **[Garrett Motion](https://www.dreamworkhq.com/c/garrettmotion.com?utm_source=github&utm_campaign=gh-tech-internships)** | [International Internship Czech Republic 2027- INTERNSHIP IN TURBINE FLO…](https://www.dreamworkhq.com/job/52761bcd-837f-472a-8f91-44a9bf5fafb5?utm_source=github&utm_campaign=gh-tech-internships) | BRNO MĚSTO, Czech Republic (Hybrid) |  | 0d |
-| **[Thales](https://www.dreamworkhq.com/c/thales.com?utm_source=github&utm_campaign=gh-tech-internships)** | [INTERNSHIP - Modernizing an E-Government Portal with Full-Stack Develop…](https://www.dreamworkhq.com/job/55b6ad09-66c2-432a-9b03-0a7e2214a5b8?utm_source=github&utm_campaign=gh-tech-internships) | Praha (Hybrid) |  | 14d |
-| **[Thermo Fisher Scientific](https://www.dreamworkhq.com/c/thermofisher.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Software Development Intern](https://www.dreamworkhq.com/job/8f9011c9-10ac-4002-8825-866032e7fa4b?utm_source=github&utm_campaign=gh-tech-internships) | Brno, Czechia |  | 28d |
+| **[Garrett Motion](https://www.dreamworkhq.com/c/garrettmotion.com?utm_source=github&utm_campaign=gh-tech-internships)** | [International Internship Czech Republic 2027- INTERNSHIP IN TURBINE FLO…](https://www.dreamworkhq.com/job/52761bcd-837f-472a-8f91-44a9bf5fafb5?utm_source=github&utm_campaign=gh-tech-internships) | BRNO MĚSTO, Czech Republic (Hybrid) |  | 1d |
+| **[Thales](https://www.dreamworkhq.com/c/thales.com?utm_source=github&utm_campaign=gh-tech-internships)** | [INTERNSHIP - Modernizing an E-Government Portal with Full-Stack Develop…](https://www.dreamworkhq.com/job/55b6ad09-66c2-432a-9b03-0a7e2214a5b8?utm_source=github&utm_campaign=gh-tech-internships) | Praha (Hybrid) |  | 15d |
+| **[Thermo Fisher Scientific](https://www.dreamworkhq.com/c/thermofisher.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Software Development Intern](https://www.dreamworkhq.com/job/8f9011c9-10ac-4002-8825-866032e7fa4b?utm_source=github&utm_campaign=gh-tech-internships) | Brno, Czechia |  | 29d |
 | **[Thermo Fisher Scientific](https://www.dreamworkhq.com/c/thermofisher.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Sr. Intern – Python Developer for Digital Services](https://www.dreamworkhq.com/job/42e6cbce-57d8-41cb-9677-76a74a59a970?utm_source=github&utm_campaign=gh-tech-internships) | Brno, Czechia |  | 1mo |
 | **[Thermo Fisher Scientific](https://www.dreamworkhq.com/c/thermofisher.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Sr. Intern – Python Developer for Machine Learning & Digital Services](https://www.dreamworkhq.com/job/8df45b91-0b6f-4a0c-ad24-d6e13bc8170f?utm_source=github&utm_campaign=gh-tech-internships) | Brno, Czechia |  | 1mo |
 | **[Apple](https://www.dreamworkhq.com/c/apple.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Internship - Software Development Intern - Core OS](https://www.dreamworkhq.com/job/4267013c-00a3-46ed-bc7d-9a170c54fa06?utm_source=github&utm_campaign=gh-tech-internships) | Prague |  | 1mo |
@@ -25,12 +25,11 @@ These roles are grouped by their posted work location. Check each listing for wo
 | **[Garrett Motion](https://www.dreamworkhq.com/c/garrettmotion.com?utm_source=github&utm_campaign=gh-tech-internships)** | [International Internship Czech Republic 2027- AI in Embedded SW develop…](https://www.dreamworkhq.com/job/0b733f8a-e330-451b-9690-49a02b989148?utm_source=github&utm_campaign=gh-tech-internships) | BRNO MĚSTO, Czech Republic (Hybrid) |  | 3mo |
 | **[onsemi](https://www.dreamworkhq.com/c/onsemi.com?utm_source=github&utm_campaign=gh-tech-internships)** | [INTERN - Full Stack Developer](https://www.dreamworkhq.com/job/2d0c7693-65d9-46f3-9cf9-66b71eec9a1b?utm_source=github&utm_campaign=gh-tech-internships) | Roznov pod Radhostem, Vsetin, Czech Republic |  | 4mo |
 
-### Other (3)
+### Other (2)
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **[Thermo Fisher Scientific](https://www.dreamworkhq.com/c/thermofisher.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Intern - Learning Experience Design UX/UI](https://www.dreamworkhq.com/job/463e0f16-7991-418a-bbcc-d65daebc8330?utm_source=github&utm_campaign=gh-tech-internships) | Brno, Czechia |  | 21d |
-| **[Thermo Fisher Scientific](https://www.dreamworkhq.com/c/thermofisher.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Data Reporting Intern](https://www.dreamworkhq.com/job/94411966-eb95-434c-85ac-4e3f7266da26?utm_source=github&utm_campaign=gh-tech-internships) | Brno, Czechia |  | 21d |
+| **[Thermo Fisher Scientific](https://www.dreamworkhq.com/c/thermofisher.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Intern - Learning Experience Design UX/UI](https://www.dreamworkhq.com/job/463e0f16-7991-418a-bbcc-d65daebc8330?utm_source=github&utm_campaign=gh-tech-internships) | Brno, Czechia |  | 22d |
 | **[PwC](https://www.dreamworkhq.com/c/pwc.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Data Analyst - Intern - Financial Crime team](https://www.dreamworkhq.com/job/8a35309a-e59d-4827-bdd3-509eb2516a33?utm_source=github&utm_campaign=gh-tech-internships) | Prague |  | 2mo |
 
 <!-- TABLE_END -->
