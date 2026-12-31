@@ -1,10 +1,26 @@
 {
-  "generatedAt": "2026-12-30T00:36:04.815Z",
+  "generatedAt": "2026-12-31T00:34:06.974Z",
   "source": "https://www.dreamworkhq.com",
   "list": "Tech-Internships-2027",
   "scope": "crypto",
-  "count": 61,
+  "count": 62,
   "listings": [
+    {
+      "id": "1430ece7-2f93-41af-b34d-23e4dbd58369",
+      "title": "Binance Accelerator Program - VIP & Institutional Sales Intern",
+      "company": "Binance",
+      "companyDomain": "binance.com",
+      "location": "India",
+      "locationCountryCode": "IN",
+      "functionPrimary": "Sales",
+      "remoteType": "remote",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryPeriod": null,
+      "postedAt": "2026-12-30T15:22:59.000Z",
+      "firstIndexedAt": "2026-12-30T16:32:16.200Z",
+      "url": "https://www.dreamworkhq.com/job/1430ece7-2f93-41af-b34d-23e4dbd58369?utm_source=github&utm_campaign=gh-tech-internships"
+    },
     {
       "id": "8d05ad98-361b-49d0-be3d-896bb427f76f",
       "title": "Binance Accelerator Program - TradFi Marketing Operations (Greater China)",
@@ -716,7 +732,7 @@
       "companyDomain": "keyrock.com",
       "location": "Brussels",
       "locationCountryCode": "BE",
-      "functionPrimary": "Finance",
+      "functionPrimary": "Data Science",
       "remoteType": "onsite",
       "salaryMin": null,
       "salaryMax": null,
@@ -760,7 +776,7 @@
     {
       "id": "ca751caf-e781-43f4-9405-3765fe37c462",
       "title": "SG DEFI DEVELOPPEUR - ANALYSTE FINANCIER H/F",
-      "company": "Recrutement Banque De France",
+      "company": "Banque de France",
       "companyDomain": "recrutement.banque-france.fr",
       "location": "PARIS",
       "locationCountryCode": "FR",
