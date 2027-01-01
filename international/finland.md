@@ -2,7 +2,7 @@
 
 [← International index](../INTERNATIONAL.md) · [US internships](../README.md) · [Business internships](../BUSINESS.md) · [Crypto internships](../CRYPTO.md)
 
-**3 currently open roles** · Updated **2026-12-31**
+**3 currently open roles** · Updated **2027-01-01**
 
 These roles are grouped by their posted work location. Check each listing for work authorization, visa, and relocation requirements.
 
@@ -14,8 +14,8 @@ These roles are grouped by their posted work location. Check each listing for wo
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **[Mapbox](https://www.dreamworkhq.com/c/mapbox.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Software Engineering Intern (Summer 2027), Mapbox](https://www.dreamworkhq.com/job/821833fc-7dc3-4188-bd3a-60a13fe4a38b?utm_source=github&utm_campaign=gh-tech-internships) | Mapbox Helsinki | $41K | 7d |
-| **[Scandit](https://www.dreamworkhq.com/c/scandit.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Software Engineering Internship - Tampere 2027](https://www.dreamworkhq.com/job/86a7a9c1-d03c-4599-aa61-b711d42bf213?utm_source=github&utm_campaign=gh-tech-internships) | Tampere (Hybrid) |  | 13d |
-| **[Wolt](https://www.dreamworkhq.com/c/wolt.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Software Engineering Summer Internship 2027 (Helsinki)](https://www.dreamworkhq.com/job/4e62d15a-6215-4e77-97f9-a35e4b6e59fe?utm_source=github&utm_campaign=gh-tech-internships) | Helsinki, Finland | $43K–$46K | 15d |
+| **[Mapbox](https://www.dreamworkhq.com/c/mapbox.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Software Engineering Intern (Summer 2027), Mapbox](https://www.dreamworkhq.com/job/821833fc-7dc3-4188-bd3a-60a13fe4a38b?utm_source=github&utm_campaign=gh-tech-internships) | Mapbox Helsinki | $41K | 8d |
+| **[Scandit](https://www.dreamworkhq.com/c/scandit.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Software Engineering Internship - Tampere 2027](https://www.dreamworkhq.com/job/86a7a9c1-d03c-4599-aa61-b711d42bf213?utm_source=github&utm_campaign=gh-tech-internships) | Tampere (Hybrid) |  | 14d |
+| **[Wolt](https://www.dreamworkhq.com/c/wolt.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Software Engineering Summer Internship 2027 (Helsinki)](https://www.dreamworkhq.com/job/4e62d15a-6215-4e77-97f9-a35e4b6e59fe?utm_source=github&utm_campaign=gh-tech-internships) | Helsinki, Finland | $43K–$46K | 16d |
 
 <!-- TABLE_END -->
