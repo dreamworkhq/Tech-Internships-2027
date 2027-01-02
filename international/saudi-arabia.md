@@ -2,7 +2,7 @@
 
 [← International index](../INTERNATIONAL.md) · [US internships](../README.md) · [Business internships](../BUSINESS.md) · [Crypto internships](../CRYPTO.md)
 
-**5 currently open roles** · Updated **2027-01-01**
+**5 currently open roles** · Updated **2027-01-02**
 
 These roles are grouped by their posted work location. Check each listing for work authorization, visa, and relocation requirements.
 
@@ -14,7 +14,7 @@ These roles are grouped by their posted work location. Check each listing for wo
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **[Aspentech](https://www.dreamworkhq.com/c/aspentech.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Computer Science Engineering Intern](https://www.dreamworkhq.com/job/86750274-db75-48e1-8dee-84b69082d4f6?utm_source=github&utm_campaign=gh-tech-internships) | Saudi Arabia |  | 9d |
+| **[Aspentech](https://www.dreamworkhq.com/c/aspentech.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Computer Science Engineering Intern](https://www.dreamworkhq.com/job/86750274-db75-48e1-8dee-84b69082d4f6?utm_source=github&utm_campaign=gh-tech-internships) | Saudi Arabia |  | 10d |
 | **[Mastercard](https://www.dreamworkhq.com/c/mastercard.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Summer internship 2027 - Sales Analyst Intern– Riyadh, Saudi Arabia](https://www.dreamworkhq.com/job/b059a1a2-a756-4a0b-9179-704838b351a8?utm_source=github&utm_campaign=gh-tech-internships) | Riyadh, Saudi Arabia |  | 2mo |
 | **[Amazon](https://www.dreamworkhq.com/c/amazon.com?utm_source=github&utm_campaign=gh-tech-internships)** | [(Physical) Security Specialist Intern - 2027 Internship](https://www.dreamworkhq.com/job/df75cbc6-1dfd-4b35-91df-3b4038e86b9d?utm_source=github&utm_campaign=gh-tech-internships) | SA, Riyadh |  | 2mo |
 | **[Amazon](https://www.dreamworkhq.com/c/amazon.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Data Center Technician - 2027 Internship](https://www.dreamworkhq.com/job/fe228c1c-ea4b-48ad-a044-7fe32d2c07e0?utm_source=github&utm_campaign=gh-tech-internships) | SA, Riyadh |  | 2mo |

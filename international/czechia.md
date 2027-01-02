@@ -2,7 +2,7 @@
 
 [← International index](../INTERNATIONAL.md) · [US internships](../README.md) · [Business internships](../BUSINESS.md) · [Crypto internships](../CRYPTO.md)
 
-**11 currently open roles** · Updated **2027-01-01**
+**11 currently open roles** · Updated **2027-01-02**
 
 These roles are grouped by their posted work location. Check each listing for work authorization, visa, and relocation requirements.
 
@@ -15,8 +15,8 @@ These roles are grouped by their posted work location. Check each listing for wo
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **[Garrett Motion](https://www.dreamworkhq.com/c/garrettmotion.com?utm_source=github&utm_campaign=gh-tech-internships)** | [International Internship Czech Republic 2027- INTERNSHIP IN TURBINE FLO…](https://www.dreamworkhq.com/job/52761bcd-837f-472a-8f91-44a9bf5fafb5?utm_source=github&utm_campaign=gh-tech-internships) | BRNO MĚSTO, Czech Republic (Hybrid) |  | 2d |
-| **[Thales](https://www.dreamworkhq.com/c/thales.com?utm_source=github&utm_campaign=gh-tech-internships)** | [INTERNSHIP - Modernizing an E-Government Portal with Full-Stack Develop…](https://www.dreamworkhq.com/job/55b6ad09-66c2-432a-9b03-0a7e2214a5b8?utm_source=github&utm_campaign=gh-tech-internships) | Praha (Hybrid) |  | 16d |
+| **[Garrett Motion](https://www.dreamworkhq.com/c/garrettmotion.com?utm_source=github&utm_campaign=gh-tech-internships)** | [International Internship Czech Republic 2027- INTERNSHIP IN TURBINE FLO…](https://www.dreamworkhq.com/job/52761bcd-837f-472a-8f91-44a9bf5fafb5?utm_source=github&utm_campaign=gh-tech-internships) | BRNO MĚSTO, Czech Republic (Hybrid) |  | 3d |
+| **[Thales](https://www.dreamworkhq.com/c/thales.com?utm_source=github&utm_campaign=gh-tech-internships)** | [INTERNSHIP - Modernizing an E-Government Portal with Full-Stack Develop…](https://www.dreamworkhq.com/job/55b6ad09-66c2-432a-9b03-0a7e2214a5b8?utm_source=github&utm_campaign=gh-tech-internships) | Praha (Hybrid) |  | 17d |
 | **[Thermo Fisher Scientific](https://www.dreamworkhq.com/c/thermofisher.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Software Development Intern](https://www.dreamworkhq.com/job/8f9011c9-10ac-4002-8825-866032e7fa4b?utm_source=github&utm_campaign=gh-tech-internships) | Brno, Czechia |  | 1mo |
 | **[Thermo Fisher Scientific](https://www.dreamworkhq.com/c/thermofisher.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Sr. Intern – Python Developer for Digital Services](https://www.dreamworkhq.com/job/42e6cbce-57d8-41cb-9677-76a74a59a970?utm_source=github&utm_campaign=gh-tech-internships) | Brno, Czechia |  | 1mo |
 | **[Thermo Fisher Scientific](https://www.dreamworkhq.com/c/thermofisher.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Sr. Intern – Python Developer for Machine Learning & Digital Services](https://www.dreamworkhq.com/job/8df45b91-0b6f-4a0c-ad24-d6e13bc8170f?utm_source=github&utm_campaign=gh-tech-internships) | Brno, Czechia |  | 1mo |
@@ -29,7 +29,7 @@ These roles are grouped by their posted work location. Check each listing for wo
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **[Thermo Fisher Scientific](https://www.dreamworkhq.com/c/thermofisher.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Intern - Learning Experience Design UX/UI](https://www.dreamworkhq.com/job/463e0f16-7991-418a-bbcc-d65daebc8330?utm_source=github&utm_campaign=gh-tech-internships) | Brno, Czechia |  | 23d |
+| **[Thermo Fisher Scientific](https://www.dreamworkhq.com/c/thermofisher.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Intern - Learning Experience Design UX/UI](https://www.dreamworkhq.com/job/463e0f16-7991-418a-bbcc-d65daebc8330?utm_source=github&utm_campaign=gh-tech-internships) | Brno, Czechia |  | 24d |
 | **[PwC](https://www.dreamworkhq.com/c/pwc.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Data Analyst - Intern - Financial Crime team](https://www.dreamworkhq.com/job/8a35309a-e59d-4827-bdd3-509eb2516a33?utm_source=github&utm_campaign=gh-tech-internships) | Prague |  | 2mo |
 
 <!-- TABLE_END -->

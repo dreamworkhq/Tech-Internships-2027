@@ -2,7 +2,7 @@
 
 [← International index](../INTERNATIONAL.md) · [US internships](../README.md) · [Business internships](../BUSINESS.md) · [Crypto internships](../CRYPTO.md)
 
-**17 currently open roles** · Updated **2027-01-01**
+**17 currently open roles** · Updated **2027-01-02**
 
 These roles are grouped by their posted work location. Check each listing for work authorization, visa, and relocation requirements.
 
@@ -15,9 +15,9 @@ These roles are grouped by their posted work location. Check each listing for wo
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **[eBay](https://www.dreamworkhq.com/c/ebay.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Intern SWE, Cloud Platform](https://www.dreamworkhq.com/job/0f001558-73e8-4a56-a73b-60f16997f378?utm_source=github&utm_campaign=gh-tech-internships) | Dublin (Hybrid) |  | 9d |
-| **[eBay](https://www.dreamworkhq.com/c/ebay.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Intern SWE, Hadoop Platform](https://www.dreamworkhq.com/job/a12f91a4-08c3-418f-b46f-8a34f72b4d9d?utm_source=github&utm_campaign=gh-tech-internships) | Dublin (Hybrid) |  | 9d |
-| **[eBay](https://www.dreamworkhq.com/c/ebay.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Intern SWE, Cloud DB & Storage](https://www.dreamworkhq.com/job/09ab2b5a-6ee9-4439-ba9e-f75c30300c22?utm_source=github&utm_campaign=gh-tech-internships) | Dublin (Hybrid) |  | 16d |
+| **[eBay](https://www.dreamworkhq.com/c/ebay.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Intern SWE, Cloud Platform](https://www.dreamworkhq.com/job/0f001558-73e8-4a56-a73b-60f16997f378?utm_source=github&utm_campaign=gh-tech-internships) | Dublin (Hybrid) |  | 10d |
+| **[eBay](https://www.dreamworkhq.com/c/ebay.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Intern SWE, Hadoop Platform](https://www.dreamworkhq.com/job/a12f91a4-08c3-418f-b46f-8a34f72b4d9d?utm_source=github&utm_campaign=gh-tech-internships) | Dublin (Hybrid) |  | 10d |
+| **[eBay](https://www.dreamworkhq.com/c/ebay.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Intern SWE, Cloud DB & Storage](https://www.dreamworkhq.com/job/09ab2b5a-6ee9-4439-ba9e-f75c30300c22?utm_source=github&utm_campaign=gh-tech-internships) | Dublin (Hybrid) |  | 17d |
 | **[Apple](https://www.dreamworkhq.com/c/apple.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Software Engineering Intern, Apple Services - Dublin, Ireland](https://www.dreamworkhq.com/job/c746ff96-a8ce-461f-b4e8-5d60b764ea77?utm_source=github&utm_campaign=gh-tech-internships) | Dublin |  | 1mo |
 | **[MongoDB](https://www.dreamworkhq.com/c/mongodb.com?utm_source=github&utm_campaign=gh-tech-internships)** | [2027 - Summer Software Engineer Intern, Dublin](https://www.dreamworkhq.com/job/61480caa-e06b-45d3-bb27-8020c12358e8?utm_source=github&utm_campaign=gh-tech-internships) | Dublin (Hybrid) |  | 2mo |
 | **[Amazon](https://www.dreamworkhq.com/c/amazon.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Data Center Infra Engineer - 2027 Internship, Logistics Team](https://www.dreamworkhq.com/job/a81a61be-a517-42d3-81e1-c102cd22486d?utm_source=github&utm_campaign=gh-tech-internships) | IE, D, Dublin |  | 2mo |

@@ -2,7 +2,7 @@
 
 [← International index](../INTERNATIONAL.md) · [US internships](../README.md) · [Business internships](../BUSINESS.md) · [Crypto internships](../CRYPTO.md)
 
-**8 currently open roles** · Updated **2027-01-01**
+**8 currently open roles** · Updated **2027-01-02**
 
 These roles are grouped by their posted work location. Check each listing for work authorization, visa, and relocation requirements.
 
@@ -14,8 +14,8 @@ These roles are grouped by their posted work location. Check each listing for wo
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **[Parsons Corporation](https://www.dreamworkhq.com/c/parsons.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Data Science Intern](https://www.dreamworkhq.com/job/b3059e5e-a8c2-4790-97b9-8c90f2a8d0bc?utm_source=github&utm_campaign=gh-tech-internships) | AE - Dubai |  | 3d |
-| **[Amazon](https://www.dreamworkhq.com/c/amazon.com?utm_source=github&utm_campaign=gh-tech-internships)** | [2027 Business Analyst Intern - UAE National](https://www.dreamworkhq.com/job/6d6cbba6-7f49-4bf7-a43e-2f7a592b781b?utm_source=github&utm_campaign=gh-tech-internships) | AE, Dubai |  | 8d |
+| **[Parsons Corporation](https://www.dreamworkhq.com/c/parsons.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Data Science Intern](https://www.dreamworkhq.com/job/b3059e5e-a8c2-4790-97b9-8c90f2a8d0bc?utm_source=github&utm_campaign=gh-tech-internships) | AE - Dubai |  | 4d |
+| **[Amazon](https://www.dreamworkhq.com/c/amazon.com?utm_source=github&utm_campaign=gh-tech-internships)** | [2027 Business Analyst Intern - UAE National](https://www.dreamworkhq.com/job/6d6cbba6-7f49-4bf7-a43e-2f7a592b781b?utm_source=github&utm_campaign=gh-tech-internships) | AE, Dubai |  | 9d |
 | **[Amazon](https://www.dreamworkhq.com/c/amazon.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Data Center Infra Engineer - 2027 Internship](https://www.dreamworkhq.com/job/2e81ccd7-0695-40e0-9c1f-0639d1d0c07a?utm_source=github&utm_campaign=gh-tech-internships) | AE, Dubai |  | 1mo |
 | **[Amazon](https://www.dreamworkhq.com/c/amazon.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Data Center Technician - 2027 Internship](https://www.dreamworkhq.com/job/9c5d5135-cf8a-4e13-aa82-23c7f8acab4e?utm_source=github&utm_campaign=gh-tech-internships) | AE, Dubai |  | 2mo |
 | **[Mastercard](https://www.dreamworkhq.com/c/mastercard.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Global Markets Summer Internship 2027 - Product Management intern & Sal…](https://www.dreamworkhq.com/job/5e4ffdec-4ec9-4ee1-9212-95847be59384?utm_source=github&utm_campaign=gh-tech-internships) | Dubai, United Arab Emirates |  | 2mo |

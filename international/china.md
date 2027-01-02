@@ -2,37 +2,35 @@
 
 [← International index](../INTERNATIONAL.md) · [US internships](../README.md) · [Business internships](../BUSINESS.md) · [Crypto internships](../CRYPTO.md)
 
-**54 currently open roles** · Updated **2027-01-01**
+**53 currently open roles** · Updated **2027-01-02**
 
 These roles are grouped by their posted work location. Check each listing for work authorization, visa, and relocation requirements.
 
-- [Engineering](#engineering-44) · 44 roles
+- [Engineering](#engineering-42) · 42 roles
 - [Data Science](#data-science-5) · 5 roles
-- [Other](#other-5) · 5 roles
+- [Other](#other-6) · 6 roles
 
 <!-- TABLE_START (auto-generated: do not edit by hand; edits are overwritten daily) -->
 
-### Engineering (44)
+### Engineering (42)
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
 | **[PayPal](https://www.dreamworkhq.com/c/paypal.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Software Engineer Intern](https://www.dreamworkhq.com/job/7972dd0d-f153-44ff-a9ca-e9fa0cea8a09?utm_source=github&utm_campaign=gh-tech-internships) | Shanghai, China (Hybrid) |  | 4d |
-| **[Magna](https://www.dreamworkhq.com/c/magna.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Software Intern](https://www.dreamworkhq.com/job/3af7f684-860a-4b96-abb7-e4cd2016f4a2?utm_source=github&utm_campaign=gh-tech-internships) | Changning, Shanghai, CN |  | 4d |
-| **[ASML](https://www.dreamworkhq.com/c/asml.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Algorithm intern (Internship)](https://www.dreamworkhq.com/job/29514b86-f41f-40f4-963f-e92ef0b83506?utm_source=github&utm_campaign=gh-tech-internships) | Wuhan, China |  | 4d |
-| **[ASML](https://www.dreamworkhq.com/c/asml.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Software Testing Intern](https://www.dreamworkhq.com/job/4a5795e7-09b6-4b59-b7cb-da6bbb2d5ce9?utm_source=github&utm_campaign=gh-tech-internships) | Shenzhen, China |  | 4d |
-| **[ASML](https://www.dreamworkhq.com/c/asml.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Machine Learning Algo Intern (internship)](https://www.dreamworkhq.com/job/4f9a1b46-d96b-472d-b922-80360fba103f?utm_source=github&utm_campaign=gh-tech-internships) | Shenzhen, China |  | 4d |
-| **[Apple](https://www.dreamworkhq.com/c/apple.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Software Engineer Intern - Core OS](https://www.dreamworkhq.com/job/323a2ab3-caff-42ce-8b12-1b52e4f9a046?utm_source=github&utm_campaign=gh-tech-internships) | Shanghai |  | 8d |
-| **[Apple](https://www.dreamworkhq.com/c/apple.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Software Development/iOS Accessibility QA Engineer Intern](https://www.dreamworkhq.com/job/90848509-b355-4e2c-a72b-cf0dc1494e95?utm_source=github&utm_campaign=gh-tech-internships) | Beijing |  | 9d |
-| **[Amazon](https://www.dreamworkhq.com/c/amazon.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Software Dev Engineer Intern - Devices Team Shenzhen, Failure Analysis …](https://www.dreamworkhq.com/job/627aecd6-d8d6-429a-ae42-50b7c40e9dbb?utm_source=github&utm_campaign=gh-tech-internships) | CN, 44, Shenzhen |  | 9d |
-| **[Dolby](https://www.dreamworkhq.com/c/dolby.com?utm_source=github&utm_campaign=gh-tech-internships)** | [AI音频算法模型评测实习生 - QA Intern](https://www.dreamworkhq.com/job/5f1e39f5-9037-4d50-9700-a43220cd4924?utm_source=github&utm_campaign=gh-tech-internships) | Beijing, China |  | 9d |
-| **[Seagate Technology](https://www.dreamworkhq.com/c/seagate.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Infrastructure and DevOps Engineer Intern](https://www.dreamworkhq.com/job/36142f25-c15f-4651-a795-54f29cb2d047?utm_source=github&utm_campaign=gh-tech-internships) | — |  | 9d |
-| **[GE Vernova](https://www.dreamworkhq.com/c/gevernova.com?utm_source=github&utm_campaign=gh-tech-internships)** | [AI Partner Assistant Intern](https://www.dreamworkhq.com/job/76e3d4ad-58a9-4d4b-bb11-c430b54b126d?utm_source=github&utm_campaign=gh-tech-internships) | SuZhou |  | 15d |
-| **[Apple](https://www.dreamworkhq.com/c/apple.com?utm_source=github&utm_campaign=gh-tech-internships)** | [AI Developer Intern - LLM](https://www.dreamworkhq.com/job/55a0f88a-fb4f-4945-a4ee-51f06126cafb?utm_source=github&utm_campaign=gh-tech-internships) | Shanghai |  | 15d |
-| **[Hitachi](https://www.dreamworkhq.com/c/hitachi.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Training digital platform intern](https://www.dreamworkhq.com/job/81929b39-6b54-48bb-a87e-507fc82249bc?utm_source=github&utm_campaign=gh-tech-internships) | Chongqing, China |  | 15d |
-| **[Bosch](https://www.dreamworkhq.com/c/bosch.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Internship for Software Engineer - Mobility Electronic Engineering (ME/…](https://www.dreamworkhq.com/job/194c3f62-3d70-42aa-b9e4-ee6a93ae8f02?utm_source=github&utm_campaign=gh-tech-internships) | Hong Kong, Hong Kong, China |  | 22d |
-| **[Apple](https://www.dreamworkhq.com/c/apple.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Battery Product Design Engineer - Intern](https://www.dreamworkhq.com/job/78fe165a-48f1-495e-8b36-5f0558f9423a?utm_source=github&utm_campaign=gh-tech-internships) | Shanghai |  | 23d |
-| **[Intel](https://www.dreamworkhq.com/c/intel.com?utm_source=github&utm_campaign=gh-tech-internships)** | [AI Software Engineer Intern](https://www.dreamworkhq.com/job/0f18752b-4288-42ef-b814-5eb677746470?utm_source=github&utm_campaign=gh-tech-internships) | PRC, Shanghai |  | 24d |
-| **[Cadence Design Systems](https://www.dreamworkhq.com/c/cadence.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Intern Physical Design Engineer](https://www.dreamworkhq.com/job/604452e0-4458-418e-8aa7-5ffb6b66d8b6?utm_source=github&utm_campaign=gh-tech-internships) | Nanjing |  | 26d |
+| **[Magna](https://www.dreamworkhq.com/c/magna.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Software Intern](https://www.dreamworkhq.com/job/3af7f684-860a-4b96-abb7-e4cd2016f4a2?utm_source=github&utm_campaign=gh-tech-internships) | Changning, Shanghai, CN |  | 5d |
+| **[ASML](https://www.dreamworkhq.com/c/asml.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Algorithm intern (Internship)](https://www.dreamworkhq.com/job/29514b86-f41f-40f4-963f-e92ef0b83506?utm_source=github&utm_campaign=gh-tech-internships) | Wuhan, China |  | 5d |
+| **[ASML](https://www.dreamworkhq.com/c/asml.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Software Testing Intern](https://www.dreamworkhq.com/job/4a5795e7-09b6-4b59-b7cb-da6bbb2d5ce9?utm_source=github&utm_campaign=gh-tech-internships) | Shenzhen, China |  | 5d |
+| **[ASML](https://www.dreamworkhq.com/c/asml.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Machine Learning Algo Intern (internship)](https://www.dreamworkhq.com/job/4f9a1b46-d96b-472d-b922-80360fba103f?utm_source=github&utm_campaign=gh-tech-internships) | Shenzhen, China |  | 5d |
+| **[Apple](https://www.dreamworkhq.com/c/apple.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Software Engineer Intern - Core OS](https://www.dreamworkhq.com/job/323a2ab3-caff-42ce-8b12-1b52e4f9a046?utm_source=github&utm_campaign=gh-tech-internships) | Shanghai |  | 9d |
+| **[Amazon](https://www.dreamworkhq.com/c/amazon.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Software Dev Engineer Intern - Devices Team Shenzhen, Failure Analysis …](https://www.dreamworkhq.com/job/627aecd6-d8d6-429a-ae42-50b7c40e9dbb?utm_source=github&utm_campaign=gh-tech-internships) | CN, 44, Shenzhen |  | 10d |
+| **[Dolby](https://www.dreamworkhq.com/c/dolby.com?utm_source=github&utm_campaign=gh-tech-internships)** | [AI音频算法模型评测实习生 - QA Intern](https://www.dreamworkhq.com/job/5f1e39f5-9037-4d50-9700-a43220cd4924?utm_source=github&utm_campaign=gh-tech-internships) | Beijing, China |  | 10d |
+| **[Seagate Technology](https://www.dreamworkhq.com/c/seagate.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Infrastructure and DevOps Engineer Intern](https://www.dreamworkhq.com/job/36142f25-c15f-4651-a795-54f29cb2d047?utm_source=github&utm_campaign=gh-tech-internships) | — |  | 10d |
+| **[Apple](https://www.dreamworkhq.com/c/apple.com?utm_source=github&utm_campaign=gh-tech-internships)** | [AI Developer Intern - LLM](https://www.dreamworkhq.com/job/55a0f88a-fb4f-4945-a4ee-51f06126cafb?utm_source=github&utm_campaign=gh-tech-internships) | Shanghai |  | 16d |
+| **[Hitachi](https://www.dreamworkhq.com/c/hitachi.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Training digital platform intern](https://www.dreamworkhq.com/job/81929b39-6b54-48bb-a87e-507fc82249bc?utm_source=github&utm_campaign=gh-tech-internships) | Chongqing, China |  | 16d |
+| **[Bosch](https://www.dreamworkhq.com/c/bosch.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Internship for Software Engineer - Mobility Electronic Engineering (ME/…](https://www.dreamworkhq.com/job/194c3f62-3d70-42aa-b9e4-ee6a93ae8f02?utm_source=github&utm_campaign=gh-tech-internships) | Hong Kong, Hong Kong, China |  | 23d |
+| **[Apple](https://www.dreamworkhq.com/c/apple.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Battery Product Design Engineer - Intern](https://www.dreamworkhq.com/job/78fe165a-48f1-495e-8b36-5f0558f9423a?utm_source=github&utm_campaign=gh-tech-internships) | Shanghai |  | 24d |
+| **[Intel](https://www.dreamworkhq.com/c/intel.com?utm_source=github&utm_campaign=gh-tech-internships)** | [AI Software Engineer Intern](https://www.dreamworkhq.com/job/0f18752b-4288-42ef-b814-5eb677746470?utm_source=github&utm_campaign=gh-tech-internships) | PRC, Shanghai |  | 25d |
+| **[Cadence Design Systems](https://www.dreamworkhq.com/c/cadence.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Intern Physical Design Engineer](https://www.dreamworkhq.com/job/604452e0-4458-418e-8aa7-5ffb6b66d8b6?utm_source=github&utm_campaign=gh-tech-internships) | Nanjing |  | 27d |
 | **[Apple](https://www.dreamworkhq.com/c/apple.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Machine Learning Engineer Intern, Video Generation](https://www.dreamworkhq.com/job/810431ea-43b9-4e3b-895d-237dc7ef9049?utm_source=github&utm_campaign=gh-tech-internships) | Beijing |  | 1mo |
 | **[Apple](https://www.dreamworkhq.com/c/apple.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Software Engineering Intern - AI Tools for Hardware Engineering PM](https://www.dreamworkhq.com/job/2635e56d-d46b-4575-bb85-5b396a394698?utm_source=github&utm_campaign=gh-tech-internships) | Shanghai |  | 1mo |
 | **[Ericsson](https://www.dreamworkhq.com/c/ericsson.com?utm_source=github&utm_campaign=gh-tech-internships)** | [AI Intern- Chengdu](https://www.dreamworkhq.com/job/2880abe1-03da-4fbf-ab81-6a2061375449?utm_source=github&utm_campaign=gh-tech-internships) | Sichuan, China |  | 1mo |
@@ -65,17 +63,18 @@ These roles are grouped by their posted work location. Check each listing for wo
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **[Magna](https://www.dreamworkhq.com/c/magna.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Data Annotation Intern](https://www.dreamworkhq.com/job/7a6a4c60-dbd8-4a76-aa0c-91b3884d671a?utm_source=github&utm_campaign=gh-tech-internships) | Changning, Shanghai, CN |  | 4d |
-| **[Amazon](https://www.dreamworkhq.com/c/amazon.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Business Analyst Intern](https://www.dreamworkhq.com/job/4fe30072-c667-4fc1-b580-4bc70ca2f11e?utm_source=github&utm_campaign=gh-tech-internships) | CN, 31, Shanghai |  | 7d |
+| **[Magna](https://www.dreamworkhq.com/c/magna.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Data Annotation Intern](https://www.dreamworkhq.com/job/7a6a4c60-dbd8-4a76-aa0c-91b3884d671a?utm_source=github&utm_campaign=gh-tech-internships) | Changning, Shanghai, CN |  | 5d |
+| **[Amazon](https://www.dreamworkhq.com/c/amazon.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Business Analyst Intern](https://www.dreamworkhq.com/job/4fe30072-c667-4fc1-b580-4bc70ca2f11e?utm_source=github&utm_campaign=gh-tech-internships) | CN, 31, Shanghai |  | 8d |
 | **[Apple](https://www.dreamworkhq.com/c/apple.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Manufacturing Quality Assurance Intern](https://www.dreamworkhq.com/job/6e5d0b16-31ad-47f4-ac43-f425950d7730?utm_source=github&utm_campaign=gh-tech-internships) | Shanghai |  | 2mo |
 | **[Mangroup](https://www.dreamworkhq.com/c/man.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Quant Research Analyst Intern](https://www.dreamworkhq.com/job/3a52f28a-3a09-40b9-83f5-de4d65ad0a86?utm_source=github&utm_campaign=gh-tech-internships) | Shanghai |  | 3mo |
 | **[Elekta](https://www.dreamworkhq.com/c/elekta.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Data Processing Intern](https://www.dreamworkhq.com/job/8090faff-90ba-4ae0-b694-a3e1f4dcdada?utm_source=github&utm_campaign=gh-tech-internships) | Shanghai |  | 4mo |
 
-### Other (5)
+### Other (6)
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **[Puma](https://www.dreamworkhq.com/c/puma.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Intern Product Line Management Footwear RCC APAC](https://www.dreamworkhq.com/job/40f9e8bd-d7c7-4e6b-b5a0-138107c81eae?utm_source=github&utm_campaign=gh-tech-internships) | PGS China - Shanghai |  | 4d |
+| **[Alixpartners](https://www.dreamworkhq.com/c/alixpartners.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Risk Advisory - eDiscovery Intern](https://www.dreamworkhq.com/job/5538a386-722f-47ab-8636-cd03c7f80069?utm_source=github&utm_campaign=gh-tech-internships) | Shanghai (Hybrid) |  | 0d |
+| **[Puma](https://www.dreamworkhq.com/c/puma.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Intern Product Line Management Footwear RCC APAC](https://www.dreamworkhq.com/job/40f9e8bd-d7c7-4e6b-b5a0-138107c81eae?utm_source=github&utm_campaign=gh-tech-internships) | PGS China - Shanghai |  | 5d |
 | **[Arcadis](https://www.dreamworkhq.com/c/arcadiso365.sharepoint.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Intern Architect](https://www.dreamworkhq.com/job/3adf5f17-da58-4586-a323-8e06ba185721?utm_source=github&utm_campaign=gh-tech-internships) | Shanghai, Shanghai, China |  | 1mo |
 | **[thatgamecompany](https://www.dreamworkhq.com/c/thatgamecompany.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Game Designer Intern](https://www.dreamworkhq.com/job/28469d9b-112c-4dc2-a815-d950dfb1716a?utm_source=github&utm_campaign=gh-tech-internships) | China - Shanghai |  | 1mo |
 | **[Apple](https://www.dreamworkhq.com/c/apple.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Audio Product Design Intern](https://www.dreamworkhq.com/job/35218852-b7da-4362-904a-d02f323db3e2?utm_source=github&utm_campaign=gh-tech-internships) | Shanghai |  | 6mo |

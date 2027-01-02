@@ -2,7 +2,7 @@
 
 [← International index](../INTERNATIONAL.md) · [US internships](../README.md) · [Business internships](../BUSINESS.md) · [Crypto internships](../CRYPTO.md)
 
-**24 currently open roles** · Updated **2027-01-01**
+**24 currently open roles** · Updated **2027-01-02**
 
 These roles are grouped by their posted work location. Check each listing for work authorization, visa, and relocation requirements.
 
@@ -16,10 +16,10 @@ These roles are grouped by their posted work location. Check each listing for wo
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **[Plexus](https://www.dreamworkhq.com/c/plexus.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Intern – Design Assurance Engineer](https://www.dreamworkhq.com/job/26700eac-3048-44c7-8e6b-eb90fa022b4b?utm_source=github&utm_campaign=gh-tech-internships) | Guadalajara, Mexico |  | 1d |
-| **[Plexus](https://www.dreamworkhq.com/c/plexus.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Intern – Hardware Engineer](https://www.dreamworkhq.com/job/477c8feb-2542-429a-8319-53a031651a54?utm_source=github&utm_campaign=gh-tech-internships) | Guadalajara, Mexico |  | 1d |
-| **[GE Aerospace](https://www.dreamworkhq.com/c/geaerospace.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Intern for Mechanical design](https://www.dreamworkhq.com/job/0de34fdf-14e4-4d1a-8877-c9124ebfff00?utm_source=github&utm_campaign=gh-tech-internships) | Queretaro |  | 4d |
-| **[GE Vernova](https://www.dreamworkhq.com/c/gevernova.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Intern Electrical & Instrumentation Design Engineering Systems and Proc…](https://www.dreamworkhq.com/job/da3ab773-919a-4f77-9dba-b13148eb093e?utm_source=github&utm_campaign=gh-tech-internships) | Queretaro |  | 9d |
+| **[Plexus](https://www.dreamworkhq.com/c/plexus.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Intern – Design Assurance Engineer](https://www.dreamworkhq.com/job/26700eac-3048-44c7-8e6b-eb90fa022b4b?utm_source=github&utm_campaign=gh-tech-internships) | Guadalajara, Mexico |  | 2d |
+| **[Plexus](https://www.dreamworkhq.com/c/plexus.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Intern – Hardware Engineer](https://www.dreamworkhq.com/job/477c8feb-2542-429a-8319-53a031651a54?utm_source=github&utm_campaign=gh-tech-internships) | Guadalajara, Mexico |  | 2d |
+| **[GE Aerospace](https://www.dreamworkhq.com/c/geaerospace.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Intern for Mechanical design](https://www.dreamworkhq.com/job/0de34fdf-14e4-4d1a-8877-c9124ebfff00?utm_source=github&utm_campaign=gh-tech-internships) | Queretaro |  | 5d |
+| **[GE Vernova](https://www.dreamworkhq.com/c/gevernova.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Intern Electrical & Instrumentation Design Engineering Systems and Proc…](https://www.dreamworkhq.com/job/da3ab773-919a-4f77-9dba-b13148eb093e?utm_source=github&utm_campaign=gh-tech-internships) | Queretaro |  | 10d |
 | **[Micron](https://www.dreamworkhq.com/c/micron.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Design Engineer - HBM Layout INTERN](https://www.dreamworkhq.com/job/51201c43-0227-4bbf-af3b-582d6bdff3fe?utm_source=github&utm_campaign=gh-tech-internships) | Jalisco, Mexico |  | 1mo |
 | **[Honeywell](https://www.dreamworkhq.com/c/honeywell.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Intern (Bachelors) Automation Engineer](https://www.dreamworkhq.com/job/11572a33-1f81-4031-935b-8be25e26c528?utm_source=github&utm_campaign=gh-tech-internships) | Juarez, CHH, Mexico (Hybrid) |  | 2mo |
 | **[Honeywell](https://www.dreamworkhq.com/c/honeywell.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Automation Engineering Intern](https://www.dreamworkhq.com/job/48c13ae1-1ce8-4bf3-80aa-afa1d4b0957c?utm_source=github&utm_campaign=gh-tech-internships) | Juarez, CHH, Mexico |  | 2mo |
@@ -38,9 +38,9 @@ These roles are grouped by their posted work location. Check each listing for wo
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **[Motorola Solutions](https://www.dreamworkhq.com/c/motorolasolutions.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Data Analyst Internship](https://www.dreamworkhq.com/job/0ed51b3b-c759-4e16-a188-1bda1c0d4f69?utm_source=github&utm_campaign=gh-tech-internships) | Mexico City, Mexico |  | 1d |
-| **[AUTOLIV MÉXICO S.A. DE C.V.](https://www.dreamworkhq.com/c/autoliv.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Launch Intern (Data and AI)](https://www.dreamworkhq.com/job/6a6e0dbb-b6b4-4c40-bd7e-9fcf82b2690a?utm_source=github&utm_campaign=gh-tech-internships) | Aguascalientes, Autoliv Americas - AAM, Mex… |  | 8d |
-| **[Amazon](https://www.dreamworkhq.com/c/amazon.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Business Intel Eng Intern](https://www.dreamworkhq.com/job/1a268d14-bc8d-4505-b681-a5b87b7395b7?utm_source=github&utm_campaign=gh-tech-internships) | MX, NLE, Apodaca |  | 27d |
+| **[Motorola Solutions](https://www.dreamworkhq.com/c/motorolasolutions.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Data Analyst Internship](https://www.dreamworkhq.com/job/0ed51b3b-c759-4e16-a188-1bda1c0d4f69?utm_source=github&utm_campaign=gh-tech-internships) | Mexico City, Mexico |  | 2d |
+| **[AUTOLIV MÉXICO S.A. DE C.V.](https://www.dreamworkhq.com/c/autoliv.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Launch Intern (Data and AI)](https://www.dreamworkhq.com/job/6a6e0dbb-b6b4-4c40-bd7e-9fcf82b2690a?utm_source=github&utm_campaign=gh-tech-internships) | Aguascalientes, Autoliv Americas - AAM, Mex… |  | 9d |
+| **[Amazon](https://www.dreamworkhq.com/c/amazon.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Business Intel Eng Intern](https://www.dreamworkhq.com/job/1a268d14-bc8d-4505-b681-a5b87b7395b7?utm_source=github&utm_campaign=gh-tech-internships) | MX, NLE, Apodaca |  | 28d |
 | **[Procter & Gamble](https://www.dreamworkhq.com/c/pg.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Business Intelligence & Data Analysis Internship - Interlomas](https://www.dreamworkhq.com/job/26d2f422-2c6c-40fc-b0b3-5dfe3753ea26?utm_source=github&utm_campaign=gh-tech-internships) | MEXICO CITY GENERAL OFFICE |  | 4mo |
 | **[Ingredion](https://www.dreamworkhq.com/c/ingredion.com?utm_source=github&utm_campaign=gh-tech-internships)** | [SCH Data Analytics Intern](https://www.dreamworkhq.com/job/65fe33fc-b62f-4bbd-8475-9519cc390667?utm_source=github&utm_campaign=gh-tech-internships) | Guadalajara, JAL |  | 7mo |
 
@@ -48,7 +48,7 @@ These roles are grouped by their posted work location. Check each listing for wo
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **[GE Aerospace](https://www.dreamworkhq.com/c/geaerospace.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Communications Intern (Student)](https://www.dreamworkhq.com/job/33b2d2a4-b2f3-45dd-bc71-8014714dbc8a?utm_source=github&utm_campaign=gh-tech-internships) | Queretaro |  | 9d |
+| **[GE Aerospace](https://www.dreamworkhq.com/c/geaerospace.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Communications Intern (Student)](https://www.dreamworkhq.com/job/33b2d2a4-b2f3-45dd-bc71-8014714dbc8a?utm_source=github&utm_campaign=gh-tech-internships) | Queretaro |  | 10d |
 | **[Sezzle](https://www.dreamworkhq.com/c/sezzle.com?utm_source=github&utm_campaign=gh-tech-internships)** | [Graphic Design Intern](https://www.dreamworkhq.com/job/c19eaa4a-5ba4-42e9-8416-a28a02f2399c?utm_source=github&utm_campaign=gh-tech-internships) | Remote (Mexico) |  | 1mo |
 
 <!-- TABLE_END -->
